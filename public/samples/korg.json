@@ -1,0 +1,212 @@
+[
+  {
+    "id": "korg-square",
+    "name": "Square chip",
+    "category": "Chiptune",
+    "url": "/samples/korg-square.wav",
+    "rootNote": 48,
+    "gain": 0.75,
+    "description": "A decaying square wave from a Korg Minilogue.",
+    "tags": [
+      "chiptune",
+      "lead",
+      "square"
+    ],
+    "duration": 0.8314285714285714,
+    "source": "Spring Spring — Korg Minilogue Sounds, https://opengameart.org/content/korg-minilogue-sounds",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "korg-triangle",
+    "name": "Triangle chip",
+    "category": "Chiptune",
+    "url": "/samples/korg-triangle.wav",
+    "rootNote": 60,
+    "gain": 0.75,
+    "description": "A soft triangle wave that rings out from a Minilogue.",
+    "tags": [
+      "chiptune",
+      "lead",
+      "triangle"
+    ],
+    "duration": 1.7043537414965986,
+    "source": "Spring Spring — Korg Minilogue Sounds, https://opengameart.org/content/korg-minilogue-sounds",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "korg-vibrato",
+    "name": "Vibrato chip",
+    "category": "Chiptune",
+    "url": "/samples/korg-vibrato.wav",
+    "rootNote": 72,
+    "gain": 0.75,
+    "description": "A short vibrato blip, sampled an octave above middle C.",
+    "tags": [
+      "chiptune",
+      "lead",
+      "vibrato"
+    ],
+    "duration": 0.5934467120181406,
+    "source": "Spring Spring — Korg Minilogue Sounds, https://opengameart.org/content/korg-minilogue-sounds",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "korg-blip",
+    "name": "Chip blip",
+    "category": "Chiptune",
+    "url": "/samples/korg-blip.wav",
+    "rootNote": 60,
+    "gain": 0.75,
+    "description": "A tiny Minilogue blip for pickups and accents.",
+    "tags": [
+      "chiptune",
+      "blip",
+      "oneshot"
+    ],
+    "duration": 0.2070748299319728,
+    "source": "Spring Spring — Korg Minilogue Sounds, https://opengameart.org/content/korg-minilogue-sounds",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "korg-stab",
+    "name": "Soft stab",
+    "category": "Chiptune",
+    "url": "/samples/korg-stab.wav",
+    "rootNote": 60,
+    "gain": 0.75,
+    "description": "A short soft stab. The long noisy tail is trimmed away.",
+    "tags": [
+      "chiptune",
+      "stab",
+      "oneshot"
+    ],
+    "duration": 0.26848072562358277,
+    "source": "Spring Spring — Korg Minilogue Sounds, https://opengameart.org/content/korg-minilogue-sounds",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "korg-pwm-pluck",
+    "name": "PWM pluck",
+    "category": "Chiptune",
+    "url": "/samples/korg-pwm-pluck.wav",
+    "rootNote": 48,
+    "gain": 0.75,
+    "description": "A short pulse-width pluck from a Minilogue.",
+    "tags": [
+      "chiptune",
+      "pluck",
+      "pwm"
+    ],
+    "duration": 0.25954648526077095,
+    "source": "Spring Spring — Korg Minilogue Sounds, https://opengameart.org/content/korg-minilogue-sounds",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "korg-snarl",
+    "name": "Snarl lead",
+    "category": "Chiptune",
+    "url": "/samples/korg-snarl.wav",
+    "rootNote": 81,
+    "gain": 0.75,
+    "description": "A gritty high snarl that falls away quickly.",
+    "tags": [
+      "chiptune",
+      "lead",
+      "distorted"
+    ],
+    "duration": 0.3931519274376417,
+    "source": "Spring Spring — Korg Minilogue Sounds, https://opengameart.org/content/korg-minilogue-sounds",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "korg-pwm",
+    "name": "PWM pulse",
+    "category": "Chiptune",
+    "url": "/samples/korg-pwm.wav",
+    "rootNote": 48,
+    "gain": 0.75,
+    "description": "A looping pulse-width bass. The original pitch is C3.",
+    "tags": [
+      "chiptune",
+      "bass",
+      "pwm"
+    ],
+    "duration": 3.03,
+    "source": "Spring Spring — Korg Minilogue Sounds, https://opengameart.org/content/korg-minilogue-sounds",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.43,
+      "end": 2.95
+    },
+    "attack": 0.01,
+    "release": 0.12
+  },
+  {
+    "id": "korg-kick",
+    "name": "Minilogue kick",
+    "category": "Drums",
+    "url": "/samples/korg-kick.wav",
+    "rootNote": 60,
+    "gain": 0.75,
+    "description": "A short synthetic kick sampled from a Minilogue.",
+    "tags": [
+      "chiptune",
+      "kick",
+      "drum"
+    ],
+    "duration": 0.10489795918367346,
+    "source": "Spring Spring — Korg Minilogue Sounds, https://opengameart.org/content/korg-minilogue-sounds",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "korg-hat",
+    "name": "Minilogue hat",
+    "category": "Drums",
+    "url": "/samples/korg-hat.wav",
+    "rootNote": 60,
+    "gain": 0.75,
+    "description": "A tiny closed hat sampled from a Minilogue.",
+    "tags": [
+      "chiptune",
+      "hat",
+      "drum"
+    ],
+    "duration": 0.05748299319727891,
+    "source": "Spring Spring — Korg Minilogue Sounds, https://opengameart.org/content/korg-minilogue-sounds",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "korg-taiko",
+    "name": "Minilogue taiko",
+    "category": "Drums",
+    "url": "/samples/korg-taiko.wav",
+    "rootNote": 60,
+    "gain": 0.75,
+    "description": "A synthetic taiko hit with a short decay.",
+    "tags": [
+      "chiptune",
+      "taiko",
+      "drum"
+    ],
+    "duration": 0.9543990929705215,
+    "source": "Spring Spring — Korg Minilogue Sounds, https://opengameart.org/content/korg-minilogue-sounds",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "korg-slice",
+    "name": "Noise slice",
+    "category": "FX",
+    "url": "/samples/korg-slice.wav",
+    "rootNote": 60,
+    "gain": 0.75,
+    "description": "A bright noise slice for transitions and hits.",
+    "tags": [
+      "chiptune",
+      "noise",
+      "fx"
+    ],
+    "duration": 1.317278911564626,
+    "source": "Spring Spring — Korg Minilogue Sounds, https://opengameart.org/content/korg-minilogue-sounds",
+    "license": "CC0-1.0"
+  }
+]

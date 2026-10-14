@@ -1,10 +1,11 @@
 import { memo, useEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
-import { Library, Repeat2, Rows3, Square, Volume2 } from 'lucide-react';
+import { Library, Repeat2, Rows3, Square, SquareStack, Volume2 } from 'lucide-react';
 import { noteName } from '../lib/music';
 import { CHORD_PROGRESSIONS, COLUMN_FILLS, progressionLabel, type FillGroup } from '../data/column-fills';
 import { instrumentFor } from '../data/instruments';
 import { ROWS, type Cursor, type Pattern, type Project } from '../types';
+import type { InstrumentScope } from '../lib/edit-pattern';
 
 export const TRACK_COLORS = ['#dbb781', '#82d5bd', '#e3bd7c', '#7eaade', '#f39aac', '#b4c780', '#dda5e9', '#8ad0d8'];
 export function bounds(start: Cursor, end?: Cursor) {
@@ -13,9 +14,9 @@ export function bounds(start: Cursor, end?: Cursor) {
     left: Math.min(start.track, end?.track ?? start.track), right: Math.max(start.track, end?.track ?? start.track) };
 }
 const FILL_GROUPS: FillGroup[] = ['Drums', 'Bass', 'Melody', 'Atmosphere'];
-export const PatternGrid = memo(function PatternGrid({ project, pattern, cursor, selection, playRow, editMode, editingDisabled, wholeTrackInstruments, onCursor, onTrack, onFocus, onRename, onInstrumentScope, onRepeat, onFill }:
+export const PatternGrid = memo(function PatternGrid({ project, pattern, cursor, selection, playRow, editMode, editingDisabled, instrumentScopes, onCursor, onTrack, onFocus, onRename, onInstrumentScope, onRepeat, onFill }:
   { project: Project; pattern: Pattern; cursor: Cursor; selection?: Cursor; playRow: number;
-    editMode: boolean; editingDisabled: boolean; wholeTrackInstruments: Set<number>; onCursor: (cursor: Cursor, extend: boolean) => void;
+    editMode: boolean; editingDisabled: boolean; instrumentScopes: Record<number, InstrumentScope>; onCursor: (cursor: Cursor, extend: boolean) => void;
     onTrack: (track: number, key: 'mute' | 'solo') => void; onFocus: () => void; onRename: (track: number, name: string) => void;
     onInstrumentScope: (track: number) => void; onRepeat: (every: 2 | 4 | 8) => void; onFill: (track: number, id: string, progression: string) => void }) {
   const grid = useRef<HTMLDivElement>(null);
@@ -52,10 +53,16 @@ export const PatternGrid = memo(function PatternGrid({ project, pattern, cursor,
     <div className="grid-content" style={{ minWidth: project.trackCount * 164 + 48 }}>
       <div className="track-headers"><div className="row-header"><span>ROW</span></div>{project.tracks.slice(0, project.trackCount).map((track, i) => {
         const sounds = [...new Set(pattern.rows.flatMap(row => { const cell = row[i]; return cell && cell.note >= 0 ? [cell.instrument] : []; }))];
-        const wholeTrack = wholeTrackInstruments.has(i);
+        const scope = instrumentScopes[i] ?? 'one';
+        const scopeLabel = scope === 'all' ? 'All' : scope === 'same' ? 'Same' : 'One';
+        const scopeTitle = scope === 'all'
+          ? 'All notes: library choices change this entire column in the current pattern. Click for matching notes only.'
+          : scope === 'same'
+            ? 'Same sound: library choices change every note in this column that uses the same sound as the selected row. Click for one-note mode.'
+            : 'One note: library choices change the selected note. Click to apply the selected library sound to this entire column.';
         return <div className={`track-header ${cursor.track === i ? 'active' : ''}`} key={i} style={{ '--track-color': TRACK_COLORS[i % 8] } as React.CSSProperties}>
           <div className="track-title"><span className="track-number">{String(i + 1).padStart(2, '0')}</span><input value={track.name} maxLength={30} aria-label={`Track name ${i+1}`} onChange={e => onRename(i, e.target.value || `Track ${i+1}`)} /><button className={`mini-button ${track.mute ? 'enabled' : ''}`} onClick={() => onTrack(i, 'mute')} aria-label={`Mute track ${i+1}`} aria-pressed={track.mute}>M</button><button className={`mini-button ${track.solo ? 'enabled' : ''}`} onClick={() => onTrack(i, 'solo')} aria-label={`Solo track ${i+1}`} aria-pressed={track.solo}>S</button></div>
-          <div className="track-subtitle"><Volume2 size={12}/><span className="track-sound-name" title={sounds.length > 1 ? 'This track uses multiple sounds' : instrumentFor(project, sounds[0] ?? track.instrument)?.name}>{sounds.length > 1 ? 'Mixed sounds' : instrumentFor(project, sounds[0] ?? track.instrument)?.name}</span><button type="button" className="column-fill-button" aria-label={`Fill track ${i + 1}`} aria-haspopup="menu" aria-expanded={fillMenu?.track === i} title="Drop a drum, bass, melody, or atmosphere loop into this column" disabled={editingDisabled} onClick={event => { if (fillMenu?.track === i) { setFillMenu(null); return; } const rect = event.currentTarget.getBoundingClientRect(); const width = 248; const limit = document.querySelector('.piano-panel')?.getBoundingClientRect().top ?? window.innerHeight; const below = limit - rect.bottom - 4; const above = rect.top - 8; const upward = below < 180 && above > below; setFillMenu({ track: i, width, left: Math.max(8, Math.min(rect.left, window.innerWidth - width - 8)), top: upward ? undefined : rect.bottom + 4, bottom: upward ? window.innerHeight - rect.top + 4 : undefined, maxHeight: Math.max(120, (upward ? above : below) - 8) }); }} onKeyDown={event => { if (event.code === 'Space' || event.code === 'Enter') event.stopPropagation(); }}><Library size={13}/></button><button className={`instrument-scope-button ${wholeTrack ? 'enabled' : ''}`} aria-label={`Change sound for all notes in track ${i+1}`} aria-pressed={wholeTrack} title={wholeTrack ? 'All notes: library choices change this entire column in the current pattern. Click for one-note mode.' : 'One note: library choices change the selected note. Click to apply the selected library sound to this entire column.'} disabled={editingDisabled} onClick={() => onInstrumentScope(i)} onKeyDown={e => { if (e.code === 'Space' || e.code === 'Enter') e.stopPropagation(); }}>{wholeTrack ? <Rows3 size={13}/> : <Square size={13}/>}<span>{wholeTrack ? 'All' : 'One'}</span></button></div>
+          <div className="track-subtitle"><Volume2 size={12}/><span className="track-sound-name" title={sounds.length > 1 ? 'This track uses multiple sounds' : instrumentFor(project, sounds[0] ?? track.instrument)?.name}>{sounds.length > 1 ? 'Mixed sounds' : instrumentFor(project, sounds[0] ?? track.instrument)?.name}</span><button type="button" className="column-fill-button" aria-label={`Fill track ${i + 1}`} aria-haspopup="menu" aria-expanded={fillMenu?.track === i} title="Drop a drum, bass, melody, or atmosphere loop into this column" disabled={editingDisabled} onClick={event => { if (fillMenu?.track === i) { setFillMenu(null); return; } const rect = event.currentTarget.getBoundingClientRect(); const width = 248; const limit = document.querySelector('.piano-panel')?.getBoundingClientRect().top ?? window.innerHeight; const below = limit - rect.bottom - 4; const above = rect.top - 8; const upward = below < 180 && above > below; setFillMenu({ track: i, width, left: Math.max(8, Math.min(rect.left, window.innerWidth - width - 8)), top: upward ? undefined : rect.bottom + 4, bottom: upward ? window.innerHeight - rect.top + 4 : undefined, maxHeight: Math.max(120, (upward ? above : below) - 8) }); }} onKeyDown={event => { if (event.code === 'Space' || event.code === 'Enter') event.stopPropagation(); }}><Library size={13}/></button><button className={`instrument-scope-button ${scope === 'one' ? '' : 'enabled'}`} aria-label={scope === 'all' ? `Change sound for all notes in track ${i+1}` : scope === 'same' ? `Change matching sounds in track ${i+1}` : `Change sound for one note in track ${i+1}`} aria-pressed={scope !== 'one'} title={scopeTitle} disabled={editingDisabled} onClick={() => onInstrumentScope(i)} onKeyDown={e => { if (e.code === 'Space' || e.code === 'Enter') e.stopPropagation(); }}>{scope === 'all' ? <Rows3 size={13}/> : scope === 'same' ? <SquareStack size={13}/> : <Square size={13}/>}<span>{scopeLabel}</span></button></div>
           <div className="column-labels"><span>NOTE</span><span>SOUND</span><span>VOL</span></div>
         </div>;
       })}</div>

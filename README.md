@@ -18,7 +18,7 @@ Open the URL printed by Vite. `npm run build` creates a static `dist/` folder; `
 
 Every pattern has 64 rows. Four rows make a beat; 16 make a bar. In **Preview mode**, hold several keyboard keys at once to try chords; releasing a key ends only that note. Previewing does not write notes. Writing and live recording use one note per track; use multiple tracks to write chords. Increasing to 8/12/16 tracks reveals additional lanes. Reducing the count preserves the hidden notes and mixer settings.
 
-Pick sounds in **Sound library**. The **One / All** icon switch in each track header controls which notes change: **One** replaces the selected note; switching to **All** immediately applies the already selected library sound to the entire column, then applies subsequent library choices to all its notes. The switch also selects that track without losing your chosen sound. Only the current pattern changes. Pitches, volumes, empty rows and OFF markers stay intact; the default for new notes changes too. One Undo restores the edit. Preview buttons only audition sounds. Each track starts in One mode when opening a project; Mixed sounds indicates a column with multiple instruments.
+Pick sounds in **Sound library**. The **One / All / Same** switch in each track header controls which notes change: **One** replaces the selected note; switching to **All** immediately applies the already selected library sound to the entire column; **Same** changes only the notes that use the same sound as the selected row. Later library choices keep that rule. The switch also selects that track without losing your chosen sound. Only the current pattern changes. Pitches, volumes, empty rows and OFF markers stay intact; the default for new notes changes too. One Undo restores the edit. Preview buttons only audition sounds. Each track starts in One mode when opening a project; Mixed sounds indicates a column with multiple instruments.
 
 All pitches are available by default. Scale tones are highlighted; **In-key only** optionally blocks out-of-scale notes (except drums). Older saved projects retain their existing setting.
 
@@ -38,7 +38,7 @@ Browser storage belongs to this browser and origin. Download a project file for 
 
 ## Audio and samples
 
-132 built-in CC0 instruments: 116 original synthesized drums, basses, synthwave / chiptune / cyberpunk sounds, glitch effects and atmospheric textures, plus eight edited VCSL recordings and eight natural string recordings from VSCO 2 Community Edition. Samples and fonts are served with the app; no external assets are requested during use.
+144 built-in CC0 instruments: 116 original synthesized drums, basses, synthwave / chiptune / cyberpunk sounds, glitch effects and atmospheric textures, plus eight edited VCSL recordings, eight natural string recordings from VSCO 2 Community Edition, and twelve Korg Minilogue recordings by Spring Spring. Samples and fonts are served with the app; no external assets are requested during use.
 
 - Original starter samples can be rebuilt using `python3 scripts/generate-samples.py` (Python standard library only). The 56 additional stereo mood instruments can be rebuilt using `node scripts/generate-mood-samples.mjs` (Node built-ins only).
 - VCSL and VSCO string recordings and their exact source paths are documented in [public/samples/SOURCES.md](public/samples/SOURCES.md). The edited WAVs are checked in; no download step is needed to run the app.

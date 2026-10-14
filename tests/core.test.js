@@ -7,7 +7,7 @@ import { LIBRARY } from '../src/data/instruments.ts';
 import { inScale, quantizeRow, rowSeconds, timeline } from '../src/lib/music.ts';
 import { validateProject } from '../src/lib/project-file.ts';
 import { CHORD_PROGRESSIONS, COLUMN_FILLS, columnFillRows } from '../src/data/column-fills.ts';
-import { fillPatternColumn, repeatPatternCell, setPatternInstrument } from '../src/lib/edit-pattern.ts';
+import { fillPatternColumn, repeatPatternCell, setPatternInstrument, shiftPatternColumn } from '../src/lib/edit-pattern.ts';
 import { encodeWav } from '../src/audio/export.ts';
 import './metronome.test.js';
 
@@ -37,12 +37,12 @@ test('library sound changes target one note or a whole column without changing t
   const original=createProject('synthwave'), id=original.patterns[0].id;
   const cursor={row:0,track:2,field:0};
   const one=structuredClone(original);
-  setPatternInstrument(one,id,cursor,'piano',false);
+  setPatternInstrument(one,id,cursor,'piano','one');
   const expected=structuredClone(original);
   expected.tracks[2].instrument='piano';expected.patterns[0].rows[0][2].instrument='piano';
   assert.deepEqual(one,expected,'One mode changes only the selected note plus the new-note default');
   const column=structuredClone(original);
-  setPatternInstrument(column,id,{...cursor,row:63},'piano',true);
+  setPatternInstrument(column,id,{...cursor,row:63},'piano','all');
   const eventsBefore=timeline(original,[id]).events;
   const eventsAfter=timeline(column,[id]).events;
   const music=events=>events.map(({time,duration,track,cell})=>({time,duration,track,note:cell.note,volume:cell.volume}));
@@ -53,10 +53,30 @@ test('library sound changes target one note or a whole column without changing t
   }
   assert.deepEqual(column.patterns.slice(1),original.patterns.slice(1),'Other patterns are untouched');
   const off=structuredClone(original);
-  setPatternInstrument(off,id,{...cursor,row:3},'piano',false);
+  setPatternInstrument(off,id,{...cursor,row:3},'piano','one');
   assert.deepEqual(off.patterns,original.patterns,'Selecting a sound on OFF does not turn it into a note');
-  setPatternInstrument(off,id,{...cursor,row:1},'piano',false);
+  setPatternInstrument(off,id,{...cursor,row:1},'piano','one');
   assert.equal(off.patterns[0].rows[1][2],null,'Selecting a sound on an empty row does not insert a note');
+  const mixed=structuredClone(original);
+  mixed.patterns[0].rows[0][2]={note:60,instrument:'bass-warm',volume:80};
+  mixed.patterns[0].rows[8][2]={note:64,instrument:'bass-warm',volume:70};
+  mixed.patterns[0].rows[16][2]={note:67,instrument:'bass-fm',volume:60};
+  mixed.patterns[0].rows[24][2]={note:-1,instrument:'bass-warm',volume:80};
+  mixed.patterns[0].rows[4][1]={note:48,instrument:'bass-warm',volume:80};
+  const same=structuredClone(mixed);
+  setPatternInstrument(same,id,{row:0,track:2,field:0},'piano','same');
+  assert.equal(same.patterns[0].rows[0][2].instrument,'piano');
+  assert.equal(same.patterns[0].rows[8][2].instrument,'piano');
+  assert.equal(same.patterns[0].rows[8][2].note,64);
+  assert.equal(same.patterns[0].rows[16][2].instrument,'bass-fm');
+  assert.equal(same.patterns[0].rows[24][2].note,-1);
+  assert.equal(same.patterns[0].rows[4][1].instrument,'bass-warm');
+  assert.equal(same.tracks[2].instrument,'piano');
+  assert.deepEqual(same.patterns.slice(1),mixed.patterns.slice(1));
+  const empty=structuredClone(mixed);
+  setPatternInstrument(empty,id,{row:1,track:2,field:0},'piano','same');
+  assert.deepEqual(empty.patterns,mixed.patterns,'Same mode on an empty row does not rewrite other sounds');
+  assert.equal(empty.tracks[2].instrument,'piano');
 });
 test('note-off and next notes cut a voice, including across pattern boundaries', () => {
   const p=createProject('blank'), a=p.patterns[0];
@@ -147,9 +167,9 @@ test('invalid project imports are rejected before changing the current project',
   const bad=structuredClone(p);bad.customSamples=[{...LIBRARY[0],url:'https://example.com/untrusted.wav'}];assert.throws(()=>validateProject(bad));
   const portable=structuredClone(p);portable.customSamples=[{...LIBRARY.find(i=>i.category==='Chiptune'),url:'data:audio/wav;base64,UklGRg=='}];assert.equal(validateProject(portable),portable);
 });
-test('132 bundled CC0 samples include electronic, atmospheric and natural instruments', () => {
-  assert.equal(LIBRARY.length,132);
-  assert.equal(new Set(LIBRARY.map(i=>i.id)).size,132);
+test('144 bundled CC0 samples include electronic, atmospheric and natural instruments', () => {
+  assert.equal(LIBRARY.length,144);
+  assert.equal(new Set(LIBRARY.map(i=>i.id)).size,144);
   for(const category of ['Synthwave','Chiptune','Cyberpunk','Glitch','Strings','Atmosphere','Drums','Bass','Keys','Acoustic','FX'])assert.ok(LIBRARY.some(i=>i.category===category));
   for(const sample of LIBRARY){
     assert.equal(sample.license,'CC0-1.0');
@@ -158,9 +178,9 @@ test('132 bundled CC0 samples include electronic, atmospheric and natural instru
 });
 test('new mood samples have playable sustain loops, safe levels and smooth seams', () => {
   const sounds=LIBRARY.filter(i=>i.duration!==undefined);
-  assert.equal(sounds.length,64);
-  assert.equal(sounds.filter(i=>i.loop).length,51);
-  assert.equal(new Set(sounds.map(s=>createHash('sha256').update(readFileSync('public'+s.url)).digest('hex'))).size,64,'every new sound should be distinct');
+  assert.equal(sounds.length,76);
+  assert.equal(sounds.filter(i=>i.loop).length,52);
+  assert.equal(new Set(sounds.map(s=>createHash('sha256').update(readFileSync('public'+s.url)).digest('hex'))).size,76,'every new sound should be distinct');
   for(const sound of sounds){
     const data=readFileSync('public'+sound.url),view=new DataView(data.buffer,data.byteOffset,data.byteLength);
     const channels=view.getUint16(22,true),rate=view.getUint32(24,true),frames=view.getUint32(40,true)/channels/2;
@@ -242,6 +262,25 @@ test('column fills replace one track in the current pattern and stay in key', ()
   project.patterns[0].rows.forEach((row,index)=>assert.deepEqual(row[1],expected[index]));
   project.patterns[0].rows[0][1].volume=3;
   assert.notEqual(expected[0].volume,3);
+});
+test('octave shift moves one column and stops at the note range', () => {
+  const project=createProject('blank'),id=project.patterns[0].id;
+  project.patterns[0].rows[0][1]={note:36,instrument:'bass-warm',volume:80};
+  project.patterns[0].rows[2][1]={note:-1,instrument:'bass-warm',volume:80};
+  project.patterns[0].rows[4][1]={note:48,instrument:'bass-warm',volume:70};
+  project.patterns[0].rows[0][0]={note:60,instrument:'kick-punch',volume:80};
+  assert.equal(shiftPatternColumn(project,id,1,1),2);
+  assert.equal(project.patterns[0].rows[0][1].note,48);
+  assert.equal(project.patterns[0].rows[2][1].note,-1);
+  assert.equal(project.patterns[0].rows[4][1].note,60);
+  assert.equal(project.patterns[0].rows[0][0].note,60);
+  project.patterns[0].rows[4][1].note=108;
+  const blocked=structuredClone(project.patterns[0].rows);
+  assert.equal(shiftPatternColumn(project,id,1,1),0);
+  assert.deepEqual(project.patterns[0].rows,blocked);
+  project.patterns[0].rows[4][1].note=10;
+  assert.equal(shiftPatternColumn(project,id,1,-1),0);
+  assert.equal(shiftPatternColumn(project,id,2,1),0);
 });
 test('WAV is interleaved stereo PCM, correctly sized and clipped at full scale', () => {
   const buffer=encodeWav([new Float32Array([1,-1,.5]),new Float32Array([0,2,-2])],44100),v=new DataView(buffer);

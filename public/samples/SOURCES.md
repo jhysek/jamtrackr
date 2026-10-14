@@ -27,3 +27,20 @@ Eight recordings from VSCO 2 Community Edition, by Versilian Studios and contrib
 - `strings-cello-tremolo.wav`: `Strings/Cello Section/trem/trem_C3_v1_1.wav`
 - `strings-violin-pizz.wav`: `Strings/Solo Violin/Pizz/LLVln_Pizz_C4_p_RR1.wav`
 - `strings-contrabass.wav`: `Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C1_v1_rr1.wav`
+
+## Korg Minilogue
+
+Twelve recordings by Spring Spring, released CC0 on OpenGameArt: https://opengameart.org/content/korg-minilogue-sounds. Prepared with `scripts/prepare-korg.py`: 32-bit float stereo converted to 16-bit PCM, leading silence and noisy tails trimmed, peak-balanced to 68%. `korgpwm.wav` keeps a crossfaded loop from the steady pulse. Original pitch is stored as each sound's root note. Drums and the noise slice use C4.
+
+- `korg-square.wav`: `korg square.wav`, C3
+- `korg-triangle.wav`: `korg triangle.wav`, C4
+- `korg-vibrato.wav`: `korg vibrations.wav`, C5
+- `korg-blip.wav`: `korg.wav`, C4
+- `korg-stab.wav`: `korg_2.wav`, C4
+- `korg-pwm-pluck.wav`: `korgpwm_2.wav`, C3
+- `korg-snarl.wav`: `korgsnarl1.wav`, A5
+- `korg-pwm.wav`: `korgpwm.wav`, C3, looped
+- `korg-kick.wav`: `korgkick.wav`
+- `korg-hat.wav`: `korghat.wav`
+- `korg-taiko.wav`: `korgtaiko.wav`
+- `korg-slice.wav`: `slice.wav`
