@@ -6,7 +6,7 @@ import { createProject, MOODS } from '../src/data/templates.ts';
 import { LIBRARY } from '../src/data/instruments.ts';
 import { inScale, quantizeRow, rowSeconds, timeline } from '../src/lib/music.ts';
 import { validateProject } from '../src/lib/project-file.ts';
-import { COLUMN_FILLS, columnFillRows } from '../src/data/column-fills.ts';
+import { CHORD_PROGRESSIONS, COLUMN_FILLS, columnFillRows } from '../src/data/column-fills.ts';
 import { fillPatternColumn, repeatPatternCell, setPatternInstrument } from '../src/lib/edit-pattern.ts';
 import { encodeWav } from '../src/audio/export.ts';
 import './metronome.test.js';
@@ -199,20 +199,30 @@ test('portable mood samples retain categories and validated playback envelopes',
 test('column fills replace one track in the current pattern and stay in key', () => {
   const scales=[{root:2,mode:'minor'},{root:11,mode:'major'}];
   assert.ok(COLUMN_FILLS.filter(fill=>fill.group==='Drums').length>=4);
+  assert.ok(CHORD_PROGRESSIONS.length>=6);
+  const popRoots=columnFillRows('bass-roots',{root:0,mode:'major'}).map(cell=>cell?.note);
+  for(const progression of CHORD_PROGRESSIONS){
+    if(progression.id==='pop')continue;
+    assert.notDeepEqual(columnFillRows('bass-roots',{root:0,mode:'major'},progression.id).map(cell=>cell?.note),popRoots,progression.id);
+  }
+  assert.deepEqual(columnFillRows('drums-backbeat',{root:0,mode:'minor'},'cadence'),columnFillRows('drums-backbeat',{root:0,mode:'minor'}));
   for(const fill of COLUMN_FILLS){
+    const progressions=fill.group==='Drums'?['pop']:CHORD_PROGRESSIONS.map(item=>item.id);
     for(const scale of scales){
-      const rows=columnFillRows(fill.id,scale);
+      for(const progression of progressions){
+      const rows=columnFillRows(fill.id,scale,progression);
       assert.equal(rows.length,64);
       assert.ok(rows.some(cell=>cell&&cell.note>=0),fill.id);
       rows.forEach(cell=>{
         if(!cell||cell.note<0)return;
         if(fill.group==='Drums')assert.equal(cell.note,60);
-        else assert.ok(inScale(cell.note,scale.root,scale.mode),`${fill.id} ${cell.note}`);
+        else assert.ok(inScale(cell.note,scale.root,scale.mode),`${fill.id} ${progression} ${cell.note}`);
         assert.ok(LIBRARY.some(sound=>sound.id===cell.instrument));
       });
       rows[0]&&(rows[0].volume=1);
-      const again=columnFillRows(fill.id,scale);
+      const again=columnFillRows(fill.id,scale,progression);
       if(again[0])assert.notEqual(again[0].volume,1);
+      }
     }
   }
   const project=createProject('blank'),id=project.patterns[0].id;
