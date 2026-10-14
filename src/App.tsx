@@ -69,7 +69,7 @@ export default function App() {
 
   const inform = useCallback((message: string) => setNotice(message), []);
   useEffect(() => { if (notice) { const timer = setTimeout(() => setNotice(''), 6000); return () => clearTimeout(timer); } }, [notice]);
-  useEffect(() => { setWholeTrackInstruments(new Set()); }, [project.id]);
+  useEffect(() => { setInstrumentScopes({}); }, [project.id]);
   useEffect(() => {
     const valid = project.patterns.some(p => p.id === editor.patternId);
     if (!valid || editor.cursor.track >= project.trackCount) setEditor(e => ({ ...e, patternId: valid ? e.patternId : project.patterns[0].id, cursor: { ...e.cursor, track: Math.min(e.cursor.track, project.trackCount-1) } }));
@@ -321,7 +321,7 @@ export default function App() {
   };
   const toggleInstrumentScope = (index: number) => {
     if (playing || loadingAudio) return;
-    const next: InstrumentScope = { one: 'all', all: 'same', same: 'one' }[instrumentScopes[index] ?? 'one'];
+    const next = ({ one: 'same', same: 'all', all: 'one' } as const)[instrumentScopes[index] ?? 'one'];
     setInstrumentScopes(previous => ({ ...previous, [index]: next }));
     setSelection(undefined);
     setEditor(e => ({ ...e, cursor:{ ...e.cursor, track:index, field:0 } }));
