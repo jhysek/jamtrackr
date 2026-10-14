@@ -49,6 +49,7 @@ export default function App() {
   const [exportStatus, setExportStatus] = useState('');
   const [sampleRoot, setSampleRoot] = useState(60);
   const [sampleFile, setSampleFile] = useState<File>();
+  const [tempoDraft, setTempoDraft] = useState<string | null>(null);
   const clipboard = useRef<(Cell | null)[][]>([]);
   const keyNotes = useRef(new Map<string, number>());
   const held = useRef(new Map<number, { voice?: Voice; released: boolean; row?: number; track: number; patternId: string }>());
