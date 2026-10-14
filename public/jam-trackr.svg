@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 244 44" fill="none">
+  <title>jam.trackr</title>
+  <desc>A geometric lowercase wordmark with an amber tracker-cell dot.</desc>
+  <g stroke="#f2eedf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M9 18v13c0 6-2 8-7 8"/>
+    <path d="M37 18v15m0-8a8 8 0 1 1-16 0 8 8 0 0 1 16 0"/>
+    <path d="M48 33V18m0 7c0-10 13-10 13 0v8m0-8c0-10 13-10 13 0v8"/>
+    <path d="M99 10v17c0 5 2 6 7 6M92 18h14"/>
+    <path d="M117 33V18m0 7c0-5 4-8 10-7"/>
+    <path d="M153 18v15m0-8a8 8 0 1 1-16 0 8 8 0 0 1 16 0"/>
+    <path d="M179 19a8 8 0 1 0 0 12"/>
+    <path d="M192 9v24m12-15-12 10m5-4 9 9"/>
+    <path d="M219 33V18m0 7c0-5 4-8 10-7"/>
+  </g>
+  <circle cx="9" cy="9" r="2.5" fill="#f2eedf"/>
+  <rect x="83" y="29" width="5" height="5" rx="1.2" fill="#e3b86e"/>
+</svg>

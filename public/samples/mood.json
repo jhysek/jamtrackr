@@ -1,0 +1,1245 @@
+[
+  {
+    "id": "cyber-neon-haze",
+    "name": "Neon haze",
+    "category": "Cyberpunk",
+    "url": "/samples/cyber-neon-haze.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "Warm, wide analog atmosphere.",
+    "tags": [
+      "dark",
+      "neon",
+      "pad",
+      "warm"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "cyber-rain-neon",
+    "name": "Rain-soaked neon",
+    "category": "Cyberpunk",
+    "url": "/samples/cyber-rain-neon.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "Slow detuned pad for a city at night.",
+    "tags": [
+      "city",
+      "night",
+      "cinematic",
+      "pad"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "cyber-dystopia",
+    "name": "Dystopia pulse",
+    "category": "Cyberpunk",
+    "url": "/samples/cyber-dystopia.wav",
+    "rootNote": 36,
+    "gain": 0.68,
+    "description": "A steady mechanical undertow.",
+    "tags": [
+      "dark",
+      "pulse",
+      "industrial"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.06,
+    "release": 1.1
+  },
+  {
+    "id": "cyber-sirens",
+    "name": "Distant sirens",
+    "category": "Cyberpunk",
+    "url": "/samples/cyber-sirens.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "Distant, slowly shifting metallic voices.",
+    "tags": [
+      "eerie",
+      "siren",
+      "tension"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "cyber-machine-heart",
+    "name": "Machine heart",
+    "category": "Cyberpunk",
+    "url": "/samples/cyber-machine-heart.wav",
+    "rootNote": 36,
+    "gain": 0.68,
+    "description": "A low machine with a restless pulse.",
+    "tags": [
+      "machine",
+      "industrial",
+      "pulse"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.06,
+    "release": 1.1
+  },
+  {
+    "id": "cyber-digital-choir",
+    "name": "Digital choir",
+    "category": "Cyberpunk",
+    "url": "/samples/cyber-digital-choir.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "A soft synthetic vocal cloud.",
+    "tags": [
+      "choir",
+      "ethereal",
+      "sci-fi"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "cyber-chrome-cathedral",
+    "name": "Chrome cathedral",
+    "category": "Cyberpunk",
+    "url": "/samples/cyber-chrome-cathedral.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "Cold, resonant metallic layers.",
+    "tags": [
+      "metal",
+      "ominous",
+      "cinematic"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "cyber-data-ghost",
+    "name": "Data ghost",
+    "category": "Cyberpunk",
+    "url": "/samples/cyber-data-ghost.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "Thin, glassy harmonics drifting in space.",
+    "tags": [
+      "ghost",
+      "glass",
+      "mysterious"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "cyber-electric-fog",
+    "name": "Electric fog",
+    "category": "Cyberpunk",
+    "url": "/samples/cyber-electric-fog.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "A grainy pad with a breath of static.",
+    "tags": [
+      "noise",
+      "fog",
+      "dark",
+      "texture"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "cyber-neural-link",
+    "name": "Neural link",
+    "category": "Cyberpunk",
+    "url": "/samples/cyber-neural-link.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "A slowly changing FM signal.",
+    "tags": [
+      "digital",
+      "fm",
+      "sci-fi"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "cyber-megacity",
+    "name": "Megacity brass",
+    "category": "Cyberpunk",
+    "url": "/samples/cyber-megacity.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "A restrained, broad cinematic swell.",
+    "tags": [
+      "brass",
+      "cinematic",
+      "swell"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "cyber-cold-circuit",
+    "name": "Cold circuit",
+    "category": "Cyberpunk",
+    "url": "/samples/cyber-cold-circuit.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "Hollow, sustained electrical harmonics.",
+    "tags": [
+      "hollow",
+      "cold",
+      "sci-fi"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "glitch-buffer",
+    "name": "Buffer underrun",
+    "category": "Glitch",
+    "url": "/samples/glitch-buffer.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "A short burst of broken digital audio.",
+    "tags": [
+      "digital",
+      "broken",
+      "stutter"
+    ],
+    "duration": 0.7,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "glitch-packet-loss",
+    "name": "Packet loss",
+    "category": "Glitch",
+    "url": "/samples/glitch-packet-loss.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "Scattered clicks and missing packets.",
+    "tags": [
+      "click",
+      "sparse",
+      "data"
+    ],
+    "duration": 1.0699773242630386,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "glitch-modem",
+    "name": "Ghost modem",
+    "category": "Glitch",
+    "url": "/samples/glitch-modem.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "A fragment of an imaginary transmission.",
+    "tags": [
+      "modem",
+      "radio",
+      "signal"
+    ],
+    "duration": 1.44,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "glitch-datamosh",
+    "name": "Datamosh",
+    "category": "Glitch",
+    "url": "/samples/glitch-datamosh.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "Crunchy, smeared digital fragments.",
+    "tags": [
+      "crunch",
+      "distortion",
+      "data"
+    ],
+    "duration": 1.8099773242630386,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "glitch-granular-rain",
+    "name": "Granular rain",
+    "category": "Glitch",
+    "url": "/samples/glitch-granular-rain.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "Tiny electronic grains falling in stereo.",
+    "tags": [
+      "granular",
+      "rain",
+      "texture"
+    ],
+    "duration": 2.18,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "glitch-short-circuit",
+    "name": "Short circuit",
+    "category": "Glitch",
+    "url": "/samples/glitch-short-circuit.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "A sharp electrical malfunction.",
+    "tags": [
+      "electric",
+      "spark",
+      "industrial"
+    ],
+    "duration": 2.5499773242630384,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "glitch-broken-radio",
+    "name": "Broken radio",
+    "category": "Glitch",
+    "url": "/samples/glitch-broken-radio.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "Filtered static and unstable tuning.",
+    "tags": [
+      "radio",
+      "static",
+      "noise"
+    ],
+    "duration": 0.7,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "glitch-static-burst",
+    "name": "Static burst",
+    "category": "Glitch",
+    "url": "/samples/glitch-static-burst.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "A soft-edged burst of digital static.",
+    "tags": [
+      "static",
+      "noise",
+      "transition"
+    ],
+    "duration": 1.0699773242630386,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "glitch-servo",
+    "name": "Faulty servo",
+    "category": "Glitch",
+    "url": "/samples/glitch-servo.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "A small machine trying to wake up.",
+    "tags": [
+      "servo",
+      "robot",
+      "industrial"
+    ],
+    "duration": 1.44,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "glitch-stutter",
+    "name": "Memory stutter",
+    "category": "Glitch",
+    "url": "/samples/glitch-stutter.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "A repeating, decaying signal fragment.",
+    "tags": [
+      "repeat",
+      "stutter",
+      "digital"
+    ],
+    "duration": 1.8099773242630386,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "glitch-clock-error",
+    "name": "Clock error",
+    "category": "Glitch",
+    "url": "/samples/glitch-clock-error.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "Oddly spaced electronic ticks.",
+    "tags": [
+      "clock",
+      "tick",
+      "minimal"
+    ],
+    "duration": 2.18,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "glitch-debris",
+    "name": "Digital debris",
+    "category": "Glitch",
+    "url": "/samples/glitch-debris.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "Loose shards of a corrupted signal.",
+    "tags": [
+      "debris",
+      "glitchy",
+      "broken"
+    ],
+    "duration": 2.5499773242630384,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "atmo-deep-space",
+    "name": "Deep space",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-deep-space.wav",
+    "rootNote": 36,
+    "gain": 0.68,
+    "description": "A deep, slowly breathing space drone.",
+    "tags": [
+      "drone",
+      "dark",
+      "space",
+      "long"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-reactor",
+    "name": "Reactor room",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-reactor.wav",
+    "rootNote": 24,
+    "gain": 0.68,
+    "description": "Low industrial hum with a distant whine.",
+    "tags": [
+      "hum",
+      "rumble",
+      "industrial",
+      "machine"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-server",
+    "name": "Server room",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-server.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "Filtered fan noise and electrical air.",
+    "tags": [
+      "hum",
+      "fan",
+      "noise",
+      "industrial"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-ship-engine",
+    "name": "Ship engine",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-ship-engine.wav",
+    "rootNote": 24,
+    "gain": 0.68,
+    "description": "A heavy engine heard through a bulkhead.",
+    "tags": [
+      "engine",
+      "rumble",
+      "space",
+      "dark"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-wind-tunnel",
+    "name": "Wind tunnel",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-wind-tunnel.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "Wide, soft, slowly moving wind.",
+    "tags": [
+      "wind",
+      "noise",
+      "air",
+      "long"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-abyss",
+    "name": "Abyssal current",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-abyss.wav",
+    "rootNote": 24,
+    "gain": 0.68,
+    "description": "A dark underwater current.",
+    "tags": [
+      "underwater",
+      "dark",
+      "drone",
+      "low"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-haunted-air",
+    "name": "Haunted air",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-haunted-air.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "An uneasy, whispering harmonic layer.",
+    "tags": [
+      "horror",
+      "ghost",
+      "eerie",
+      "tension"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-ice-cavern",
+    "name": "Ice cavern",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-ice-cavern.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "Cold glass-like air with a long shimmer.",
+    "tags": [
+      "ice",
+      "cave",
+      "shimmer",
+      "mysterious"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-city-rain",
+    "name": "City rain texture",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-city-rain.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "Synthesized rain behind a distant city.",
+    "tags": [
+      "rain",
+      "city",
+      "noise",
+      "ambient"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-desert-wind",
+    "name": "Desert wind",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-desert-wind.wav",
+    "rootNote": 36,
+    "gain": 0.68,
+    "description": "Warm, low, gently shifting wind.",
+    "tags": [
+      "wind",
+      "desert",
+      "warm",
+      "ambient"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-rusty-vent",
+    "name": "Rusty ventilation",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-rusty-vent.wav",
+    "rootNote": 36,
+    "gain": 0.68,
+    "description": "A creaking mechanical air duct.",
+    "tags": [
+      "industrial",
+      "vent",
+      "hum",
+      "rust"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-magnetic-field",
+    "name": "Magnetic field",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-magnetic-field.wav",
+    "rootNote": 36,
+    "gain": 0.68,
+    "description": "A softly beating electrical field.",
+    "tags": [
+      "electric",
+      "hum",
+      "pulse",
+      "long"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-submerged",
+    "name": "Submerged",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-submerged.wav",
+    "rootNote": 36,
+    "gain": 0.68,
+    "description": "Muted low harmonics for quiet exploration.",
+    "tags": [
+      "underwater",
+      "calm",
+      "exploration"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-starlight",
+    "name": "Starlight",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-starlight.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "Light, open, slowly shifting overtones.",
+    "tags": [
+      "space",
+      "calm",
+      "ethereal",
+      "bright"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-radio-horizon",
+    "name": "Radio horizon",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-radio-horizon.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "A faraway signal buried in soft noise.",
+    "tags": [
+      "radio",
+      "signal",
+      "mystery",
+      "noise"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "atmo-forest-night",
+    "name": "Night forest texture",
+    "category": "Atmosphere",
+    "url": "/samples/atmo-forest-night.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "Soft synthetic air with distant chirps.",
+    "tags": [
+      "night",
+      "forest",
+      "quiet",
+      "ambient"
+    ],
+    "duration": 8.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 8.349977324263039
+    },
+    "attack": 0.65,
+    "release": 1.1
+  },
+  {
+    "id": "strings-analog",
+    "name": "Analog strings",
+    "category": "Strings",
+    "url": "/samples/strings-analog.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "Warm synthetic strings with a slow bow.",
+    "tags": [
+      "analog",
+      "warm",
+      "pad",
+      "sustain"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.35,
+    "release": 0.7
+  },
+  {
+    "id": "strings-glass",
+    "name": "Glass strings",
+    "category": "Strings",
+    "url": "/samples/strings-glass.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "A bright, fragile string-like layer.",
+    "tags": [
+      "glass",
+      "bright",
+      "ethereal"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.35,
+    "release": 0.7
+  },
+  {
+    "id": "strings-shadow",
+    "name": "Shadow strings",
+    "category": "Strings",
+    "url": "/samples/strings-shadow.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "Dark, low synthetic string harmonics.",
+    "tags": [
+      "dark",
+      "horror",
+      "tension"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.35,
+    "release": 0.7
+  },
+  {
+    "id": "strings-frozen",
+    "name": "Frozen strings",
+    "category": "Strings",
+    "url": "/samples/strings-frozen.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "An icy, still string-like pad.",
+    "tags": [
+      "ice",
+      "cold",
+      "pad"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.35,
+    "release": 0.7
+  },
+  {
+    "id": "strings-tape",
+    "name": "Tape strings",
+    "category": "Strings",
+    "url": "/samples/strings-tape.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "Soft, imperfect vintage string texture.",
+    "tags": [
+      "tape",
+      "vintage",
+      "warm"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.35,
+    "release": 0.7
+  },
+  {
+    "id": "strings-slow-bow",
+    "name": "Slow bow pad",
+    "category": "Strings",
+    "url": "/samples/strings-slow-bow.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "A very gentle string swell.",
+    "tags": [
+      "slow",
+      "swell",
+      "cinematic",
+      "long"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.35,
+    "release": 0.7
+  },
+  {
+    "id": "strings-octave",
+    "name": "Octave strings",
+    "category": "Strings",
+    "url": "/samples/strings-octave.wav",
+    "rootNote": 48,
+    "gain": 0.68,
+    "description": "Layered low and high synthetic strings.",
+    "tags": [
+      "octave",
+      "cinematic",
+      "wide"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.35,
+    "release": 0.7
+  },
+  {
+    "id": "strings-ghost",
+    "name": "Ghost strings",
+    "category": "Strings",
+    "url": "/samples/strings-ghost.wav",
+    "rootNote": 60,
+    "gain": 0.68,
+    "description": "Hollow bow-like harmonics and air.",
+    "tags": [
+      "ghost",
+      "horror",
+      "eerie"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.35,
+    "release": 0.7
+  },
+  {
+    "id": "bass-long-sub",
+    "name": "Endless sub",
+    "category": "Bass",
+    "url": "/samples/bass-long-sub.wav",
+    "rootNote": 24,
+    "gain": 0.68,
+    "description": "Clean, sustained sub. Try octave 1 or 2.",
+    "tags": [
+      "long",
+      "sub",
+      "sustain",
+      "deep"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.05,
+    "release": 0.18
+  },
+  {
+    "id": "bass-long-dread",
+    "name": "Dread bass",
+    "category": "Bass",
+    "url": "/samples/bass-long-dread.wav",
+    "rootNote": 36,
+    "gain": 0.68,
+    "description": "A low sustained note with a dark growl.",
+    "tags": [
+      "long",
+      "dark",
+      "horror",
+      "growl"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.05,
+    "release": 0.18
+  },
+  {
+    "id": "bass-long-reactor",
+    "name": "Reactor bass",
+    "category": "Bass",
+    "url": "/samples/bass-long-reactor.wav",
+    "rootNote": 24,
+    "gain": 0.68,
+    "description": "A heavy, restrained industrial foundation.",
+    "tags": [
+      "long",
+      "industrial",
+      "hum",
+      "deep"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.05,
+    "release": 0.18
+  },
+  {
+    "id": "bass-long-warm",
+    "name": "Warm sustain bass",
+    "category": "Bass",
+    "url": "/samples/bass-long-warm.wav",
+    "rootNote": 36,
+    "gain": 0.68,
+    "description": "Round, soft bass that keeps holding.",
+    "tags": [
+      "long",
+      "warm",
+      "sustain",
+      "calm"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.05,
+    "release": 0.18
+  },
+  {
+    "id": "bass-long-razor",
+    "name": "Razor bass",
+    "category": "Bass",
+    "url": "/samples/bass-long-razor.wav",
+    "rootNote": 36,
+    "gain": 0.68,
+    "description": "Edgy harmonic bass for tense scenes.",
+    "tags": [
+      "long",
+      "cyberpunk",
+      "distortion"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.05,
+    "release": 0.18
+  },
+  {
+    "id": "bass-long-abyss",
+    "name": "Abyss sub",
+    "category": "Bass",
+    "url": "/samples/bass-long-abyss.wav",
+    "rootNote": 24,
+    "gain": 0.68,
+    "description": "An almost invisible low foundation.",
+    "tags": [
+      "long",
+      "sub",
+      "deep",
+      "underwater"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.05,
+    "release": 0.18
+  },
+  {
+    "id": "bass-long-magnetic",
+    "name": "Magnetic bass",
+    "category": "Bass",
+    "url": "/samples/bass-long-magnetic.wav",
+    "rootNote": 36,
+    "gain": 0.68,
+    "description": "Slowly moving, metallic low harmonics.",
+    "tags": [
+      "long",
+      "fm",
+      "electric",
+      "sustain"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.05,
+    "release": 0.18
+  },
+  {
+    "id": "bass-long-growl",
+    "name": "Slow growl",
+    "category": "Bass",
+    "url": "/samples/bass-long-growl.wav",
+    "rootNote": 36,
+    "gain": 0.68,
+    "description": "A gradually opening bass texture.",
+    "tags": [
+      "long",
+      "dark",
+      "growl",
+      "sustain"
+    ],
+    "duration": 6.6,
+    "source": "jam.trackr original — scripts/generate-mood-samples.mjs",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.34997732426303857,
+      "end": 6.349977324263039
+    },
+    "attack": 0.05,
+    "release": 0.18
+  }
+]

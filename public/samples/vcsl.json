@@ -1,0 +1,82 @@
+[
+  {
+    "id": "piano",
+    "name": "Steinway piano",
+    "category": "Keys",
+    "url": "/samples/piano.wav",
+    "rootNote": 60,
+    "gain": 0.85,
+    "source": "Versilian Studios — VCSL, https://github.com/sgossner/VCSL",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "harp",
+    "name": "Concert harp",
+    "category": "Acoustic",
+    "url": "/samples/harp.wav",
+    "rootNote": 72,
+    "gain": 0.85,
+    "source": "Versilian Studios — VCSL, https://github.com/sgossner/VCSL",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "marimba",
+    "name": "Marimba",
+    "category": "Acoustic",
+    "url": "/samples/marimba.wav",
+    "rootNote": 60,
+    "gain": 0.85,
+    "source": "Versilian Studios — VCSL, https://github.com/sgossner/VCSL",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "glockenspiel",
+    "name": "Glockenspiel",
+    "category": "Acoustic",
+    "url": "/samples/glockenspiel.wav",
+    "rootNote": 72,
+    "gain": 0.85,
+    "source": "Versilian Studios — VCSL, https://github.com/sgossner/VCSL",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "kalimba",
+    "name": "Kalimba",
+    "category": "Acoustic",
+    "url": "/samples/kalimba.wav",
+    "rootNote": 59,
+    "gain": 0.85,
+    "source": "Versilian Studios — VCSL, https://github.com/sgossner/VCSL",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "recorder",
+    "name": "Alto recorder",
+    "category": "Acoustic",
+    "url": "/samples/recorder.wav",
+    "rootNote": 72,
+    "gain": 0.85,
+    "source": "Versilian Studios — VCSL, https://github.com/sgossner/VCSL",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "acoustic-snare",
+    "name": "Acoustic snare",
+    "category": "Drums",
+    "url": "/samples/acoustic-snare.wav",
+    "rootNote": 60,
+    "gain": 0.85,
+    "source": "Versilian Studios — VCSL, https://github.com/sgossner/VCSL",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "acoustic-kick",
+    "name": "Acoustic kick",
+    "category": "Drums",
+    "url": "/samples/acoustic-kick.wav",
+    "rootNote": 60,
+    "gain": 0.85,
+    "source": "Versilian Studios — VCSL, https://github.com/sgossner/VCSL",
+    "license": "CC0-1.0"
+  }
+]

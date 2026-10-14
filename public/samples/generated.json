@@ -1,0 +1,650 @@
+[
+  {
+    "id": "kick-soft",
+    "name": "Soft kick",
+    "category": "Drums",
+    "url": "/samples/kick-soft.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "kick-punch",
+    "name": "Punch kick",
+    "category": "Drums",
+    "url": "/samples/kick-punch.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "kick-deep",
+    "name": "Deep kick",
+    "category": "Drums",
+    "url": "/samples/kick-deep.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "kick-808",
+    "name": "Sub kick",
+    "category": "Drums",
+    "url": "/samples/kick-808.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "kick-chip",
+    "name": "Pixel kick",
+    "category": "Chiptune",
+    "url": "/samples/kick-chip.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "kick-wood",
+    "name": "Wood kick",
+    "category": "Drums",
+    "url": "/samples/kick-wood.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "snare-soft",
+    "name": "Soft snare",
+    "category": "Drums",
+    "url": "/samples/snare-soft.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "snare-crisp",
+    "name": "Crisp snare",
+    "category": "Drums",
+    "url": "/samples/snare-crisp.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "snare-chip",
+    "name": "Pixel snare",
+    "category": "Chiptune",
+    "url": "/samples/snare-chip.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "clap",
+    "name": "Hand clap",
+    "category": "Drums",
+    "url": "/samples/clap.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "hat-tight",
+    "name": "Tight hat",
+    "category": "Drums",
+    "url": "/samples/hat-tight.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "hat-open",
+    "name": "Open hat",
+    "category": "Drums",
+    "url": "/samples/hat-open.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "shaker",
+    "name": "Shaker",
+    "category": "Drums",
+    "url": "/samples/shaker.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "tom-low",
+    "name": "Low tom",
+    "category": "Drums",
+    "url": "/samples/tom-low.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "tom-mid",
+    "name": "Mid tom",
+    "category": "Drums",
+    "url": "/samples/tom-mid.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "tom-high",
+    "name": "High tom",
+    "category": "Drums",
+    "url": "/samples/tom-high.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "rim",
+    "name": "Rimshot",
+    "category": "Drums",
+    "url": "/samples/rim.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "click",
+    "name": "Tiny click",
+    "category": "Drums",
+    "url": "/samples/click.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "cowbell",
+    "name": "Cowbell",
+    "category": "Drums",
+    "url": "/samples/cowbell.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "crash",
+    "name": "Soft crash",
+    "category": "Drums",
+    "url": "/samples/crash.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "bass-round",
+    "name": "Round bass",
+    "category": "Bass",
+    "url": "/samples/bass-round.wav",
+    "rootNote": 36,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "bass-dark",
+    "name": "Dark bass",
+    "category": "Bass",
+    "url": "/samples/bass-dark.wav",
+    "rootNote": 36,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "bass-arcade",
+    "name": "Arcade bass",
+    "category": "Chiptune",
+    "url": "/samples/bass-arcade.wav",
+    "rootNote": 36,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "bass-sub",
+    "name": "Sub bass",
+    "category": "Bass",
+    "url": "/samples/bass-sub.wav",
+    "rootNote": 36,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "bass-rubber",
+    "name": "Rubber bass",
+    "category": "Bass",
+    "url": "/samples/bass-rubber.wav",
+    "rootNote": 36,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "bass-fm",
+    "name": "FM bass",
+    "category": "Bass",
+    "url": "/samples/bass-fm.wav",
+    "rootNote": 36,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "bass-pluck",
+    "name": "Plucked bass",
+    "category": "Bass",
+    "url": "/samples/bass-pluck.wav",
+    "rootNote": 36,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "bass-warm",
+    "name": "Warm bass",
+    "category": "Bass",
+    "url": "/samples/bass-warm.wav",
+    "rootNote": 36,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "pad-cloud",
+    "name": "Cloud pad",
+    "category": "Synthwave",
+    "url": "/samples/pad-cloud.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.2981360017717715,
+      "end": 1.7009041126722864
+    }
+  },
+  {
+    "id": "pad-dark",
+    "name": "Midnight pad",
+    "category": "Synthwave",
+    "url": "/samples/pad-dark.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.2981360017717715,
+      "end": 1.7009041126722864
+    }
+  },
+  {
+    "id": "pad-warm",
+    "name": "Warm pad",
+    "category": "Synthwave",
+    "url": "/samples/pad-warm.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.2981360017717715,
+      "end": 1.7009041126722864
+    }
+  },
+  {
+    "id": "lead-pixel",
+    "name": "Pixel lead",
+    "category": "Chiptune",
+    "url": "/samples/lead-pixel.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.2981360017717715,
+      "end": 1.7009041126722864
+    }
+  },
+  {
+    "id": "lead-neon",
+    "name": "Neon lead",
+    "category": "Synthwave",
+    "url": "/samples/lead-neon.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.2981360017717715,
+      "end": 1.7009041126722864
+    }
+  },
+  {
+    "id": "lead-soft",
+    "name": "Soft lead",
+    "category": "Synthwave",
+    "url": "/samples/lead-soft.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.2981360017717715,
+      "end": 1.7009041126722864
+    }
+  },
+  {
+    "id": "pluck-crystal",
+    "name": "Crystal pluck",
+    "category": "Synthwave",
+    "url": "/samples/pluck-crystal.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "pluck-dusk",
+    "name": "Dusk pluck",
+    "category": "Synthwave",
+    "url": "/samples/pluck-dusk.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "pluck-wood",
+    "name": "Wood pluck",
+    "category": "Synthwave",
+    "url": "/samples/pluck-wood.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "arp-crystal",
+    "name": "Crystal arp",
+    "category": "Synthwave",
+    "url": "/samples/arp-crystal.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "bell-digital",
+    "name": "Digital bell",
+    "category": "Synthwave",
+    "url": "/samples/bell-digital.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "strings-soft",
+    "name": "Soft strings",
+    "category": "Synthwave",
+    "url": "/samples/strings-soft.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.2981360017717715,
+      "end": 1.7009041126722864
+    }
+  },
+  {
+    "id": "epiano",
+    "name": "Electric piano",
+    "category": "Keys",
+    "url": "/samples/epiano.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "organ",
+    "name": "Little organ",
+    "category": "Keys",
+    "url": "/samples/organ.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.2981360017717715,
+      "end": 1.7009041126722864
+    }
+  },
+  {
+    "id": "toy-piano",
+    "name": "Toy piano",
+    "category": "Keys",
+    "url": "/samples/toy-piano.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "celesta",
+    "name": "Celesta",
+    "category": "Keys",
+    "url": "/samples/celesta.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "fx-rise",
+    "name": "Rising star",
+    "category": "FX",
+    "url": "/samples/fx-rise.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "fx-fall",
+    "name": "Falling star",
+    "category": "FX",
+    "url": "/samples/fx-fall.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "fx-coin",
+    "name": "Coin pickup",
+    "category": "FX",
+    "url": "/samples/fx-coin.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "fx-laser",
+    "name": "Laser",
+    "category": "FX",
+    "url": "/samples/fx-laser.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "fx-power",
+    "name": "Power up",
+    "category": "FX",
+    "url": "/samples/fx-power.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "fx-glitch",
+    "name": "Glitch",
+    "category": "FX",
+    "url": "/samples/fx-glitch.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "fx-wind",
+    "name": "Soft wind",
+    "category": "FX",
+    "url": "/samples/fx-wind.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "fx-hit",
+    "name": "Impact",
+    "category": "FX",
+    "url": "/samples/fx-hit.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "chip-pulse12",
+    "name": "8-bit pulse 12%",
+    "category": "Chiptune",
+    "url": "/samples/chip-pulse12.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.2981360017717715,
+      "end": 1.7009041126722864
+    }
+  },
+  {
+    "id": "chip-pulse25",
+    "name": "8-bit pulse 25%",
+    "category": "Chiptune",
+    "url": "/samples/chip-pulse25.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.2981360017717715,
+      "end": 1.7009041126722864
+    }
+  },
+  {
+    "id": "chip-pulse50",
+    "name": "8-bit square",
+    "category": "Chiptune",
+    "url": "/samples/chip-pulse50.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.2981360017717715,
+      "end": 1.7009041126722864
+    }
+  },
+  {
+    "id": "chip-triangle",
+    "name": "8-bit triangle bass",
+    "category": "Chiptune",
+    "url": "/samples/chip-triangle.wav",
+    "rootNote": 36,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.3057805146377144,
+      "end": 1.6970818562393148
+    }
+  },
+  {
+    "id": "chip-arp",
+    "name": "8-bit arpeggio",
+    "category": "Chiptune",
+    "url": "/samples/chip-arp.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "chip-bell",
+    "name": "8-bit bell",
+    "category": "Chiptune",
+    "url": "/samples/chip-bell.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "chip-pluck",
+    "name": "8-bit pluck",
+    "category": "Chiptune",
+    "url": "/samples/chip-pluck.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "chip-noise",
+    "name": "8-bit noise",
+    "category": "Chiptune",
+    "url": "/samples/chip-noise.wav",
+    "rootNote": 60,
+    "gain": 0.7,
+    "source": "jam.trackr original — scripts/generate-samples.py",
+    "license": "CC0-1.0"
+  }
+]

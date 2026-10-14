@@ -1,0 +1,62 @@
+# jam.trackr
+
+A small, local-first music tracker for making game-jam soundtracks. React, TypeScript, Vite and Web Audio. No account, backend, or sample-service API keys.
+
+```sh
+npm install
+npm run dev
+```
+
+Open the URL printed by Vite. `npm run build` creates a static `dist/` folder; `npm run preview` serves that build. Serve at the domain root over HTTPS or localhost (opening `index.html` directly does not work).
+
+## Make a soundtrack
+
+1. Choose one of six starting projects, including Synthwave and Chiptune, or start empty.
+2. Press **Space** to listen. Choose a track and sound; **Enter** toggles preview / note writing. Use **Z–M** and **Q–U** as a piano.
+3. Duplicate patterns and add them to the arrangement to build a full song.
+4. Export a pattern or full song to WAV or MP3. Use **WAV + Make it a loop** for a game-engine loop.
+
+Every pattern has 64 rows. Four rows make a beat; 16 make a bar. In **Preview mode**, hold several keyboard keys at once to try chords; releasing a key ends only that note. Previewing does not write notes. Writing and live recording use one note per track; use multiple tracks to write chords. Increasing to 8/12/16 tracks reveals additional lanes. Reducing the count preserves the hidden notes and mixer settings.
+
+Pick sounds in **Sound library**. The **One / All** icon switch in each track header controls which notes change: **One** replaces the selected note; switching to **All** immediately applies the already selected library sound to the entire column, then applies subsequent library choices to all its notes. The switch also selects that track without losing your chosen sound. Only the current pattern changes. Pitches, volumes, empty rows and OFF markers stay intact; the default for new notes changes too. One Undo restores the edit. Preview buttons only audition sounds. Each track starts in One mode when opening a project; Mixed sounds indicates a column with multiple instruments.
+
+All pitches are available by default. Scale tones are highlighted; **In-key only** optionally blocks out-of-scale notes (except drums). Older saved projects retain their existing setting.
+
+**Shift+Enter** records into the selected track with a four-beat count-in and nearest-row quantization. Playback changes to pattern mode for recording. **Backspace** clears the current cell/block and moves one row up; **Delete** clears without moving. Arrow keys and Tab navigate, Shift+arrows select, Ctrl/Cmd+C/X/V copy/cut/paste, Ctrl/Cmd+Z and Shift+Z undo/redo. `?` opens all shortcuts.
+
+Toggle **Metronome** beside Record to hear every beat while recording, with a higher click on the first beat of each bar. It can be switched on or off during recording, and the choice autosaves with the project. The four-beat count-in stays on. Clicks are monitoring only and are never added to notes or WAV / MP3 exports.
+
+To fill a drum rhythm quickly, select a note and open the **repeat icon on that row**, beside the SOUND field. Choose **Every 2 rows**, **Every 4 rows** or **Every 8 rows**. Repeat first clears notes below with the same pitch, sample and volume, then copies the selected note down the same track at the new interval, replacing cells at those positions. Switching from every 2 to every 4 rows removes the old off-grid copies. Other rows, earlier notes, tracks and patterns stay intact. One Undo restores the entire edit.
+
+## Saving and files
+
+Projects and editor position autosave to IndexedDB one second after the last change. The last project is restored on reload. Switching projects flushes the previous save first. Failed saves are shown with Retry and Download project actions. Your last successful database transaction is preserved.
+
+**My projects** lists locally saved projects. **Save file** downloads a portable `.trackr` JSON file including every used sample. Importing a project makes a new local copy. WAV imports include a root-note setting and are stored inside the project. Maximum imported WAV size is 25 MB; maximum imported project size is 64 MB. Project data is validated before replacing the current project.
+
+Browser storage belongs to this browser and origin. Download a project file for backups, sharing, or moving to another browser. Live playback stops when the page is hidden to avoid background timer throttling; reopening resumes editing, not playback.
+
+## Audio and samples
+
+132 built-in CC0 instruments: 116 original synthesized drums, basses, synthwave / chiptune / cyberpunk sounds, glitch effects and atmospheric textures, plus eight edited VCSL recordings and eight natural string recordings from VSCO 2 Community Edition. Samples and fonts are served with the app; no external assets are requested during use.
+
+- Original starter samples can be rebuilt using `python3 scripts/generate-samples.py` (Python standard library only). The 56 additional stereo mood instruments can be rebuilt using `node scripts/generate-mood-samples.mjs` (Node built-ins only).
+- VCSL and VSCO string recordings and their exact source paths are documented in [public/samples/SOURCES.md](public/samples/SOURCES.md). The edited WAVs are checked in; no download step is needed to run the app.
+- **Cyberpunk**, **Glitch**, **Strings** and **Atmosphere** filters group the mood instruments. Search also matches descriptions and tags such as `dark`, `industrial`, `drone`, `long`, `wind`, `space`, and `ethereal`.
+- **Sustain** sounds keep playing until a new note or OFF. To end a sustained note, select a later row in the same track and click **Insert OFF** in the editor toolbar, or press the backtick key (`). Hold a keyboard key to preview them; the library preview button plays three seconds before releasing. New long pads use gradual attack and release envelopes, and the source loops are periodic or crossfaded to avoid seam clicks.
+- Audio is resampled for pitch, so transposition changes duration as in a traditional tracker. Acoustic samples are single-zone starter instruments.
+- Playback uses a Web Audio clock with a 100 ms scheduling horizon and an independent visual playhead. A small master compressor provides mix headroom.
+- Export uses the same voice / mixer graph in `OfflineAudioContext`. WAV is stereo 44.1 kHz / 16-bit PCM; MP3 is 192 kbps, encoded in a worker using the bundled LAME WASM binary.
+- Loop export renders three cycles and extracts the middle cycle, including notes wrapping into the next repetition. MP3 encoders / game players may introduce padding; WAV is recommended for seamless looping.
+
+## Verification
+
+```sh
+npm test
+npm run build
+npm audit
+```
+
+The tests cover all templates, sample integrity and licenses, timing and quantization, note-off and pattern boundaries, mute/solo, import validation and WAV encoding. Browser verification covers actual WAV/MP3 downloads, keyboard entry, undo/redo and autosave restoration. Safari and Firefox should be checked on their target devices before public release.
+
+Third-party notices are included in [public/THIRD-PARTY-NOTICES.txt](public/THIRD-PARTY-NOTICES.txt). This first version does not include MIDI, plugin hosting or MOD/XM compatibility.

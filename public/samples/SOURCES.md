@@ -1,0 +1,29 @@
+# Bundled sample sources
+
+All built-in audio is CC0-1.0. See CC0-LICENSE.txt.
+
+60 original starter sounds are reproducible with `scripts/generate-samples.py`; 56 additional stereo mood sounds with `scripts/generate-mood-samples.mjs`. They are dedicated to the public domain under CC0-1.0.
+
+Eight VCSL samples by Versilian Studios and contributors, retrieved from https://github.com/sgossner/VCSL at commit c1ea7bcc3c7309650ab0da9d15c9cd1fbc4a4c7e. Edited using `scripts/prepare-vcsl.py`: converted to mono / 16-bit PCM, leading silence trimmed, capped at six seconds, peak-balanced to 70%, short edge fades. No pitch changes.
+
+- `piano.wav`: `Chordophones/Zithers/Grand Piano, Steinway B/NoSus/JHPiano_NoSus_Close_C4_vl3_rr1.wav`
+- `harp.wav`: `Chordophones/Composite Chordophones/Concert Harp/KSHarp_C5_mf1.wav`
+- `marimba.wav`: `Idiophones/Struck Idiophones/Marimba/Marimba_hit_Outrigger_C4_med_01.wav`
+- `glockenspiel.wav`: `Idiophones/Struck Idiophones/Glockenspiel/glock_medium_C5_01.wav`
+- `kalimba.wav`: `Idiophones/Plucked Idiophones/Kalimba, Kenya/Mbira6_Normal_MainSpirit_B3_k3_vl3_rr2.wav`
+- `recorder.wav`: `Aerophones/Edge-blown Aerophones/Baroque Alto Recorder/Staccato/AltRecorder_Stac_C5_rr1_Main.wav`
+- `acoustic-snare.wav`: `Membranophones/Struck Membranophones/Legacy Snares/OldSnare/snare_mf1.wav`
+- `acoustic-kick.wav`: `Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_mf1.wav`
+
+## Natural strings
+
+Eight recordings from VSCO 2 Community Edition, by Versilian Studios and contributors. Source: https://github.com/sgossner/VSCO-2-CE at commit 440300901dfe9275fd84e0b7763af1f8443ae62e. CC0 license confirmed at https://versilian-studios.com/vsco-community/. Prepared with `scripts/prepare-strings.py`: preserve the original channel image and pitch, convert to 16-bit PCM, trim leading silence, peak-balance to 68%, add a 200 ms crossfade loop to sustained articulations. Pizzicato remains a one-shot.
+
+- `strings-violin-solo.wav`: `Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_C4_p.wav`
+- `strings-violin-ensemble.wav`: `Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav`
+- `strings-viola-ensemble.wav`: `Strings/Viola Section/susvib/ViolaEns_susvib_C4_v1_1.wav`
+- `strings-cello-ensemble.wav`: `Strings/Cello Section/susvib/susvib_C3_v1_1.wav`
+- `strings-violin-tremolo.wav`: `Strings/Solo Violin/Trem/LLVln_trem_C4_v1_rr1.wav`
+- `strings-cello-tremolo.wav`: `Strings/Cello Section/trem/trem_C3_v1_1.wav`
+- `strings-violin-pizz.wav`: `Strings/Solo Violin/Pizz/LLVln_Pizz_C4_p_RR1.wav`
+- `strings-contrabass.wav`: `Strings/Solo Contrabass/SusNV/BKCtbss_SusNV_C1_v1_rr1.wav`

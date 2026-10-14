@@ -1,0 +1,188 @@
+[
+  {
+    "id": "strings-violin-solo",
+    "name": "Soft solo violin",
+    "category": "Strings",
+    "url": "/samples/strings-violin-solo.wav",
+    "rootNote": 60,
+    "gain": 0.8,
+    "description": "Soft solo bow for intimate, emotional scenes.",
+    "tags": [
+      "orchestral",
+      "bowed",
+      "cinematic",
+      "acoustic"
+    ],
+    "duration": 4.45,
+    "source": "Versilian Studios — VSCO 2 Community Edition, https://github.com/sgossner/VSCO-2-CE",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.95,
+      "end": 4.25
+    },
+    "attack": 0.04,
+    "release": 0.55
+  },
+  {
+    "id": "strings-violin-ensemble",
+    "name": "Violin ensemble",
+    "category": "Strings",
+    "url": "/samples/strings-violin-ensemble.wav",
+    "rootNote": 60,
+    "gain": 0.8,
+    "description": "A sustained, natural violin section.",
+    "tags": [
+      "orchestral",
+      "bowed",
+      "cinematic",
+      "acoustic"
+    ],
+    "duration": 4.45,
+    "source": "Versilian Studios — VSCO 2 Community Edition, https://github.com/sgossner/VSCO-2-CE",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.95,
+      "end": 4.25
+    },
+    "attack": 0.04,
+    "release": 0.55
+  },
+  {
+    "id": "strings-viola-ensemble",
+    "name": "Warm viola ensemble",
+    "category": "Strings",
+    "url": "/samples/strings-viola-ensemble.wav",
+    "rootNote": 60,
+    "gain": 0.8,
+    "description": "A mellow viola section for warm layers.",
+    "tags": [
+      "orchestral",
+      "bowed",
+      "cinematic",
+      "acoustic"
+    ],
+    "duration": 4.45,
+    "source": "Versilian Studios — VSCO 2 Community Edition, https://github.com/sgossner/VSCO-2-CE",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.95,
+      "end": 4.25
+    },
+    "attack": 0.04,
+    "release": 0.55
+  },
+  {
+    "id": "strings-cello-ensemble",
+    "name": "Low cello ensemble",
+    "category": "Strings",
+    "url": "/samples/strings-cello-ensemble.wav",
+    "rootNote": 48,
+    "gain": 0.8,
+    "description": "Natural low strings for depth and tension.",
+    "tags": [
+      "orchestral",
+      "bowed",
+      "cinematic",
+      "acoustic"
+    ],
+    "duration": 4.45,
+    "source": "Versilian Studios — VSCO 2 Community Edition, https://github.com/sgossner/VSCO-2-CE",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.95,
+      "end": 4.25
+    },
+    "attack": 0.04,
+    "release": 0.55
+  },
+  {
+    "id": "strings-violin-tremolo",
+    "name": "Violin tremolo",
+    "category": "Strings",
+    "url": "/samples/strings-violin-tremolo.wav",
+    "rootNote": 60,
+    "gain": 0.8,
+    "description": "A trembling bow for suspense and uneasy scenes.",
+    "tags": [
+      "orchestral",
+      "bowed",
+      "cinematic",
+      "acoustic"
+    ],
+    "duration": 4.45,
+    "source": "Versilian Studios — VSCO 2 Community Edition, https://github.com/sgossner/VSCO-2-CE",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.95,
+      "end": 4.25
+    },
+    "attack": 0.04,
+    "release": 0.55
+  },
+  {
+    "id": "strings-cello-tremolo",
+    "name": "Cello tremolo",
+    "category": "Strings",
+    "url": "/samples/strings-cello-tremolo.wav",
+    "rootNote": 48,
+    "gain": 0.8,
+    "description": "Low bowed movement for a dark atmosphere.",
+    "tags": [
+      "orchestral",
+      "bowed",
+      "cinematic",
+      "acoustic"
+    ],
+    "duration": 4.45,
+    "source": "Versilian Studios — VSCO 2 Community Edition, https://github.com/sgossner/VSCO-2-CE",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.95,
+      "end": 4.25
+    },
+    "attack": 0.04,
+    "release": 0.55
+  },
+  {
+    "id": "strings-violin-pizz",
+    "name": "Violin pizzicato",
+    "category": "Strings",
+    "url": "/samples/strings-violin-pizz.wav",
+    "rootNote": 60,
+    "gain": 0.8,
+    "description": "A short plucked violin for light or sneaky motifs.",
+    "tags": [
+      "orchestral",
+      "plucked",
+      "cinematic",
+      "acoustic"
+    ],
+    "duration": 1.1388662131519274,
+    "source": "Versilian Studios — VSCO 2 Community Edition, https://github.com/sgossner/VSCO-2-CE",
+    "license": "CC0-1.0"
+  },
+  {
+    "id": "strings-contrabass",
+    "name": "Bowed contrabass",
+    "category": "Strings",
+    "url": "/samples/strings-contrabass.wav",
+    "rootNote": 24,
+    "gain": 0.8,
+    "description": "A deep natural bowed bass. Try octave 1 or 2.",
+    "tags": [
+      "orchestral",
+      "bowed",
+      "cinematic",
+      "acoustic"
+    ],
+    "duration": 4.45,
+    "source": "Versilian Studios — VSCO 2 Community Edition, https://github.com/sgossner/VSCO-2-CE",
+    "license": "CC0-1.0",
+    "loop": {
+      "start": 0.95,
+      "end": 4.25
+    },
+    "attack": 0.04,
+    "release": 0.55
+  }
+]
