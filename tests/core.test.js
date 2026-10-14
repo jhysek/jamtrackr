@@ -6,7 +6,8 @@ import { createProject, MOODS } from '../src/data/templates.ts';
 import { LIBRARY } from '../src/data/instruments.ts';
 import { inScale, quantizeRow, rowSeconds, timeline } from '../src/lib/music.ts';
 import { validateProject } from '../src/lib/project-file.ts';
-import { repeatPatternCell, setPatternInstrument } from '../src/lib/edit-pattern.ts';
+import { COLUMN_FILLS, columnFillRows } from '../src/data/column-fills.ts';
+import { fillPatternColumn, repeatPatternCell, setPatternInstrument } from '../src/lib/edit-pattern.ts';
 import { encodeWav } from '../src/audio/export.ts';
 import './metronome.test.js';
 
@@ -194,6 +195,43 @@ test('portable mood samples retain categories and validated playback envelopes',
       const invalid=structuredClone(project);Object.assign(invalid.customSamples[0],patch);assert.throws(()=>validateProject(invalid));
     }
   }
+});
+test('column fills replace one track in the current pattern and stay in key', () => {
+  const scales=[{root:2,mode:'minor'},{root:11,mode:'major'}];
+  assert.ok(COLUMN_FILLS.filter(fill=>fill.group==='Drums').length>=4);
+  for(const fill of COLUMN_FILLS){
+    for(const scale of scales){
+      const rows=columnFillRows(fill.id,scale);
+      assert.equal(rows.length,64);
+      assert.ok(rows.some(cell=>cell&&cell.note>=0),fill.id);
+      rows.forEach(cell=>{
+        if(!cell||cell.note<0)return;
+        if(fill.group==='Drums')assert.equal(cell.note,60);
+        else assert.ok(inScale(cell.note,scale.root,scale.mode),`${fill.id} ${cell.note}`);
+        assert.ok(LIBRARY.some(sound=>sound.id===cell.instrument));
+      });
+      rows[0]&&(rows[0].volume=1);
+      const again=columnFillRows(fill.id,scale);
+      if(again[0])assert.notEqual(again[0].volume,1);
+    }
+  }
+  const project=createProject('blank'),id=project.patterns[0].id;
+  project.scale={root:2,mode:'minor'};
+  project.patterns[0].rows[3][0]={note:60,instrument:'piano',volume:10};
+  project.patterns[0].rows[4][1]={note:40,instrument:'piano',volume:10};
+  const other=structuredClone(project.patterns[0]);other.id=crypto.randomUUID();project.patterns.push(other);
+  const before=structuredClone(project);
+  const fill=COLUMN_FILLS.find(item=>item.id==='bass-roots');
+  fillPatternColumn(project,id,1,columnFillRows(fill.id,project.scale),fill.instrument);
+  assert.equal(project.tracks[1].instrument,fill.instrument);
+  assert.equal(project.tracks[1].name,before.tracks[1].name);
+  assert.deepEqual(project.tracks[0],before.tracks[0]);
+  assert.deepEqual(project.patterns[0].rows.map(row=>row[0]),before.patterns[0].rows.map(row=>row[0]));
+  assert.deepEqual(project.patterns[1],before.patterns[1]);
+  const expected=columnFillRows(fill.id,project.scale);
+  project.patterns[0].rows.forEach((row,index)=>assert.deepEqual(row[1],expected[index]));
+  project.patterns[0].rows[0][1].volume=3;
+  assert.notEqual(expected[0].volume,3);
 });
 test('WAV is interleaved stereo PCM, correctly sized and clipped at full scale', () => {
   const buffer=encodeWav([new Float32Array([1,-1,.5]),new Float32Array([0,2,-2])],44100),v=new DataView(buffer);

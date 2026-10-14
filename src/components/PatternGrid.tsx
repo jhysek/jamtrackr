@@ -1,21 +1,50 @@
-import { memo, useEffect, useRef } from 'react';
-import { Repeat2, Rows3, Square, Volume2 } from 'lucide-react';
+import { memo, useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
+import { Library, Repeat2, Rows3, Square, Volume2 } from 'lucide-react';
 import { noteName } from '../lib/music';
+import { COLUMN_FILLS, type FillGroup } from '../data/column-fills';
 import { instrumentFor } from '../data/instruments';
-import type { Cursor, Pattern, Project } from '../types';
+import { ROWS, type Cursor, type Pattern, type Project } from '../types';
 
 export const TRACK_COLORS = ['#dbb781', '#82d5bd', '#e3bd7c', '#7eaade', '#f39aac', '#b4c780', '#dda5e9', '#8ad0d8'];
 export function bounds(start: Cursor, end?: Cursor) {
+  if (end && end.row < 0) return { top: 0, bottom: ROWS - 1, left: end.track, right: end.track }; // Ctrl/Cmd+A: every row in that track
   return { top: Math.min(start.row, end?.row ?? start.row), bottom: Math.max(start.row, end?.row ?? start.row),
     left: Math.min(start.track, end?.track ?? start.track), right: Math.max(start.track, end?.track ?? start.track) };
 }
-export const PatternGrid = memo(function PatternGrid({ project, pattern, cursor, selection, playRow, editMode, editingDisabled, wholeTrackInstruments, onCursor, onTrack, onFocus, onRename, onInstrumentScope, onRepeat }:
+const FILL_GROUPS: FillGroup[] = ['Drums', 'Bass', 'Atmosphere'];
+export const PatternGrid = memo(function PatternGrid({ project, pattern, cursor, selection, playRow, editMode, editingDisabled, wholeTrackInstruments, onCursor, onTrack, onFocus, onRename, onInstrumentScope, onRepeat, onFill }:
   { project: Project; pattern: Pattern; cursor: Cursor; selection?: Cursor; playRow: number;
     editMode: boolean; editingDisabled: boolean; wholeTrackInstruments: Set<number>; onCursor: (cursor: Cursor, extend: boolean) => void;
     onTrack: (track: number, key: 'mute' | 'solo') => void; onFocus: () => void; onRename: (track: number, name: string) => void;
-    onInstrumentScope: (track: number) => void; onRepeat: (every: 2 | 4 | 8) => void }) {
+    onInstrumentScope: (track: number) => void; onRepeat: (every: 2 | 4 | 8) => void; onFill: (track: number, id: string) => void }) {
   const grid = useRef<HTMLDivElement>(null);
+  const [fillMenu, setFillMenu] = useState<{ track: number; top?: number; bottom?: number; left: number; maxHeight: number; width: number } | null>(null);
   useEffect(() => { grid.current?.querySelector(`[data-row="${cursor.row}"] [data-track="${cursor.track}"]`)?.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }, [cursor.row, cursor.track]);
+  useEffect(() => {
+    if (!fillMenu) return;
+    const close = () => setFillMenu(null);
+    const pointer = (event: PointerEvent) => {
+      const target = event.target as HTMLElement;
+      if (target.closest('.column-fill-menu') || target.closest('.column-fill-button')) return;
+      close();
+    };
+    const key = (event: KeyboardEvent) => {
+      if (event.code !== 'Escape') return;
+      event.preventDefault();
+      event.stopPropagation();
+      close();
+    };
+    const scroller = grid.current;
+    scroller?.addEventListener('scroll', close);
+    window.addEventListener('pointerdown', pointer);
+    window.addEventListener('keydown', key, true);
+    return () => {
+      scroller?.removeEventListener('scroll', close);
+      window.removeEventListener('pointerdown', pointer);
+      window.removeEventListener('keydown', key, true);
+    };
+  }, [fillMenu]);
   useEffect(() => { if (playRow >= 0) grid.current?.querySelector(`[data-row="${playRow}"]`)?.scrollIntoView({ block: 'nearest', inline: 'nearest' }); }, [playRow]);
   const selected = bounds(cursor, selection);
   return <div className="pattern-grid" ref={grid} tabIndex={0} onFocus={onFocus} role="grid" aria-label="Tracker: 64 rows" aria-rowcount={64} aria-colcount={project.trackCount}>
@@ -25,7 +54,7 @@ export const PatternGrid = memo(function PatternGrid({ project, pattern, cursor,
         const wholeTrack = wholeTrackInstruments.has(i);
         return <div className={`track-header ${cursor.track === i ? 'active' : ''}`} key={i} style={{ '--track-color': TRACK_COLORS[i % 8] } as React.CSSProperties}>
           <div className="track-title"><span className="track-number">{String(i + 1).padStart(2, '0')}</span><input value={track.name} maxLength={30} aria-label={`Track name ${i+1}`} onChange={e => onRename(i, e.target.value || `Track ${i+1}`)} /><button className={`mini-button ${track.mute ? 'enabled' : ''}`} onClick={() => onTrack(i, 'mute')} aria-label={`Mute track ${i+1}`} aria-pressed={track.mute}>M</button><button className={`mini-button ${track.solo ? 'enabled' : ''}`} onClick={() => onTrack(i, 'solo')} aria-label={`Solo track ${i+1}`} aria-pressed={track.solo}>S</button></div>
-          <div className="track-subtitle"><Volume2 size={12}/><span className="track-sound-name" title={sounds.length > 1 ? 'This track uses multiple sounds' : instrumentFor(project, sounds[0] ?? track.instrument)?.name}>{sounds.length > 1 ? 'Mixed sounds' : instrumentFor(project, sounds[0] ?? track.instrument)?.name}</span><button className={`instrument-scope-button ${wholeTrack ? 'enabled' : ''}`} aria-label={`Change sound for all notes in track ${i+1}`} aria-pressed={wholeTrack} title={wholeTrack ? 'All notes: library choices change this entire column in the current pattern. Click for one-note mode.' : 'One note: library choices change the selected note. Click to apply the selected library sound to this entire column.'} disabled={editingDisabled} onClick={() => onInstrumentScope(i)} onKeyDown={e => { if (e.code === 'Space' || e.code === 'Enter') e.stopPropagation(); }}>{wholeTrack ? <Rows3 size={13}/> : <Square size={13}/>}<span>{wholeTrack ? 'All' : 'One'}</span></button></div>
+          <div className="track-subtitle"><Volume2 size={12}/><span className="track-sound-name" title={sounds.length > 1 ? 'This track uses multiple sounds' : instrumentFor(project, sounds[0] ?? track.instrument)?.name}>{sounds.length > 1 ? 'Mixed sounds' : instrumentFor(project, sounds[0] ?? track.instrument)?.name}</span><button type="button" className="column-fill-button" aria-label={`Fill track ${i + 1}`} aria-haspopup="menu" aria-expanded={fillMenu?.track === i} title="Drop a drum, bass, or atmosphere loop into this column" disabled={editingDisabled} onClick={event => { if (fillMenu?.track === i) { setFillMenu(null); return; } const rect = event.currentTarget.getBoundingClientRect(); const width = 248; const limit = document.querySelector('.piano-panel')?.getBoundingClientRect().top ?? window.innerHeight; const below = limit - rect.bottom - 4; const above = rect.top - 8; const upward = below < 180 && above > below; setFillMenu({ track: i, width, left: Math.max(8, Math.min(rect.left, window.innerWidth - width - 8)), top: upward ? undefined : rect.bottom + 4, bottom: upward ? window.innerHeight - rect.top + 4 : undefined, maxHeight: Math.max(120, (upward ? above : below) - 8) }); }} onKeyDown={event => { if (event.code === 'Space' || event.code === 'Enter') event.stopPropagation(); }}><Library size={13}/></button><button className={`instrument-scope-button ${wholeTrack ? 'enabled' : ''}`} aria-label={`Change sound for all notes in track ${i+1}`} aria-pressed={wholeTrack} title={wholeTrack ? 'All notes: library choices change this entire column in the current pattern. Click for one-note mode.' : 'One note: library choices change the selected note. Click to apply the selected library sound to this entire column.'} disabled={editingDisabled} onClick={() => onInstrumentScope(i)} onKeyDown={e => { if (e.code === 'Space' || e.code === 'Enter') e.stopPropagation(); }}>{wholeTrack ? <Rows3 size={13}/> : <Square size={13}/>}<span>{wholeTrack ? 'All' : 'One'}</span></button></div>
           <div className="column-labels"><span>NOTE</span><span>SOUND</span><span>VOL</span></div>
         </div>;
       })}</div>
@@ -52,5 +81,8 @@ export const PatternGrid = memo(function PatternGrid({ project, pattern, cursor,
         })}
       </div>)}
     </div>
+    {fillMenu && createPortal(<div className="column-fill-menu" role="menu" aria-label={`Fill track ${fillMenu.track + 1}`} style={{ top: fillMenu.top, bottom: fillMenu.bottom, left: fillMenu.left, width: fillMenu.width, maxHeight: fillMenu.maxHeight }} onPointerDown={event => event.stopPropagation()} onKeyDown={event => { if (event.code === 'Space' || event.code === 'Enter') event.stopPropagation(); }}>
+      {FILL_GROUPS.map(group => <div key={group}><p>{group}</p><div className="column-fill-options">{COLUMN_FILLS.filter(fill => fill.group === group).map(fill => <button type="button" role="menuitem" key={fill.id} onClick={() => { onFill(fillMenu.track, fill.id); setFillMenu(null); }}>{fill.name}</button>)}</div></div>)}
+    </div>, document.body)}
   </div>;
 });

@@ -1,4 +1,4 @@
-import type { Cursor, Project } from '../types';
+import type { Cell, Cursor, Project } from '../types';
 
 // Mutate a project draft so the default sound and existing notes share one Undo step.
 export function setPatternInstrument(project: Project, patternId: string, cursor: Cursor, instrument: string, wholeTrack: boolean) {
@@ -8,6 +8,15 @@ export function setPatternInstrument(project: Project, patternId: string, cursor
   for (const row of rows) {
     const cell = row[cursor.track];
     if (cell && cell.note >= 0) cell.instrument = instrument;
+  }
+}
+
+export function fillPatternColumn(project: Project, patternId: string, track: number, rows: (Cell | null)[], instrument: string) {
+  const pattern = project.patterns.find(p => p.id === patternId)!;
+  project.tracks[track].instrument = instrument;
+  for (let row = 0; row < pattern.rows.length; row++) {
+    const cell = rows[row];
+    pattern.rows[row][track] = cell ? { ...cell } : null;
   }
 }
 
