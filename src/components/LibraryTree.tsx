@@ -46,6 +46,7 @@ export function LibraryTree({ instruments, category, search, selected, selection
   </ul>;
 
   return <div className="library-list" ref={container} onKeyDown={event => {
-    if (['Enter', ' ', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) event.stopPropagation();
+    if (event.code === 'Space') { event.preventDefault(); return; }
+    if (['Enter', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) event.stopPropagation();
   }}>{contents(tree, 0)}</div>;
 }
