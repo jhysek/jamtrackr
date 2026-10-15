@@ -45,8 +45,20 @@ Twelve recordings by Spring Spring, released CC0 on OpenGameArt: https://opengam
 - `korg-taiko.wav`: `korgtaiko.wav`
 - `korg-slice.wav`: `slice.wav`
 
-## Full VSCO cloud library
+## Curated Game Samples CC0
 
-3,168 unmodified WAV recordings from VSCO 2 Community Edition, by Sam Gossner, Simon Dalzell and contributors; sample cutting by Elan Hickler / Soundemote. Source audio commit: `440300901dfe9275fd84e0b7763af1f8443ae62e`, https://github.com/sgossner/VSCO-2-CE. CC0-1.0; original license text is included in [VSCO-LICENSE.txt](VSCO-LICENSE.txt) and alongside the cloud WAVs.
+167 WAVs from the supplied `samples/game-samples-cc0/` collection, bundled locally in [game-samples-cc0/](game-samples-cc0/). All source audio is copied byte-for-byte. Reproduce the copies and metadata with `python3 scripts/prepare-game-samples.py`.
 
-Recordings are hosted at `https://storage.googleapis.com/jamtrackr-samples/vsco/v1/`, preserving original paths. The checked-in `src/data/vsco.json` contains their exact paths, root notes and metadata. It is reproduced by `scripts/generate-vsco.py`. Pitch mappings in `scripts/vsco-root-notes.json` come from the upstream SFZ branch at `6dd651d55dde97fd4028699be9d4481f26917891` and the included upright piano mapping chart. SFZ numeric MIDI root notes take precedence over filename octave conventions; SFZ envelope, velocity layers and loops are not imported. Sounds without a mapped or named pitch are explicitly marked unverified and use C4 for unchanged playback.
+- Chiptune: 34
+- Strings: 34
+- Bass: 20
+- Atmosphere: 14
+- Guitar: 12
+- Drums: 22
+- Keys: 31
+
+Sources include Adventure Kid Waveforms, Versilian VCSL / VSCO 2 Community Edition, Karoryfer Ergo / Sneakybass / Shinyguitar / Gogodze Phu Vol II, and Spring Spring's Korg Minilogue Sounds. Source file paths are preserved in every instrument's metadata. See the supplied [source README](game-samples-cc0/README.md), [CC0 license summary](game-samples-cc0/LICENSES.md), and individual texts in [licenses/](game-samples-cc0/licenses/).
+
+The collection is 44.1 kHz, 16-bit PCM. Single-cycle `_wave` WAVs contain a 600-frame period (approximately D2) and loop the whole file. Other WAVs are trimmed/faded recordings and retain their natural ending. The catalog uses verified VSCO MIDI roots where its filenames use a different octave convention.
+
+The former full VSCO and AKWF cloud collections are no longer part of the app's sample library.

@@ -1,0 +1,4270 @@
+[
+  {
+    "id": "game-chip-bitreduced-01-wave",
+    "name": "Bit-reduced / 01",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_bitreduced_01_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_bitreduced_01_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "bitreduced",
+      "wave",
+      "bit-reduced"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_bitreduced/AKWF_bitreduced_0001.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Bit-reduced"
+    ],
+    "sha256": "24d70eb24ab4fb131338b41302b244a2a07121e7d3dc5dc38cf592ffa9362691",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-bitreduced-10-wave",
+    "name": "Bit-reduced / 10",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_bitreduced_10_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_bitreduced_10_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "bitreduced",
+      "wave",
+      "bit-reduced"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_bitreduced/AKWF_bitreduced_0010.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Bit-reduced"
+    ],
+    "sha256": "b81cc78b9edb5e8be2dc071fe1212da03b2e6dce5f8ba35f8c4307c0be3ffd91",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-bitreduced-25-wave",
+    "name": "Bit-reduced / 25",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_bitreduced_25_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_bitreduced_25_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "bitreduced",
+      "wave",
+      "bit-reduced"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_bitreduced/AKWF_bitreduced_0025.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Bit-reduced"
+    ],
+    "sha256": "299cf1462b1e0f7921857f9570c6a7688642ac02bdc00e78dc2763c72f14140b",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-bitreduced-40-wave",
+    "name": "Bit-reduced / 40",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_bitreduced_40_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_bitreduced_40_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "bitreduced",
+      "wave",
+      "bit-reduced"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_bitreduced/AKWF_bitreduced_0040.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Bit-reduced"
+    ],
+    "sha256": "2b509510db4f8d7233a5270d8420d6df7b701b5ca0a6c7285f3901be4f934bcb",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-fm-001-wave",
+    "name": "FM waves / 001",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_fm_001_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_fm_001_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "fm",
+      "wave",
+      "fm waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_fmsynth/AKWF_fmsynth_0001.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM waves"
+    ],
+    "sha256": "5d806710e79088eac4b356d8475194fc1ef40467adb2f14375c7696ed215443d",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-fm-020-wave",
+    "name": "FM waves / 020",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_fm_020_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_fm_020_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "fm",
+      "wave",
+      "fm waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_fmsynth/AKWF_fmsynth_0020.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM waves"
+    ],
+    "sha256": "c2222f116ad82d3d2f2a47de8cae86125c3cdf07cb53f3e2a89554efb7d8402f",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-fm-050-wave",
+    "name": "FM waves / 050",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_fm_050_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_fm_050_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "fm",
+      "wave",
+      "fm waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_fmsynth/AKWF_fmsynth_0050.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM waves"
+    ],
+    "sha256": "fb6acdefead91c6f07c1550b66220147447e1dd80b25542fbc44876dc296cbb5",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-fm-080-wave",
+    "name": "FM waves / 080",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_fm_080_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_fm_080_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "fm",
+      "wave",
+      "fm waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_fmsynth/AKWF_fmsynth_0080.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM waves"
+    ],
+    "sha256": "b94ea789de29972a651c02e6700893fee29a858523908800d807054b107a8e9c",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-fm-110-wave",
+    "name": "FM waves / 110",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_fm_110_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_fm_110_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "fm",
+      "wave",
+      "fm waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_fmsynth/AKWF_fmsynth_0110.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM waves"
+    ],
+    "sha256": "f7b10171fefa50b5681a0f82a1d9d7af8e284c669230ad038a62f3e50d1abee8",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-minilogue-pwm-note-stab",
+    "name": "Minilogue PWM / C3 stab",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_minilogue-pwm_note_stab.wav",
+    "rootNote": 48,
+    "gain": 0.5,
+    "duration": 0.2595691609977324,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_minilogue-pwm_note_stab.wav · Original pitch C3.",
+    "tags": [
+      "game-samples-cc0",
+      "minilogue-pwm",
+      "stab",
+      "minilogue pwm"
+    ],
+    "source": "Spring Spring — Korg Minilogue Sounds — opengameart/korg-minilogue-sounds/korg/korgpwm_2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Minilogue PWM"
+    ],
+    "sha256": "20114760f9dc2fdd8cef4d47c6b4df9070f6d83c541aa9c1ae541bd49c82d08d"
+  },
+  {
+    "id": "game-chip-minilogue-slice-note-fx",
+    "name": "Minilogue noise / C4 fx",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_minilogue-slice_note_fx.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.5274603174603174,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_minilogue-slice_note_fx.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "minilogue-slice",
+      "fx",
+      "minilogue noise"
+    ],
+    "source": "Spring Spring — Korg Minilogue Sounds — opengameart/korg-minilogue-sounds/korg/slice.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Minilogue noise"
+    ],
+    "sha256": "8f41820a8f972a99380e4a447ea92103bc11020170c12a914694a55cf00c6dcd"
+  },
+  {
+    "id": "game-chip-minilogue-square-note-lead",
+    "name": "Minilogue square / C3 lead",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_minilogue-square_note_lead.wav",
+    "rootNote": 48,
+    "gain": 0.5,
+    "duration": 1.3609297052154194,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_minilogue-square_note_lead.wav · Original pitch C3.",
+    "tags": [
+      "game-samples-cc0",
+      "minilogue-square",
+      "lead",
+      "minilogue square"
+    ],
+    "source": "Spring Spring — Korg Minilogue Sounds — opengameart/korg-minilogue-sounds/korg/korg square.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Minilogue square"
+    ],
+    "sha256": "a187c37e35af55e7b193e03696cfb9415cfc1b0c62de8dd9b5ec3fa5ac1fce3f"
+  },
+  {
+    "id": "game-chip-minilogue-synth-note-blip",
+    "name": "Minilogue synth / C4 blip",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_minilogue-synth_note_blip.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 0.27600907029478455,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_minilogue-synth_note_blip.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "minilogue-synth",
+      "blip",
+      "minilogue synth"
+    ],
+    "source": "Spring Spring — Korg Minilogue Sounds — opengameart/korg-minilogue-sounds/korg/korg.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Minilogue synth"
+    ],
+    "sha256": "22e8e1613a9fbc65102346389babb0012e8cf832311a275e517121938522a526"
+  },
+  {
+    "id": "game-chip-minilogue-triangle-note-lead",
+    "name": "Minilogue triangle / C4 lead",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_minilogue-triangle_note_lead.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.70437641723356,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_minilogue-triangle_note_lead.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "minilogue-triangle",
+      "lead",
+      "minilogue triangle"
+    ],
+    "source": "Spring Spring — Korg Minilogue Sounds — opengameart/korg-minilogue-sounds/korg/korg triangle.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Minilogue triangle"
+    ],
+    "sha256": "cb042a15a54f0db4c128ab03d74c75cc64af98aa7cd16ddf01438dc8730be35b"
+  },
+  {
+    "id": "game-chip-oscchip-001-wave",
+    "name": "Chip oscillators / 001",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_oscchip_001_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_oscchip_001_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "oscchip",
+      "wave",
+      "chip oscillators"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_oscchip/AKWF_oscchip_0001.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Chip oscillators"
+    ],
+    "sha256": "72d90a9c7e3d54b36aa1fa86a9973f3ce027610f7c7c00ae4c019a39abf7fee0",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-oscchip-020-wave",
+    "name": "Chip oscillators / 020",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_oscchip_020_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_oscchip_020_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "oscchip",
+      "wave",
+      "chip oscillators"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_oscchip/AKWF_oscchip_0020.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Chip oscillators"
+    ],
+    "sha256": "031b61c6f874ddbee084b7089c780a4a8cdfa4428634356c14fc660d6647376c",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-oscchip-040-wave",
+    "name": "Chip oscillators / 040",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_oscchip_040_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_oscchip_040_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "oscchip",
+      "wave",
+      "chip oscillators"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_oscchip/AKWF_oscchip_0040.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Chip oscillators"
+    ],
+    "sha256": "e0ad3c480de2eb7d27b3a8fa0fd385683f9b200dd25ab5225bd440aacc4d9c26",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-oscchip-060-wave",
+    "name": "Chip oscillators / 060",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_oscchip_060_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_oscchip_060_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "oscchip",
+      "wave",
+      "chip oscillators"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_oscchip/AKWF_oscchip_0060.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Chip oscillators"
+    ],
+    "sha256": "693fd7fcd4658043246b6fbeca560c62413835c85ba8fb8a2fbd01665c4b451f",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-oscchip-100-wave",
+    "name": "Chip oscillators / 100",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_oscchip_100_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_oscchip_100_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "oscchip",
+      "wave",
+      "chip oscillators"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_oscchip/AKWF_oscchip_0100.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Chip oscillators"
+    ],
+    "sha256": "8e0a874c3e6436d04f3174c51b818ba3271bf5b842b4bcd3fa1f2d21cb86b9da",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-oscchip-150-wave",
+    "name": "Chip oscillators / 150",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_oscchip_150_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_oscchip_150_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "oscchip",
+      "wave",
+      "chip oscillators"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_oscchip/AKWF_oscchip_0150.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Chip oscillators"
+    ],
+    "sha256": "ca889ca5c1161c47270bee068c2f0ef623e5f795d72459947e8bd6d4f8165e67",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-perfect-saw-wave",
+    "name": "Pure saw / Wave",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_perfect-saw_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_perfect-saw_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "perfect-saw",
+      "wave",
+      "pure saw"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_bw_perfectwaves/AKWF_saw.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Pure saw"
+    ],
+    "sha256": "aa1c7aa12354a85145397efb0df6f9bd5cb0130beab556efc515484c0f678e86",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-perfect-sin-wave",
+    "name": "Pure sine / Wave",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_perfect-sin_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_perfect-sin_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "perfect-sin",
+      "wave",
+      "pure sine"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_bw_perfectwaves/AKWF_sin.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Pure sine"
+    ],
+    "sha256": "e43b1ffc7e89866dc35883b8fd3f3c526d49659b22ec41724c46aa159a7ad681",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-perfect-tri-wave",
+    "name": "Pure triangle / Wave",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_perfect-tri_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_perfect-tri_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "perfect-tri",
+      "wave",
+      "pure triangle"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_bw_perfectwaves/AKWF_tri.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Pure triangle"
+    ],
+    "sha256": "82c22bd442da3e14e28960b30085cddf7f41418720528c191444f99a3c953384",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-sine-01-wave",
+    "name": "Sine / 01",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_sine_01_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_sine_01_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "sine",
+      "wave",
+      "sine"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_vgamebasic/AKWF_vgsin_0001.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Sine"
+    ],
+    "sha256": "87d6e0036dfab3881503a5f19831a26ffcc136c7dc9b703c63e70dbe2001cdf0",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-square-01-wave",
+    "name": "Square / 01",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_square_01_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_square_01_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "square",
+      "wave",
+      "square"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_vgamebasic/AKWF_vgsqu_0001.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Square"
+    ],
+    "sha256": "773b4380f25708867ccbaf737fdbbbb96d364fbdf2cd1f4f6970b24eef6ae3a1",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-square-16-wave",
+    "name": "Square / 16",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_square_16_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_square_16_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "square",
+      "wave",
+      "square"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_vgamebasic/AKWF_vgsqu_0016.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Square"
+    ],
+    "sha256": "003c9b14dc467ff0dbd79d33ded587b6270d7112fac382dfced460f86aa72552",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-triangle-01-wave",
+    "name": "Triangle / 01",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_triangle_01_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_triangle_01_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "triangle",
+      "wave",
+      "triangle"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_vgamebasic/AKWF_vgtri_0001.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Triangle"
+    ],
+    "sha256": "bd42b38cac39ffcac0adc6141d48e3ef3575aeb1fce9892c113b4c15bc3a95ea",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-triangle-08-wave",
+    "name": "Triangle / 08",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_triangle_08_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_triangle_08_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "triangle",
+      "wave",
+      "triangle"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_vgamebasic/AKWF_vgtri_0008.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Triangle"
+    ],
+    "sha256": "9f8d00c4c5728d918291ee5322361132ae4c47a9320b461ae9f58238d618a90e",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-vgame-001-wave",
+    "name": "Video game / 001",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_vgame_001_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_vgame_001_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "vgame",
+      "wave",
+      "video game"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_vgame/AKWF_vgame_0001.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Video game"
+    ],
+    "sha256": "1e245ed2c69b699ce43901bcb7542516b2a085c7880641063a26ae045193fbb9",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-vgame-025-wave",
+    "name": "Video game / 025",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_vgame_025_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_vgame_025_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "vgame",
+      "wave",
+      "video game"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_vgame/AKWF_vgame_0025.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Video game"
+    ],
+    "sha256": "43f349ef105fc84d481a1dc016656ebe69587c269d151777243ade539bc56c19",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-vgame-050-wave",
+    "name": "Video game / 050",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_vgame_050_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_vgame_050_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "vgame",
+      "wave",
+      "video game"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_vgame/AKWF_vgame_0050.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Video game"
+    ],
+    "sha256": "41ffd19fec4c2f3ff3f603691516bfcce39fe85c12e6f31251a16ce7bab6e4b3",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-vgame-075-wave",
+    "name": "Video game / 075",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_vgame_075_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_vgame_075_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "vgame",
+      "wave",
+      "video game"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_vgame/AKWF_vgame_0075.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Video game"
+    ],
+    "sha256": "664b32145c5553bcd81d9fe2852030bca2de025f59b596b8e4ea58dc7b8f662c",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-vgame-100-wave",
+    "name": "Video game / 100",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_vgame_100_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_vgame_100_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "vgame",
+      "wave",
+      "video game"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_vgame/AKWF_vgame_0100.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Video game"
+    ],
+    "sha256": "d72f32da220c793e89f8f66dda220247f3fe29af65d4a04a308ff2f63d6b0ac3",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-chip-vgame-125-wave",
+    "name": "Video game / 125",
+    "category": "Chiptune",
+    "url": "/samples/game-samples-cc0/01_Chiptune/chip_vgame_125_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 01_Chiptune/chip_vgame_125_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "vgame",
+      "wave",
+      "video game"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_vgame/AKWF_vgame_0125.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Video game"
+    ],
+    "sha256": "989ea7da6d426c8ce8f2739e5833d574d592b6993491de3cb8e46a916bd9eecb",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-strings-cello-C1-pizz",
+    "name": "Cello section / Pizzicato / C2",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_cello_C1_pizz.wav",
+    "rootNote": 36,
+    "gain": 0.5,
+    "duration": 1.7319047619047618,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_cello_C1_pizz.wav · Original pitch C2.",
+    "tags": [
+      "game-samples-cc0",
+      "cello",
+      "pizz",
+      "cello section",
+      "pizzicato"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Cello Section/pizzT/pizzT_C1_v1_RR1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Cello section",
+      "Pizzicato"
+    ],
+    "sha256": "e2f71ec5ebf87325a18f6d970917aa487dafed84c29603be16a40ac97a3ed0c0"
+  },
+  {
+    "id": "game-strings-cello-C1-sustain",
+    "name": "Cello section / Sustain / C2",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_cello_C1_sustain.wav",
+    "rootNote": 36,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_cello_C1_sustain.wav · Original pitch C2.",
+    "tags": [
+      "game-samples-cc0",
+      "cello",
+      "sustain",
+      "cello section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Cello Section/susvib/susvib_C1_v1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Cello section",
+      "Sustain"
+    ],
+    "sha256": "369e32cf8e4357c6fbfa372c957039ef65a5321aaf8bde7a349ff8ab5fd2ae74"
+  },
+  {
+    "id": "game-strings-cello-C3-pizz",
+    "name": "Cello section / Pizzicato / C4",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_cello_C3_pizz.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.5211791383219955,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_cello_C3_pizz.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "cello",
+      "pizz",
+      "cello section",
+      "pizzicato"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Cello Section/pizzT/pizzT_C3_v1_RR1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Cello section",
+      "Pizzicato"
+    ],
+    "sha256": "e2261e22fbd16a12a4e5fd62097b9468646de2297cf43cf9d97c39450dac2824"
+  },
+  {
+    "id": "game-strings-cello-C3-sustain",
+    "name": "Cello section / Sustain / C4",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_cello_C3_sustain.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_cello_C3_sustain.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "cello",
+      "sustain",
+      "cello section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Cello Section/susvib/susvib_C3_v1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Cello section",
+      "Sustain"
+    ],
+    "sha256": "94679d258d28bb6ef8446cb19fde708dc787a59594b901e4821183e81a4436a0"
+  },
+  {
+    "id": "game-strings-cello-F2-pizz",
+    "name": "Cello section / Pizzicato / F3",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_cello_F2_pizz.wav",
+    "rootNote": 53,
+    "gain": 0.5,
+    "duration": 1.3360544217687076,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_cello_F2_pizz.wav · Original pitch F3.",
+    "tags": [
+      "game-samples-cc0",
+      "cello",
+      "pizz",
+      "cello section",
+      "pizzicato"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Cello Section/pizzT/pizzT_F2_v1_RR1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Cello section",
+      "Pizzicato"
+    ],
+    "sha256": "e47a863400c52113a97ef18ba7e54d48cd0c7888cc98592b02a7c2f7e7339d7d"
+  },
+  {
+    "id": "game-strings-cello-F2-sustain",
+    "name": "Cello section / Sustain / F3",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_cello_F2_sustain.wav",
+    "rootNote": 53,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_cello_F2_sustain.wav · Original pitch F3.",
+    "tags": [
+      "game-samples-cc0",
+      "cello",
+      "sustain",
+      "cello section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Cello Section/susvib/susvib_F2_v1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Cello section",
+      "Sustain"
+    ],
+    "sha256": "58308fb029eaed2f41002f7dee4fd30befc122879b07bfa215cb77d7491f1fd3"
+  },
+  {
+    "id": "game-strings-cello-F4-sustain",
+    "name": "Cello section / Sustain / F5",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_cello_F4_sustain.wav",
+    "rootNote": 77,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_cello_F4_sustain.wav · Original pitch F5.",
+    "tags": [
+      "game-samples-cc0",
+      "cello",
+      "sustain",
+      "cello section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Cello Section/susvib/susvib_F4_v1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Cello section",
+      "Sustain"
+    ],
+    "sha256": "c0852695634adcde7e003f31139c4e923a51a1d3737ddb3f9086359fc57becd4"
+  },
+  {
+    "id": "game-strings-cello-G3-pizz",
+    "name": "Cello section / Pizzicato / G4",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_cello_G3_pizz.wav",
+    "rootNote": 67,
+    "gain": 0.5,
+    "duration": 1.5627891156462586,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_cello_G3_pizz.wav · Original pitch G4.",
+    "tags": [
+      "game-samples-cc0",
+      "cello",
+      "pizz",
+      "cello section",
+      "pizzicato"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Cello Section/pizzT/pizzT_G3_v1_RR1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Cello section",
+      "Pizzicato"
+    ],
+    "sha256": "6bdffbb1357f33311b0f3134b37e5f4cce7fb6c129e65b0b590b04b4ab45b560"
+  },
+  {
+    "id": "game-strings-cello-G3-sustain",
+    "name": "Cello section / Sustain / G4",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_cello_G3_sustain.wav",
+    "rootNote": 67,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_cello_G3_sustain.wav · Original pitch G4.",
+    "tags": [
+      "game-samples-cc0",
+      "cello",
+      "sustain",
+      "cello section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Cello Section/susvib/susvib_G3_v1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Cello section",
+      "Sustain"
+    ],
+    "sha256": "19e4887fb9ef55294d93a5ebdf9b0491b2c5dde3eead80c3d449336d88b39c28"
+  },
+  {
+    "id": "game-strings-solo-violin-A3-sustain",
+    "name": "Solo violin / Sustain / A3",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_solo-violin_A3_sustain.wav",
+    "rootNote": 57,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_solo-violin_A3_sustain.wav · Original pitch A3.",
+    "tags": [
+      "game-samples-cc0",
+      "solo-violin",
+      "sustain",
+      "solo violin",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A3_p.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Solo violin",
+      "Sustain"
+    ],
+    "sha256": "5581c7568d8dcac82df1c437a105f0a3de19ba881f0156f1e816aa8ab32a8a55"
+  },
+  {
+    "id": "game-strings-solo-violin-A4-sustain",
+    "name": "Solo violin / Sustain / A4",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_solo-violin_A4_sustain.wav",
+    "rootNote": 69,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_solo-violin_A4_sustain.wav · Original pitch A4.",
+    "tags": [
+      "game-samples-cc0",
+      "solo-violin",
+      "sustain",
+      "solo violin",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A4_p.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Solo violin",
+      "Sustain"
+    ],
+    "sha256": "f1d2983945ac0269694137a6208128fcbfae1c73648e9d1aa2a8de9e5a7c0c6b"
+  },
+  {
+    "id": "game-strings-solo-violin-A5-sustain",
+    "name": "Solo violin / Sustain / A5",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_solo-violin_A5_sustain.wav",
+    "rootNote": 81,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_solo-violin_A5_sustain.wav · Original pitch A5.",
+    "tags": [
+      "game-samples-cc0",
+      "solo-violin",
+      "sustain",
+      "solo violin",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Solo Violin/Arco Vib/LLVln_ArcoVib_A5_p.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Solo violin",
+      "Sustain"
+    ],
+    "sha256": "eb953fad0c7e984f00ffc44160ddecff4df7fd73df557b39561b4180fc507c73"
+  },
+  {
+    "id": "game-strings-viola-C2-pizz",
+    "name": "Viola section / Pizzicato / C3",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_viola_C2_pizz.wav",
+    "rootNote": 48,
+    "gain": 0.5,
+    "duration": 1.547392290249433,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_viola_C2_pizz.wav · Original pitch C3.",
+    "tags": [
+      "game-samples-cc0",
+      "viola",
+      "pizz",
+      "viola section",
+      "pizzicato"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Viola Section/pizz/ViolaEns_pizz_C2_v1_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Viola section",
+      "Pizzicato"
+    ],
+    "sha256": "94bc5ab8fe647b5d8f699a1d811129642bfde5f11bc28916d67bf40b4462a4e9"
+  },
+  {
+    "id": "game-strings-viola-C2-sustain",
+    "name": "Viola section / Sustain / C3",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_viola_C2_sustain.wav",
+    "rootNote": 48,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_viola_C2_sustain.wav · Original pitch C3.",
+    "tags": [
+      "game-samples-cc0",
+      "viola",
+      "sustain",
+      "viola section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Viola Section/susvib/ViolaEns_susvib_C2_v1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Viola section",
+      "Sustain"
+    ],
+    "sha256": "0e071fbcd464da0bab8596fc12341434889130fc0120a0eec06863dcfce88b54"
+  },
+  {
+    "id": "game-strings-viola-C4-pizz",
+    "name": "Viola section / Pizzicato / C5",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_viola_C4_pizz.wav",
+    "rootNote": 72,
+    "gain": 0.5,
+    "duration": 0.8718367346938776,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_viola_C4_pizz.wav · Original pitch C5.",
+    "tags": [
+      "game-samples-cc0",
+      "viola",
+      "pizz",
+      "viola section",
+      "pizzicato"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Viola Section/pizz/ViolaEns_pizz_C4_v1_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Viola section",
+      "Pizzicato"
+    ],
+    "sha256": "13a0d078292cff06722e01371d43a45288106fbf45203db9b4124fc85317839d"
+  },
+  {
+    "id": "game-strings-viola-C4-sustain",
+    "name": "Viola section / Sustain / C5",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_viola_C4_sustain.wav",
+    "rootNote": 72,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_viola_C4_sustain.wav · Original pitch C5.",
+    "tags": [
+      "game-samples-cc0",
+      "viola",
+      "sustain",
+      "viola section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Viola Section/susvib/ViolaEns_susvib_C4_v1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Viola section",
+      "Sustain"
+    ],
+    "sha256": "17c178344bd7da42cf46a0fdb135e6e8faa59e3d77d8fdee8b6c35af254804d2"
+  },
+  {
+    "id": "game-strings-viola-D3-sustain",
+    "name": "Viola section / Sustain / D4",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_viola_D3_sustain.wav",
+    "rootNote": 62,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_viola_D3_sustain.wav · Original pitch D4.",
+    "tags": [
+      "game-samples-cc0",
+      "viola",
+      "sustain",
+      "viola section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Viola section",
+      "Sustain"
+    ],
+    "sha256": "0dcbbbee962d472c3f925c8b93a5b610134303bd1376dc422c395115f200cd5b"
+  },
+  {
+    "id": "game-strings-viola-D5-pizz",
+    "name": "Viola section / Pizzicato / D6",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_viola_D5_pizz.wav",
+    "rootNote": 86,
+    "gain": 0.5,
+    "duration": 0.4003854875283447,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_viola_D5_pizz.wav · Original pitch D6.",
+    "tags": [
+      "game-samples-cc0",
+      "viola",
+      "pizz",
+      "viola section",
+      "pizzicato"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Viola Section/pizz/ViolaEns_pizz_D5_v1_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Viola section",
+      "Pizzicato"
+    ],
+    "sha256": "af66a9f8b69584e686a8f3ebd7f38a0ec538d15e6a939c59111d7d7f51cb1423"
+  },
+  {
+    "id": "game-strings-viola-D5-sustain",
+    "name": "Viola section / Sustain / D6",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_viola_D5_sustain.wav",
+    "rootNote": 86,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_viola_D5_sustain.wav · Original pitch D6.",
+    "tags": [
+      "game-samples-cc0",
+      "viola",
+      "sustain",
+      "viola section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Viola Section/susvib/ViolaEns_susvib_D5_v1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Viola section",
+      "Sustain"
+    ],
+    "sha256": "56cc63f6566f06a23398614b6e20804f0ec2650a3f700747db26b1732865457d"
+  },
+  {
+    "id": "game-strings-viola-F3-pizz",
+    "name": "Viola section / Pizzicato / F4",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_viola_F3_pizz.wav",
+    "rootNote": 65,
+    "gain": 0.5,
+    "duration": 1.0162585034013605,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_viola_F3_pizz.wav · Original pitch F4.",
+    "tags": [
+      "game-samples-cc0",
+      "viola",
+      "pizz",
+      "viola section",
+      "pizzicato"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Viola Section/pizz/ViolaEns_pizz_F3_v1_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Viola section",
+      "Pizzicato"
+    ],
+    "sha256": "ec958c0c5b8876847a91272487fe31762ab61d8bed0d1afd815cb8061a795129"
+  },
+  {
+    "id": "game-strings-violin-A2-tremolo",
+    "name": "Violin section / Tremolo / A3",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_A2_tremolo.wav",
+    "rootNote": 57,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_A2_tremolo.wav · Original pitch A3.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "tremolo",
+      "violin section",
+      "tremolo"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/Trem/VlnEns_Trem_A2_v1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Tremolo"
+    ],
+    "sha256": "b3da5e2ad9d2a60ac95bf39127bda17f94fc19aabf382bf107cff007fad159fd"
+  },
+  {
+    "id": "game-strings-violin-A3-sustain",
+    "name": "Violin section / Sustain / A4",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_A3_sustain.wav",
+    "rootNote": 69,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_A3_sustain.wav · Original pitch A4.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "sustain",
+      "violin section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Sustain"
+    ],
+    "sha256": "51a1082f3b5d89ee5e8e5fbf843ee7fb1840ff1c2e8ef0b3456036f9decaae8a"
+  },
+  {
+    "id": "game-strings-violin-C4-pizz",
+    "name": "Violin section / Pizzicato / C5",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_C4_pizz.wav",
+    "rootNote": 72,
+    "gain": 0.5,
+    "duration": 0.6001814058956916,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_C4_pizz.wav · Original pitch C5.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "pizz",
+      "violin section",
+      "pizzicato"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/Pizz/VlnEns_Pizz_C4_v1_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Pizzicato"
+    ],
+    "sha256": "42c661f6c215b116b782bf6f459d08aabca64fda2d9503afb0e1dd72ed9e3479"
+  },
+  {
+    "id": "game-strings-violin-C4-sustain",
+    "name": "Violin section / Sustain / C5",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_C4_sustain.wav",
+    "rootNote": 72,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_C4_sustain.wav · Original pitch C5.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "sustain",
+      "violin section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/susVib/VlnEns_susVib_C4_v1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Sustain"
+    ],
+    "sha256": "1fd8205c58270a5bd2ffef0647c90d74e21c1f6f994957012cbf6872dfb662d0"
+  },
+  {
+    "id": "game-strings-violin-D3-pizz",
+    "name": "Violin section / Pizzicato / D4",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_D3_pizz.wav",
+    "rootNote": 62,
+    "gain": 0.5,
+    "duration": 1.4372562358276644,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_D3_pizz.wav · Original pitch D4.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "pizz",
+      "violin section",
+      "pizzicato"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/Pizz/VlnEns_Pizz_D3_v1_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Pizzicato"
+    ],
+    "sha256": "1de540a1c90cb12ee8bae736ae517cfe137b95e37637ee61191de05a76e0193d"
+  },
+  {
+    "id": "game-strings-violin-D3-sustain",
+    "name": "Violin section / Sustain / D4",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_D3_sustain.wav",
+    "rootNote": 62,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_D3_sustain.wav · Original pitch D4.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "sustain",
+      "violin section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/susVib/VlnEns_susVib_D3_v1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Sustain"
+    ],
+    "sha256": "0c77fb39bd6c96af0f51874275b721c589265179436277c5b4d9b5abf803fa39"
+  },
+  {
+    "id": "game-strings-violin-D3-tremolo",
+    "name": "Violin section / Tremolo / D4",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_D3_tremolo.wav",
+    "rootNote": 62,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_D3_tremolo.wav · Original pitch D4.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "tremolo",
+      "violin section",
+      "tremolo"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/Trem/VlnEns_Trem_D3_v1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Tremolo"
+    ],
+    "sha256": "f3569c7ef28f9fed60abb76c7eb95ff87da09d0beb6beb4680d2faef20c25523"
+  },
+  {
+    "id": "game-strings-violin-D5-pizz",
+    "name": "Violin section / Pizzicato / D6",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_D5_pizz.wav",
+    "rootNote": 86,
+    "gain": 0.5,
+    "duration": 0.6692063492063492,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_D5_pizz.wav · Original pitch D6.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "pizz",
+      "violin section",
+      "pizzicato"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/Pizz/VlnEns_Pizz_D5_v1_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Pizzicato"
+    ],
+    "sha256": "edf9342bb69d58650cc3ee7238c5fdc8370a252785421b76dac8df0bcf41bbcc"
+  },
+  {
+    "id": "game-strings-violin-D5-sustain",
+    "name": "Violin section / Sustain / D6",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_D5_sustain.wav",
+    "rootNote": 86,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_D5_sustain.wav · Original pitch D6.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "sustain",
+      "violin section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/susVib/VlnEns_susVib_D5_v1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Sustain"
+    ],
+    "sha256": "f3895eebee764ab83957e5097ff5e87167f547841219b8cf76df55b2900bd150"
+  },
+  {
+    "id": "game-strings-violin-E4-tremolo",
+    "name": "Violin section / Tremolo / E5",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_E4_tremolo.wav",
+    "rootNote": 76,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_E4_tremolo.wav · Original pitch E5.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "tremolo",
+      "violin section",
+      "tremolo"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/Trem/VlnEns_Trem_E4_v1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Tremolo"
+    ],
+    "sha256": "4b7b1e04842aa55b2040ce5a9975998fe245d85fe0e7167990b1d589146b519b"
+  },
+  {
+    "id": "game-strings-violin-G2-pizz",
+    "name": "Violin section / Pizzicato / G3",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_G2_pizz.wav",
+    "rootNote": 55,
+    "gain": 0.5,
+    "duration": 1.8473242630385487,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_G2_pizz.wav · Original pitch G3.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "pizz",
+      "violin section",
+      "pizzicato"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/Pizz/VlnEns_Pizz_G2_v1_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Pizzicato"
+    ],
+    "sha256": "5af7619d29d50204cfea4585331ab1fd2280e4ecd95cd5d6fc2a721964d34297"
+  },
+  {
+    "id": "game-strings-violin-G2-sustain",
+    "name": "Violin section / Sustain / G3",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_G2_sustain.wav",
+    "rootNote": 55,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_G2_sustain.wav · Original pitch G3.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "sustain",
+      "violin section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/susVib/VlnEns_susVib_G2_v1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Sustain"
+    ],
+    "sha256": "2d10ffa194f4cfeae6008a9553ff83613218a64f33390e7d659d899252252351"
+  },
+  {
+    "id": "game-strings-violin-G4-pizz",
+    "name": "Violin section / Pizzicato / G5",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_G4_pizz.wav",
+    "rootNote": 79,
+    "gain": 0.5,
+    "duration": 0.7036507936507936,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_G4_pizz.wav · Original pitch G5.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "pizz",
+      "violin section",
+      "pizzicato"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/Pizz/VlnEns_Pizz_G4_v1_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Pizzicato"
+    ],
+    "sha256": "b95c3e2dba389406d26398cee72db5bbbeecde68c951d0e3da18840a473bf4bb"
+  },
+  {
+    "id": "game-strings-violin-G4-sustain",
+    "name": "Violin section / Sustain / G5",
+    "category": "Strings",
+    "url": "/samples/game-samples-cc0/02_Strings/strings_violin_G4_sustain.wav",
+    "rootNote": 79,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 02_Strings/strings_violin_G4_sustain.wav · Original pitch G5.",
+    "tags": [
+      "game-samples-cc0",
+      "violin",
+      "sustain",
+      "violin section",
+      "sustain"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/susVib/VlnEns_susVib_G4_v1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section",
+      "Sustain"
+    ],
+    "sha256": "4444338cae105111331184f8e50e582dfe67d372bf8540384567f58d0b53dc00"
+  },
+  {
+    "id": "game-bass-akwf-dbass-01-wave",
+    "name": "Double bass waves / 01",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_akwf-dbass_01_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 03_Bass/bass_akwf-dbass_01_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-dbass",
+      "wave",
+      "double bass waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_dbass/AKWF_dbass_0001.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Double bass waves"
+    ],
+    "sha256": "53dd24d0457c77e84ee9c28ab2b289b38a7374b69c1861ab8f8f3dc9c7b64cca",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-bass-akwf-dbass-08-wave",
+    "name": "Double bass waves / 08",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_akwf-dbass_08_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 03_Bass/bass_akwf-dbass_08_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-dbass",
+      "wave",
+      "double bass waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_dbass/AKWF_dbass_0008.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Double bass waves"
+    ],
+    "sha256": "210eb1a67e3f56600fdb7538a889badbb3b9c8be3306fef743135d12393e14fe",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-bass-akwf-ebass-01-wave",
+    "name": "Electric bass waves / 01",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_akwf-ebass_01_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 03_Bass/bass_akwf-ebass_01_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-ebass",
+      "wave",
+      "electric bass waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_ebass/AKWF_ebass_0001.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric bass waves"
+    ],
+    "sha256": "9c5b9ddd344230051d5c13e4f35fc7db34b73300c599836660b57c0e63c05b71",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-bass-akwf-ebass-04-wave",
+    "name": "Electric bass waves / 04",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_akwf-ebass_04_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 03_Bass/bass_akwf-ebass_04_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-ebass",
+      "wave",
+      "electric bass waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_ebass/AKWF_ebass_0004.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric bass waves"
+    ],
+    "sha256": "974f588647c3ffef77bc4429a0df0fb68fe241ba28b0317221a8ee5be8a319ba",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-bass-akwf-ebass-08-wave",
+    "name": "Electric bass waves / 08",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_akwf-ebass_08_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 03_Bass/bass_akwf-ebass_08_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-ebass",
+      "wave",
+      "electric bass waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_ebass/AKWF_ebass_0008.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric bass waves"
+    ],
+    "sha256": "fc379d30829dff13cd71da4a97e9ee9a60fd5a43569409eaa9bd979a5f214457",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-bass-ergo-A0-arco",
+    "name": "Upright bass / Bowed / A0",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_ergo_A0_arco.wav",
+    "rootNote": 21,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_ergo_A0_arco.wav · Original pitch A0.",
+    "tags": [
+      "game-samples-cc0",
+      "ergo",
+      "arco",
+      "upright bass",
+      "bowed"
+    ],
+    "source": "Karoryfer — Ergo — karoryfer-ergo/ergo/arco/A0_1_mf.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright bass",
+      "Bowed"
+    ],
+    "sha256": "03242e9c7ad2719230129a8a7b773e2e86a3610c8fd68010676d7e5aa76d1349"
+  },
+  {
+    "id": "game-bass-ergo-A0-pizz",
+    "name": "Upright bass / Pizzicato / A0",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_ergo_A0_pizz.wav",
+    "rootNote": 21,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_ergo_A0_pizz.wav · Original pitch A0.",
+    "tags": [
+      "game-samples-cc0",
+      "ergo",
+      "pizz",
+      "upright bass",
+      "pizzicato"
+    ],
+    "source": "Karoryfer — Ergo — karoryfer-ergo/ergo/pizz/A0_1_mf.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright bass",
+      "Pizzicato"
+    ],
+    "sha256": "2a5df0ba296bcb93b30995ea2e5bacd0d5b063cff98395180375f52388ee1e09"
+  },
+  {
+    "id": "game-bass-ergo-A1-arco",
+    "name": "Upright bass / Bowed / A1",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_ergo_A1_arco.wav",
+    "rootNote": 33,
+    "gain": 0.5,
+    "duration": 3.089591836734694,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_ergo_A1_arco.wav · Original pitch A1.",
+    "tags": [
+      "game-samples-cc0",
+      "ergo",
+      "arco",
+      "upright bass",
+      "bowed"
+    ],
+    "source": "Karoryfer — Ergo — karoryfer-ergo/ergo/arco/A1_1_mf.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright bass",
+      "Bowed"
+    ],
+    "sha256": "58de0edd66756d3e94977ef7b918ddd813d42db77b38ca2f7c5dbe7089d4bb04"
+  },
+  {
+    "id": "game-bass-ergo-A2-arco",
+    "name": "Upright bass / Bowed / A2",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_ergo_A2_arco.wav",
+    "rootNote": 45,
+    "gain": 0.5,
+    "duration": 2.371655328798186,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_ergo_A2_arco.wav · Original pitch A2.",
+    "tags": [
+      "game-samples-cc0",
+      "ergo",
+      "arco",
+      "upright bass",
+      "bowed"
+    ],
+    "source": "Karoryfer — Ergo — karoryfer-ergo/ergo/arco/A2_1_mf.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright bass",
+      "Bowed"
+    ],
+    "sha256": "f902395b7152990cb3a3bd2ccaeb58e384123013fe581cbfdecffcb10a0adc45"
+  },
+  {
+    "id": "game-bass-ergo-A2-pizz",
+    "name": "Upright bass / Pizzicato / A2",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_ergo_A2_pizz.wav",
+    "rootNote": 45,
+    "gain": 0.5,
+    "duration": 3.006938775510204,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_ergo_A2_pizz.wav · Original pitch A2.",
+    "tags": [
+      "game-samples-cc0",
+      "ergo",
+      "pizz",
+      "upright bass",
+      "pizzicato"
+    ],
+    "source": "Karoryfer — Ergo — karoryfer-ergo/ergo/pizz/A2_1_mf.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright bass",
+      "Pizzicato"
+    ],
+    "sha256": "6971829f5c7e959124fca77b9e733861bd66d39c802d62403b285137bce05e25"
+  },
+  {
+    "id": "game-bass-ergo-C2-pizz",
+    "name": "Upright bass / Pizzicato / C2",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_ergo_C2_pizz.wav",
+    "rootNote": 36,
+    "gain": 0.5,
+    "duration": 3.4785714285714286,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_ergo_C2_pizz.wav · Original pitch C2.",
+    "tags": [
+      "game-samples-cc0",
+      "ergo",
+      "pizz",
+      "upright bass",
+      "pizzicato"
+    ],
+    "source": "Karoryfer — Ergo — karoryfer-ergo/ergo/pizz/C2_1_mf.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright bass",
+      "Pizzicato"
+    ],
+    "sha256": "6436dbb075b7c48ab4f27f90df518194f75b111c08cdc5c443d0d96a0707fed9"
+  },
+  {
+    "id": "game-bass-ergo-E0-pizz",
+    "name": "Upright bass / Pizzicato / E0",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_ergo_E0_pizz.wav",
+    "rootNote": 16,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_ergo_E0_pizz.wav · Original pitch E0.",
+    "tags": [
+      "game-samples-cc0",
+      "ergo",
+      "pizz",
+      "upright bass",
+      "pizzicato"
+    ],
+    "source": "Karoryfer — Ergo — karoryfer-ergo/ergo/pizz/e0_1_mf.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright bass",
+      "Pizzicato"
+    ],
+    "sha256": "031135caca79c4ca04953e00f90b4906dca9d2e99c00b11198c8b02b41986c02"
+  },
+  {
+    "id": "game-bass-ergo-Eb1-pizz",
+    "name": "Upright bass / Pizzicato / D#1",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_ergo_Eb1_pizz.wav",
+    "rootNote": 27,
+    "gain": 0.5,
+    "duration": 4.536145124716553,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_ergo_Eb1_pizz.wav · Original pitch D#1.",
+    "tags": [
+      "game-samples-cc0",
+      "ergo",
+      "pizz",
+      "upright bass",
+      "pizzicato"
+    ],
+    "source": "Karoryfer — Ergo — karoryfer-ergo/ergo/pizz/Eb1_1_mf.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright bass",
+      "Pizzicato"
+    ],
+    "sha256": "474699da23c0ccffb9d3959e83da17f21085bf93e88c628626f6b03f2b97f72a"
+  },
+  {
+    "id": "game-bass-sneakybass-A2-finger",
+    "name": "Electric bass / A2 finger",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_sneakybass_A2_finger.wav",
+    "rootNote": 45,
+    "gain": 0.5,
+    "duration": 2.104875283446712,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_sneakybass_A2_finger.wav · Original pitch A2.",
+    "tags": [
+      "game-samples-cc0",
+      "sneakybass",
+      "finger",
+      "electric bass"
+    ],
+    "source": "Karoryfer — Sneakybass — karoryfer-sneakybass/Samples/finger/sneakybass_a2_finger_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric bass"
+    ],
+    "sha256": "99339135e2d5ca7b9143c58d16888312629ed824a956896502e0e67266512edc"
+  },
+  {
+    "id": "game-bass-sneakybass-C4-finger",
+    "name": "Electric bass / C4 finger",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_sneakybass_C4_finger.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 2.3706349206349207,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_sneakybass_C4_finger.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "sneakybass",
+      "finger",
+      "electric bass"
+    ],
+    "source": "Karoryfer — Sneakybass — karoryfer-sneakybass/Samples/finger/sneakybass_c4_finger_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric bass"
+    ],
+    "sha256": "37576696414c911e6713403a707d01b8e4dbc70d453cba155d24f5392d34b30c"
+  },
+  {
+    "id": "game-bass-sneakybass-D3-finger",
+    "name": "Electric bass / D3 finger",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_sneakybass_D3_finger.wav",
+    "rootNote": 50,
+    "gain": 0.5,
+    "duration": 2.2929931972789115,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_sneakybass_D3_finger.wav · Original pitch D3.",
+    "tags": [
+      "game-samples-cc0",
+      "sneakybass",
+      "finger",
+      "electric bass"
+    ],
+    "source": "Karoryfer — Sneakybass — karoryfer-sneakybass/Samples/finger/sneakybass_d3_finger_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric bass"
+    ],
+    "sha256": "77c78f65e939a54629e5a3079e3c31d3801918365c8a47aa5608e5180085249c"
+  },
+  {
+    "id": "game-bass-sneakybass-E2-finger",
+    "name": "Electric bass / E2 finger",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_sneakybass_E2_finger.wav",
+    "rootNote": 40,
+    "gain": 0.5,
+    "duration": 2.2924943310657597,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_sneakybass_E2_finger.wav · Original pitch E2.",
+    "tags": [
+      "game-samples-cc0",
+      "sneakybass",
+      "finger",
+      "electric bass"
+    ],
+    "source": "Karoryfer — Sneakybass — karoryfer-sneakybass/Samples/finger/sneakybass_e2_finger_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric bass"
+    ],
+    "sha256": "02da51fe17e8fe2a055ff192669587d667934c1a11ce47c23780328442030c4a"
+  },
+  {
+    "id": "game-bass-sneakybass-G3-finger",
+    "name": "Electric bass / G3 finger",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_sneakybass_G3_finger.wav",
+    "rootNote": 55,
+    "gain": 0.5,
+    "duration": 2.2368253968253966,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_sneakybass_G3_finger.wav · Original pitch G3.",
+    "tags": [
+      "game-samples-cc0",
+      "sneakybass",
+      "finger",
+      "electric bass"
+    ],
+    "source": "Karoryfer — Sneakybass — karoryfer-sneakybass/Samples/finger/sneakybass_g3_finger_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric bass"
+    ],
+    "sha256": "ec416c5ed7ae92b75154c18661cc0b3d5b9da2a51e0f78fb6555ec65c33925b1"
+  },
+  {
+    "id": "game-bass-tx81z-clavisynth-C1-fm",
+    "name": "FM bass / C1 fm",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_tx81z-clavisynth_C1_fm.wav",
+    "rootNote": 24,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_tx81z-clavisynth_C1_fm.wav · Original pitch C1.",
+    "tags": [
+      "game-samples-cc0",
+      "tx81z-clavisynth",
+      "fm",
+      "fm bass"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Electrophones/TX81Z/Clavisynth/Clavisynth_C1_vl2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM bass"
+    ],
+    "sha256": "c1c8f0e97b3a1eb6a4caba9e8432432004274f0cb2557464c4efdc026bc77ed5"
+  },
+  {
+    "id": "game-bass-tx81z-clavisynth-C2-fm",
+    "name": "FM bass / C2 fm",
+    "category": "Bass",
+    "url": "/samples/game-samples-cc0/03_Bass/bass_tx81z-clavisynth_C2_fm.wav",
+    "rootNote": 36,
+    "gain": 0.5,
+    "duration": 5.365034013605442,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 03_Bass/bass_tx81z-clavisynth_C2_fm.wav · Original pitch C2.",
+    "tags": [
+      "game-samples-cc0",
+      "tx81z-clavisynth",
+      "fm",
+      "fm bass"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Electrophones/TX81Z/Clavisynth/Clavisynth_C2_vl2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM bass"
+    ],
+    "sha256": "960f3c6c793d42d2bf61185f459795565a83bbfa04146f92591ba36dbd3ccc11"
+  },
+  {
+    "id": "game-atmo-akwf-voice-01-wave",
+    "name": "Voice waves / 01",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_akwf-voice_01_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_akwf-voice_01_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-voice",
+      "wave",
+      "voice waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_hvoice/AKWF_hvoice_0001.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Voice waves"
+    ],
+    "sha256": "cc9b7c1dcc42dff584449d243d534a6a4445c570b858467548b5228786cfbfbf",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-atmo-akwf-voice-04-wave",
+    "name": "Voice waves / 04",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_akwf-voice_04_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_akwf-voice_04_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-voice",
+      "wave",
+      "voice waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_hvoice/AKWF_hvoice_0004.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Voice waves"
+    ],
+    "sha256": "fda4a784ddb259d06c491679aaca5095b64346af3b159cf3677f33b696a299d6",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-atmo-akwf-voice-08-wave",
+    "name": "Voice waves / 08",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_akwf-voice_08_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_akwf-voice_08_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-voice",
+      "wave",
+      "voice waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_hvoice/AKWF_hvoice_0008.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Voice waves"
+    ],
+    "sha256": "334c6090fb3fa3cb6dc18be0513aa133d5eb8e32531a907e1c64fb60e125c874",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-atmo-cello-section-D2-pad",
+    "name": "Cello section / D3 pad",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_cello-section_D2_pad.wav",
+    "rootNote": 50,
+    "gain": 0.5,
+    "duration": 9.172448979591836,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_cello-section_D2_pad.wav · Original pitch D3.",
+    "tags": [
+      "game-samples-cc0",
+      "cello-section",
+      "pad",
+      "cello section"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Cello Section/susvib/susvib_D2_v1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Cello section"
+    ],
+    "sha256": "5394eb534646b2adbb1922aac0e7244cd341639faae140853cfcbd237db6da94"
+  },
+  {
+    "id": "game-atmo-harp-C3-pluck",
+    "name": "Harp / C3 pluck",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_harp_C3_pluck.wav",
+    "rootNote": 48,
+    "gain": 0.5,
+    "duration": 5.688526077097506,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_harp_C3_pluck.wav · Original pitch C3.",
+    "tags": [
+      "game-samples-cc0",
+      "harp",
+      "pluck",
+      "harp"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Harp/KSHarp_C3_mf.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Harp"
+    ],
+    "sha256": "ffe314be15082db228710f6c31937a22c886d23b78ccc920d38d86c639dcb808"
+  },
+  {
+    "id": "game-atmo-harp-C5-pluck",
+    "name": "Harp / C5 pluck",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_harp_C5_pluck.wav",
+    "rootNote": 72,
+    "gain": 0.5,
+    "duration": 4.233424036281179,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_harp_C5_pluck.wav · Original pitch C5.",
+    "tags": [
+      "game-samples-cc0",
+      "harp",
+      "pluck",
+      "harp"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Harp/KSHarp_C5_mf.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Harp"
+    ],
+    "sha256": "0d5a64d9f0f9402664690966e528d1e77276764e2c09007e784e4478e0cf4a44"
+  },
+  {
+    "id": "game-atmo-harp-G3-pluck",
+    "name": "Harp / G3 pluck",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_harp_G3_pluck.wav",
+    "rootNote": 55,
+    "gain": 0.5,
+    "duration": 5.851156462585034,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_harp_G3_pluck.wav · Original pitch G3.",
+    "tags": [
+      "game-samples-cc0",
+      "harp",
+      "pluck",
+      "harp"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Harp/KSHarp_G3_mf.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Harp"
+    ],
+    "sha256": "b6a4ffbfdf2dbbba4d5dba66902e75698de57e37ec72feb25b80881fcb0b6b11"
+  },
+  {
+    "id": "game-atmo-harp-G5-pluck",
+    "name": "Harp / G5 pluck",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_harp_G5_pluck.wav",
+    "rootNote": 79,
+    "gain": 0.5,
+    "duration": 2.7603401360544217,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_harp_G5_pluck.wav · Original pitch G5.",
+    "tags": [
+      "game-samples-cc0",
+      "harp",
+      "pluck",
+      "harp"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Harp/KSHarp_G5_mf.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Harp"
+    ],
+    "sha256": "ecb9d21de322f0ae49600fa2da1b6158b020bcc8a97f98086bbe683da6627a87"
+  },
+  {
+    "id": "game-atmo-minilogue-pwm-note-pad",
+    "name": "Minilogue PWM / C3 pad",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_minilogue-pwm_note_pad.wav",
+    "rootNote": 48,
+    "gain": 0.5,
+    "duration": 10.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_minilogue-pwm_note_pad.wav · Original pitch C3.",
+    "tags": [
+      "game-samples-cc0",
+      "minilogue-pwm",
+      "pad",
+      "minilogue pwm"
+    ],
+    "source": "Spring Spring — Korg Minilogue Sounds — opengameart/korg-minilogue-sounds/korg/korgpwm.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Minilogue PWM"
+    ],
+    "sha256": "c1c246b638a8bfcc51d6e3e9f96266980e4e6b4c7405d77c3c9f0ae72190cbf2"
+  },
+  {
+    "id": "game-atmo-minilogue-synth-note-pad",
+    "name": "Minilogue synth / C4 pad",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_minilogue-synth_note_pad.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 10.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_minilogue-synth_note_pad.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "minilogue-synth",
+      "pad",
+      "minilogue synth"
+    ],
+    "source": "Spring Spring — Korg Minilogue Sounds — opengameart/korg-minilogue-sounds/korg/korg_2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Minilogue synth"
+    ],
+    "sha256": "c1bc938ed6197cdf53b4c7bfc26775bd4265e1be5770c543c024a4eb44565a83"
+  },
+  {
+    "id": "game-atmo-minilogue-vibrations-note-drone",
+    "name": "Minilogue vibrato / C5 drone",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_minilogue-vibrations_note_drone.wav",
+    "rootNote": 72,
+    "gain": 0.5,
+    "duration": 6.602131519274376,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_minilogue-vibrations_note_drone.wav · Original pitch C5.",
+    "tags": [
+      "game-samples-cc0",
+      "minilogue-vibrations",
+      "drone",
+      "minilogue vibrato"
+    ],
+    "source": "Spring Spring — Korg Minilogue Sounds — opengameart/korg-minilogue-sounds/korg/korg vibrations.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Minilogue vibrato"
+    ],
+    "sha256": "1b67b0ec0e22ba164cd59c0e60fd7bc2bbf39274e3ab8fdff6ab0d78a659938c"
+  },
+  {
+    "id": "game-atmo-viola-section-D3-pad",
+    "name": "Viola section / D4 pad",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_viola-section_D3_pad.wav",
+    "rootNote": 62,
+    "gain": 0.5,
+    "duration": 10.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_viola-section_D3_pad.wav · Original pitch D4.",
+    "tags": [
+      "game-samples-cc0",
+      "viola-section",
+      "pad",
+      "viola section"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Viola Section/susvib/ViolaEns_susvib_D3_v1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Viola section"
+    ],
+    "sha256": "9f0ce9a62182860f4dafc0113f6d48021dfb5b8efc6a73c8985809124b3d3335"
+  },
+  {
+    "id": "game-atmo-violin-section-A3-pad",
+    "name": "Violin section / A4 pad",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_violin-section_A3_pad.wav",
+    "rootNote": 69,
+    "gain": 0.5,
+    "duration": 10.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_violin-section_A3_pad.wav · Original pitch A4.",
+    "tags": [
+      "game-samples-cc0",
+      "violin-section",
+      "pad",
+      "violin section"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/susVib/VlnEns_susVib_A3_v1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin section"
+    ],
+    "sha256": "aa6cade86e92b460161467416cce79d3a5edfde354f3d1b5592129c02e56cb1a"
+  },
+  {
+    "id": "game-atmo-violin-tremolo-G2-pad",
+    "name": "Violin tremolo / G3 pad",
+    "category": "Atmosphere",
+    "url": "/samples/game-samples-cc0/04_Atmosphere/atmo_violin-tremolo_G2_pad.wav",
+    "rootNote": 55,
+    "gain": 0.5,
+    "duration": 10.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 04_Atmosphere/atmo_violin-tremolo_G2_pad.wav · Original pitch G3.",
+    "tags": [
+      "game-samples-cc0",
+      "violin-tremolo",
+      "pad",
+      "violin tremolo"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Strings/Violin Section/Trem/VlnEns_Trem_G2_v1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Violin tremolo"
+    ],
+    "sha256": "906cb1c91c75100a1b9a32222dc19f0049f95f460752af3d601543173ba4163e"
+  },
+  {
+    "id": "game-guitar-acoustic-A2-pluck",
+    "name": "Acoustic guitar / A2",
+    "category": "Guitar",
+    "url": "/samples/game-samples-cc0/05_Guitar/guitar_acoustic_A2_pluck.wav",
+    "rootNote": 45,
+    "gain": 0.5,
+    "duration": 5.459705215419501,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 05_Guitar/guitar_acoustic_A2_pluck.wav · Original pitch A2.",
+    "tags": [
+      "game-samples-cc0",
+      "acoustic",
+      "pluck",
+      "acoustic guitar"
+    ],
+    "source": "Karoryfer — Shinyguitar — karoryfer-shinyguitar/Samples/acoustic/a2_vl3_rr1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Acoustic guitar"
+    ],
+    "sha256": "8cb5d428429ded6a2cfbc37750e53e314e320f19cc9280e5fe1be0cef8247f9a"
+  },
+  {
+    "id": "game-guitar-acoustic-A4-pluck",
+    "name": "Acoustic guitar / A4",
+    "category": "Guitar",
+    "url": "/samples/game-samples-cc0/05_Guitar/guitar_acoustic_A4_pluck.wav",
+    "rootNote": 69,
+    "gain": 0.5,
+    "duration": 3.79671201814059,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 05_Guitar/guitar_acoustic_A4_pluck.wav · Original pitch A4.",
+    "tags": [
+      "game-samples-cc0",
+      "acoustic",
+      "pluck",
+      "acoustic guitar"
+    ],
+    "source": "Karoryfer — Shinyguitar — karoryfer-shinyguitar/Samples/acoustic/a4_vl3_rr1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Acoustic guitar"
+    ],
+    "sha256": "a243276dd5cb04ac019d081ddd78959a1a11dd5fd70091add0f40b990487db98"
+  },
+  {
+    "id": "game-guitar-acoustic-C4-pluck",
+    "name": "Acoustic guitar / C4",
+    "category": "Guitar",
+    "url": "/samples/game-samples-cc0/05_Guitar/guitar_acoustic_C4_pluck.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 5.965034013605442,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 05_Guitar/guitar_acoustic_C4_pluck.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "acoustic",
+      "pluck",
+      "acoustic guitar"
+    ],
+    "source": "Karoryfer — Shinyguitar — karoryfer-shinyguitar/Samples/acoustic/c4_vl3_rr1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Acoustic guitar"
+    ],
+    "sha256": "2f09b7fe2d9fe0227818c25a69a6f9a7692fd49075099d9b2e5ac35eae9ebeda"
+  },
+  {
+    "id": "game-guitar-acoustic-E2-pluck",
+    "name": "Acoustic guitar / E2",
+    "category": "Guitar",
+    "url": "/samples/game-samples-cc0/05_Guitar/guitar_acoustic_E2_pluck.wav",
+    "rootNote": 40,
+    "gain": 0.5,
+    "duration": 5.995215419501133,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 05_Guitar/guitar_acoustic_E2_pluck.wav · Original pitch E2.",
+    "tags": [
+      "game-samples-cc0",
+      "acoustic",
+      "pluck",
+      "acoustic guitar"
+    ],
+    "source": "Karoryfer — Shinyguitar — karoryfer-shinyguitar/Samples/acoustic/e2_vl3_rr1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Acoustic guitar"
+    ],
+    "sha256": "c9a9ee1dc446f1337fa5a6e0ab966e0a63daae176dbe4eb86005c182ae1238e9"
+  },
+  {
+    "id": "game-guitar-acoustic-Eb3-pluck",
+    "name": "Acoustic guitar / D#3",
+    "category": "Guitar",
+    "url": "/samples/game-samples-cc0/05_Guitar/guitar_acoustic_Eb3_pluck.wav",
+    "rootNote": 51,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 05_Guitar/guitar_acoustic_Eb3_pluck.wav · Original pitch D#3.",
+    "tags": [
+      "game-samples-cc0",
+      "acoustic",
+      "pluck",
+      "acoustic guitar"
+    ],
+    "source": "Karoryfer — Shinyguitar — karoryfer-shinyguitar/Samples/acoustic/eb3_vl3_rr1_1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Acoustic guitar"
+    ],
+    "sha256": "0bae3da38eee44fff180db640f6ac8a0d5b14a92c1ac7db95928a8014a89b2b6"
+  },
+  {
+    "id": "game-guitar-akwf-eguitar-01-wave",
+    "name": "Guitar waves / 01",
+    "category": "Guitar",
+    "url": "/samples/game-samples-cc0/05_Guitar/guitar_akwf-eguitar_01_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 05_Guitar/guitar_akwf-eguitar_01_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-eguitar",
+      "wave",
+      "guitar waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_eguitar/AKWF_eguitar_0001.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Guitar waves"
+    ],
+    "sha256": "4fab0ba0e43ecc8373a554df8c49c8947f711e50e8fedc96e595fe7e747d7324",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-guitar-akwf-eguitar-05-wave",
+    "name": "Guitar waves / 05",
+    "category": "Guitar",
+    "url": "/samples/game-samples-cc0/05_Guitar/guitar_akwf-eguitar_05_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 05_Guitar/guitar_akwf-eguitar_05_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-eguitar",
+      "wave",
+      "guitar waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_eguitar/AKWF_eguitar_0005.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Guitar waves"
+    ],
+    "sha256": "cafea0143cf761015d2fbe4c79d1893d82da05269ce1dd6d07d3b6065e9e3503",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-guitar-electric-A2-pluck",
+    "name": "Electric guitar / A2",
+    "category": "Guitar",
+    "url": "/samples/game-samples-cc0/05_Guitar/guitar_electric_A2_pluck.wav",
+    "rootNote": 45,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 05_Guitar/guitar_electric_A2_pluck.wav · Original pitch A2.",
+    "tags": [
+      "game-samples-cc0",
+      "electric",
+      "pluck",
+      "electric guitar"
+    ],
+    "source": "Karoryfer — Shinyguitar — karoryfer-shinyguitar/Samples/electric/a2_vl3_rr1_2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric guitar"
+    ],
+    "sha256": "5eaa29edf6ed4af1dfa2756bfb88e9ac9b3f40cae180f63bd9faadb5ef02bbe9"
+  },
+  {
+    "id": "game-guitar-electric-A4-pluck",
+    "name": "Electric guitar / A4",
+    "category": "Guitar",
+    "url": "/samples/game-samples-cc0/05_Guitar/guitar_electric_A4_pluck.wav",
+    "rootNote": 69,
+    "gain": 0.5,
+    "duration": 3.9391836734693877,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 05_Guitar/guitar_electric_A4_pluck.wav · Original pitch A4.",
+    "tags": [
+      "game-samples-cc0",
+      "electric",
+      "pluck",
+      "electric guitar"
+    ],
+    "source": "Karoryfer — Shinyguitar — karoryfer-shinyguitar/Samples/electric/a4_vl3_rr1_2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric guitar"
+    ],
+    "sha256": "6971943cd4415dbdd4d46428dbb2e76b38929fc3b9f75ff09a6d399f81c68421"
+  },
+  {
+    "id": "game-guitar-electric-C4-pluck",
+    "name": "Electric guitar / C4",
+    "category": "Guitar",
+    "url": "/samples/game-samples-cc0/05_Guitar/guitar_electric_C4_pluck.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 05_Guitar/guitar_electric_C4_pluck.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "electric",
+      "pluck",
+      "electric guitar"
+    ],
+    "source": "Karoryfer — Shinyguitar — karoryfer-shinyguitar/Samples/electric/c4_vl3_rr1_2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric guitar"
+    ],
+    "sha256": "ffec0ec7dacca0df2601f5255e38a7d1afef20de5179a49b86640d8b0986addb"
+  },
+  {
+    "id": "game-guitar-electric-E2-pluck",
+    "name": "Electric guitar / E2",
+    "category": "Guitar",
+    "url": "/samples/game-samples-cc0/05_Guitar/guitar_electric_E2_pluck.wav",
+    "rootNote": 40,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 05_Guitar/guitar_electric_E2_pluck.wav · Original pitch E2.",
+    "tags": [
+      "game-samples-cc0",
+      "electric",
+      "pluck",
+      "electric guitar"
+    ],
+    "source": "Karoryfer — Shinyguitar — karoryfer-shinyguitar/Samples/electric/e2_vl3_rr1_2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric guitar"
+    ],
+    "sha256": "e2493d53f038183bf91c22ca33e4fb6e9657abec374109b9c66c66b489554ab3"
+  },
+  {
+    "id": "game-guitar-electric-Eb3-pluck",
+    "name": "Electric guitar / D#3",
+    "category": "Guitar",
+    "url": "/samples/game-samples-cc0/05_Guitar/guitar_electric_Eb3_pluck.wav",
+    "rootNote": 51,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 05_Guitar/guitar_electric_Eb3_pluck.wav · Original pitch D#3.",
+    "tags": [
+      "game-samples-cc0",
+      "electric",
+      "pluck",
+      "electric guitar"
+    ],
+    "source": "Karoryfer — Shinyguitar — karoryfer-shinyguitar/Samples/electric/eb3_vl3_rr1_2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric guitar"
+    ],
+    "sha256": "d3c3f3a6c7be0322f1251dccb81371a9cff77165344a89a3368ba02831d635e8"
+  },
+  {
+    "id": "game-drums-hihat-closed-hard-hit",
+    "name": "Hi-hats / Closed hard",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_hihat-closed_hard_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 0.534421768707483,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_hihat-closed_hard_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "hihat-closed",
+      "hit",
+      "hi-hats"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/hc_vl4_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Hi-hats"
+    ],
+    "sha256": "98d7845f6f614cc15cdd66c911f3b8c7dc77217d32362d412607dff006c23d81"
+  },
+  {
+    "id": "game-drums-hihat-closed-soft-hit",
+    "name": "Hi-hats / Closed soft",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_hihat-closed_soft_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 0.5235827664399093,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_hihat-closed_soft_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "hihat-closed",
+      "hit",
+      "hi-hats"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/hc_vl3_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Hi-hats"
+    ],
+    "sha256": "202e25912b83413d1c9425c25a47d659be3af6316adcbc3e21210908d64af87e"
+  },
+  {
+    "id": "game-drums-hihat-foot-hard-hit",
+    "name": "Hi-hats / Foot hard",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_hihat-foot_hard_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 0.6297278911564625,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_hihat-foot_hard_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "hihat-foot",
+      "hit",
+      "hi-hats"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/hf_vl3_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Hi-hats"
+    ],
+    "sha256": "6cd03ae311df11e951e8cfeb49670524a31a5f3d87b3a5b753091fbccc1e4916"
+  },
+  {
+    "id": "game-drums-hihat-half-hard-hit",
+    "name": "Hi-hats / Half hard",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_hihat-half_hard_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.8704308390022675,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_hihat-half_hard_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "hihat-half",
+      "hit",
+      "hi-hats"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/hh_vl4_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Hi-hats"
+    ],
+    "sha256": "13474b415c327094707a993ed05b22c892ca9a1ef5a0fa0ccbc6fd024c611e7e"
+  },
+  {
+    "id": "game-drums-hihat-loose-hard-hit",
+    "name": "Hi-hats / Loose hard",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_hihat-loose_hard_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 0.9412698412698413,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_hihat-loose_hard_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "hihat-loose",
+      "hit",
+      "hi-hats"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/hl_vl4_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Hi-hats"
+    ],
+    "sha256": "f1274ffdc35a86cae18d7b0273a5e9524391acf45e234050ff035473baaf71fc"
+  },
+  {
+    "id": "game-drums-hihat-open-hard-hit",
+    "name": "Hi-hats / Open hard",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_hihat-open_hard_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 3.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_hihat-open_hard_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "hihat-open",
+      "hit",
+      "hi-hats"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/ho_vl5_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Hi-hats"
+    ],
+    "sha256": "9cec9808b5944e66937ac59b8c8e61f61ced02383d14919f76d9479ec0561fa1"
+  },
+  {
+    "id": "game-drums-kick-hard-hit",
+    "name": "Kick / Hard",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_kick_hard_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.4253514739229025,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_kick_hard_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "kick",
+      "hit",
+      "kick"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/ks_vl6_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Kick"
+    ],
+    "sha256": "d445785b9303b0c200812394aaf177c2d06c3d1d8cea3809cdf4603f33dfb490"
+  },
+  {
+    "id": "game-drums-kick-retro-hit",
+    "name": "Kick / Retro",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_kick_retro_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.4253514739229025,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_kick_retro_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "kick",
+      "hit",
+      "kick"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/retro_mic/ks_vl6_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Kick"
+    ],
+    "sha256": "befea2d129f81a7025a3094912d552de139b2e6853a6a051c3bf0ec81770ddff"
+  },
+  {
+    "id": "game-drums-kick-soft-hit",
+    "name": "Kick / Soft",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_kick_soft_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.5182539682539682,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_kick_soft_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "kick",
+      "hit",
+      "kick"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/ks_vl4_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Kick"
+    ],
+    "sha256": "11b86eb87b21e944f51b0e23d9bee49a0ac91d632ffb7b860cb7422ca0ecf7c5"
+  },
+  {
+    "id": "game-drums-minilogue-hat-synth-hit",
+    "name": "Minilogue / Hat",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_minilogue-hat_synth_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 0.15031746031746032,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_minilogue-hat_synth_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "minilogue-hat",
+      "hit",
+      "minilogue"
+    ],
+    "source": "Spring Spring — Korg Minilogue Sounds — opengameart/korg-minilogue-sounds/korg/korghat.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Minilogue"
+    ],
+    "sha256": "ea5a53dba57a0aedef15dd4c7360fb61cf2e58e87ad4e9d097ea1bb6aa337fb0"
+  },
+  {
+    "id": "game-drums-minilogue-kick-synth-hit",
+    "name": "Minilogue / Kick",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_minilogue-kick_synth_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 0.14124716553287983,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_minilogue-kick_synth_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "minilogue-kick",
+      "hit",
+      "minilogue"
+    ],
+    "source": "Spring Spring — Korg Minilogue Sounds — opengameart/korg-minilogue-sounds/korg/korgkick.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Minilogue"
+    ],
+    "sha256": "5f4a71c3509d3e0af95c5550d94c68bde636f79e21f7c95c59d3ed9d61428393"
+  },
+  {
+    "id": "game-drums-minilogue-snarl-synth-hit",
+    "name": "Minilogue / Snarl",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_minilogue-snarl_synth_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 0.9206349206349206,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_minilogue-snarl_synth_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "minilogue-snarl",
+      "hit",
+      "minilogue"
+    ],
+    "source": "Spring Spring — Korg Minilogue Sounds — opengameart/korg-minilogue-sounds/korg/korgsnarl1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Minilogue"
+    ],
+    "sha256": "f37a05892164b75c7fda3b2e4e00243bf554ea4031ba43f246d989623d2c0059"
+  },
+  {
+    "id": "game-drums-minilogue-taiko-synth-hit",
+    "name": "Minilogue / Taiko",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_minilogue-taiko_synth_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.1326984126984128,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_minilogue-taiko_synth_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "minilogue-taiko",
+      "hit",
+      "minilogue"
+    ],
+    "source": "Spring Spring — Korg Minilogue Sounds — opengameart/korg-minilogue-sounds/korg/korgtaiko.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Minilogue"
+    ],
+    "sha256": "1a2d0ca2fbdbf65009bdac9f3621a3e2ae79a8b5ed62d14898b0f915a71d56a1"
+  },
+  {
+    "id": "game-drums-snare-edge-hard-hit",
+    "name": "Snare / Edge hard",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_snare-edge_hard_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.1619501133786847,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_snare-edge_hard_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "snare-edge",
+      "hit",
+      "snare"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/se_vl5_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Snare"
+    ],
+    "sha256": "c370ae04ffb2c506db071661feaf427ce09447c6d4cd08fa7d46dab21db62e28"
+  },
+  {
+    "id": "game-drums-snare-sidestick-hard-hit",
+    "name": "Snare / Sidestick hard",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_snare-sidestick_hard_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 0.9520861678004535,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_snare-sidestick_hard_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "snare-sidestick",
+      "hit",
+      "snare"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/ss_vl4_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Snare"
+    ],
+    "sha256": "ed8eeff933fd3f7e74e290f39c25a61ecc531b25f68b6160b7d76fd311aee39b"
+  },
+  {
+    "id": "game-drums-snare-hard-hit",
+    "name": "Snare / Hard",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_snare_hard_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.52437641723356,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_snare_hard_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "snare",
+      "hit",
+      "snare"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/sc_vl6_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Snare"
+    ],
+    "sha256": "932b7d1e98b362336c80d5395fa841c455526fca0118cd9d7206f2ea3d95ef49"
+  },
+  {
+    "id": "game-drums-snare-retro-hit",
+    "name": "Snare / Retro",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_snare_retro_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.82578231292517,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_snare_retro_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "snare",
+      "hit",
+      "snare"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/retro_mic/sc_vl6_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Snare"
+    ],
+    "sha256": "5db75c9750f4ec8580985c652fbe56c7866a57083995bee4e97fac5c54d2120f"
+  },
+  {
+    "id": "game-drums-snare-soft-hit",
+    "name": "Snare / Soft",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_snare_soft_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.144716553287982,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_snare_soft_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "snare",
+      "hit",
+      "snare"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/sc_vl4_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Snare"
+    ],
+    "sha256": "90c04e3dc1d26b9f6a2fb5a118b051f39fcf137e2ad09d0eaae9d591eeac2bc6"
+  },
+  {
+    "id": "game-drums-tom-floor-hard-hit",
+    "name": "Toms / Floor hard",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_tom-floor_hard_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.2431292517006802,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_tom-floor_hard_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "tom-floor",
+      "hit",
+      "toms"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/th_vl5_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Toms"
+    ],
+    "sha256": "53ec6ab90180c900ec79307ef12ef48c6daa16c5fd4d73bb9a816b012f349519"
+  },
+  {
+    "id": "game-drums-tom-high-hard-hit",
+    "name": "Toms / High hard",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_tom-high_hard_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 0.44047619047619047,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_tom-high_hard_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "tom-high",
+      "hit",
+      "toms"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/ht_vl6_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Toms"
+    ],
+    "sha256": "f859b46968fbaab9b3ce9fae7bec979c1fd2ed1790f51899fa17dd0614ccede5"
+  },
+  {
+    "id": "game-drums-tom-low-hard-hit",
+    "name": "Toms / Low hard",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_tom-low_hard_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 3.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_tom-low_hard_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "tom-low",
+      "hit",
+      "toms"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/tl_vl5_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Toms"
+    ],
+    "sha256": "1c29de3721a61cc835be84986265a2ea541d37bc0d573c55f02358af86718d09"
+  },
+  {
+    "id": "game-drums-tom-mid-hard-hit",
+    "name": "Toms / Mid hard",
+    "category": "Drums",
+    "url": "/samples/game-samples-cc0/06_Drums/drums_tom-mid_hard_hit.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.4596598639455782,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 06_Drums/drums_tom-mid_hard_hit.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "tom-mid",
+      "hit",
+      "toms"
+    ],
+    "source": "Karoryfer — Gogodze Phu Vol II — karoryfer-gogodze-phu-vol-ii/Samples/front_mic/tm_vl5_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Toms"
+    ],
+    "sha256": "d981158c1ec24ade6dbe08f6c538eea63ad2304f27ec511fabcddf78ca2841d6"
+  },
+  {
+    "id": "game-keys-akwf-epiano-01-wave",
+    "name": "Electric piano waves / 01",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_akwf-epiano_01_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 07_Keys/keys_akwf-epiano_01_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-epiano",
+      "wave",
+      "electric piano waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_epiano/AKWF_epiano_0001.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric piano waves"
+    ],
+    "sha256": "2b355e65bb8d486bf64f2b33e1f080352a0c69683e15bc78c050cae4dac34985",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-keys-akwf-epiano-05-wave",
+    "name": "Electric piano waves / 05",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_akwf-epiano_05_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 07_Keys/keys_akwf-epiano_05_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-epiano",
+      "wave",
+      "electric piano waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_epiano/AKWF_epiano_0005.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Electric piano waves"
+    ],
+    "sha256": "3e0825bc7933b9956032b168e7f3005992b46a4018a9516c9f6389d2675a5d91",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-keys-akwf-organ-01-wave",
+    "name": "Organ waves / 01",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_akwf-organ_01_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 07_Keys/keys_akwf-organ_01_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-organ",
+      "wave",
+      "organ waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_eorgan/AKWF_eorgan_0001.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Organ waves"
+    ],
+    "sha256": "85bdef35c434b3bdea0aa4ffd568aa2a717eeca0a33451f7fcf8b297d0d53ea4",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-keys-akwf-organ-05-wave",
+    "name": "Organ waves / 05",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_akwf-organ_05_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 07_Keys/keys_akwf-organ_05_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-organ",
+      "wave",
+      "organ waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_eorgan/AKWF_eorgan_0005.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Organ waves"
+    ],
+    "sha256": "b2838077976965252ac3e14fff3809a8853b384c96db83e74d1b1fe8521f5514",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-keys-akwf-organ-10-wave",
+    "name": "Organ waves / 10",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_akwf-organ_10_wave.wav",
+    "rootNote": 38,
+    "gain": 0.5,
+    "duration": 0.013605442176870748,
+    "attack": 0.005,
+    "release": 0.04,
+    "description": "Game Samples CC0 · 07_Keys/keys_akwf-organ_10_wave.wav · Original pitch D2.",
+    "tags": [
+      "game-samples-cc0",
+      "akwf-organ",
+      "wave",
+      "organ waves"
+    ],
+    "source": "Adventure Kid — AKWF — AKWF/AKWF/AKWF_eorgan/AKWF_eorgan_0010.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Organ waves"
+    ],
+    "sha256": "b9a43c2902dcef5c722e0654f72ecc139bf07ed4919d26ce32e3aa5f4501097f",
+    "loop": {
+      "start": 0,
+      "end": 0.013605442176870748
+    }
+  },
+  {
+    "id": "game-keys-fm-clavi-C3-note",
+    "name": "FM clavinet / C3",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_fm-clavi_C3_note.wav",
+    "rootNote": 48,
+    "gain": 0.5,
+    "duration": 2.8249433106575963,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_fm-clavi_C3_note.wav · Original pitch C3.",
+    "tags": [
+      "game-samples-cc0",
+      "fm-clavi",
+      "note",
+      "fm clavinet"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Electrophones/TX81Z/Clavisynth/Clavisynth_C3_vl2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM clavinet"
+    ],
+    "sha256": "c03c8159b50740493ea25606b2a7cd657df631bf254c5264ee12ee99dbe3826e"
+  },
+  {
+    "id": "game-keys-fm-clavi-C4-note",
+    "name": "FM clavinet / C4",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_fm-clavi_C4_note.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 1.525079365079365,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_fm-clavi_C4_note.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "fm-clavi",
+      "note",
+      "fm clavinet"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Electrophones/TX81Z/Clavisynth/Clavisynth_C4_vl2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM clavinet"
+    ],
+    "sha256": "61bdf4ddbca0e9e80e21746850af5856d6f1227141687e416b603b320ff2b6c0"
+  },
+  {
+    "id": "game-keys-fm-epiano-C2-note",
+    "name": "FM electric piano / C2",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_fm-epiano_C2_note.wav",
+    "rootNote": 36,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_fm-epiano_C2_note.wav · Original pitch C2.",
+    "tags": [
+      "game-samples-cc0",
+      "fm-epiano",
+      "note",
+      "fm electric piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Electrophones/TX81Z/FM Piano/FMPiano_C2_vl2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM electric piano"
+    ],
+    "sha256": "a26df5a6c639a31255665f5dca7006b187c27eef1e3719adf2410d90cdcf0a17"
+  },
+  {
+    "id": "game-keys-fm-epiano-C3-note",
+    "name": "FM electric piano / C3",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_fm-epiano_C3_note.wav",
+    "rootNote": 48,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_fm-epiano_C3_note.wav · Original pitch C3.",
+    "tags": [
+      "game-samples-cc0",
+      "fm-epiano",
+      "note",
+      "fm electric piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Electrophones/TX81Z/FM Piano/FMPiano_C3_vl2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM electric piano"
+    ],
+    "sha256": "294710e0bc047bcc3c166700f66c29db1582fe9f267d915d2e99ec383e325816"
+  },
+  {
+    "id": "game-keys-fm-epiano-C4-note",
+    "name": "FM electric piano / C4",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_fm-epiano_C4_note.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_fm-epiano_C4_note.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "fm-epiano",
+      "note",
+      "fm electric piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Electrophones/TX81Z/FM Piano/FMPiano_C4_vl2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM electric piano"
+    ],
+    "sha256": "678aa31158cdd6b86022ca40122706c076f5e64fb76b96f6d11c589356a322c5"
+  },
+  {
+    "id": "game-keys-fm-epiano-C5-note",
+    "name": "FM electric piano / C5",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_fm-epiano_C5_note.wav",
+    "rootNote": 72,
+    "gain": 0.5,
+    "duration": 5.022448979591837,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_fm-epiano_C5_note.wav · Original pitch C5.",
+    "tags": [
+      "game-samples-cc0",
+      "fm-epiano",
+      "note",
+      "fm electric piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Electrophones/TX81Z/FM Piano/FMPiano_C5_vl2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM electric piano"
+    ],
+    "sha256": "bb37454c5819d982f9e56bbc65253bc6c82b38c10b1db41a4e74f494ca5fe4fa"
+  },
+  {
+    "id": "game-keys-fm-piano1-C3-note",
+    "name": "FM piano / C3",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_fm-piano1_C3_note.wav",
+    "rootNote": 48,
+    "gain": 0.5,
+    "duration": 4.449501133786848,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_fm-piano1_C3_note.wav · Original pitch C3.",
+    "tags": [
+      "game-samples-cc0",
+      "fm-piano1",
+      "note",
+      "fm piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Electrophones/TX81Z/Piano 1/Piano 1_C3_vl2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM piano"
+    ],
+    "sha256": "ed749cea64e0e622d3cc7afc32482a23c9c35d6e059447dd7389c74ea5a41dc8"
+  },
+  {
+    "id": "game-keys-fm-piano1-C4-note",
+    "name": "FM piano / C4",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_fm-piano1_C4_note.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 3.9019274376417235,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_fm-piano1_C4_note.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "fm-piano1",
+      "note",
+      "fm piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Electrophones/TX81Z/Piano 1/Piano 1_C4_vl2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM piano"
+    ],
+    "sha256": "6245d8e24ec1cecf7dc8beb765d62db8267cde90925c81a444e767a7669b27ac"
+  },
+  {
+    "id": "game-keys-fm-piano1-C5-note",
+    "name": "FM piano / C5",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_fm-piano1_C5_note.wav",
+    "rootNote": 72,
+    "gain": 0.5,
+    "duration": 3.865034013605442,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_fm-piano1_C5_note.wav · Original pitch C5.",
+    "tags": [
+      "game-samples-cc0",
+      "fm-piano1",
+      "note",
+      "fm piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Electrophones/TX81Z/Piano 1/Piano 1_C5_vl2.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "FM piano"
+    ],
+    "sha256": "350d8b4dd7c1873465fe56beb52ca7d9c094fecc2ced018cbc618dc0e9a25949"
+  },
+  {
+    "id": "game-keys-grand-piano-C2-sustain",
+    "name": "Grand piano / C2",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_grand-piano_C2_sustain.wav",
+    "rootNote": 36,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_grand-piano_C2_sustain.wav · Original pitch C2.",
+    "tags": [
+      "game-samples-cc0",
+      "grand-piano",
+      "sustain",
+      "grand piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C2_vl3_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Grand piano"
+    ],
+    "sha256": "cfd362f17757835a75adbeac9427b9efd7ef0011280584a67d329e42c9da7940"
+  },
+  {
+    "id": "game-keys-grand-piano-C3-sustain",
+    "name": "Grand piano / C3",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_grand-piano_C3_sustain.wav",
+    "rootNote": 48,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_grand-piano_C3_sustain.wav · Original pitch C3.",
+    "tags": [
+      "game-samples-cc0",
+      "grand-piano",
+      "sustain",
+      "grand piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C3_vl3_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Grand piano"
+    ],
+    "sha256": "0c031c5d3938ccc6e7639db32857f35e2272e46f49bb3a47703cf7567e8ec2bf"
+  },
+  {
+    "id": "game-keys-grand-piano-C4-sustain",
+    "name": "Grand piano / C4",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_grand-piano_C4_sustain.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_grand-piano_C4_sustain.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "grand-piano",
+      "sustain",
+      "grand piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C4_vl3_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Grand piano"
+    ],
+    "sha256": "a53ac7b17e0deb0ff223be055354ef59550591923bc8702982160262f6185e79"
+  },
+  {
+    "id": "game-keys-grand-piano-C5-sustain",
+    "name": "Grand piano / C5",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_grand-piano_C5_sustain.wav",
+    "rootNote": 72,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_grand-piano_C5_sustain.wav · Original pitch C5.",
+    "tags": [
+      "game-samples-cc0",
+      "grand-piano",
+      "sustain",
+      "grand piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C5_vl3_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Grand piano"
+    ],
+    "sha256": "f07a367daf8f0470241e0abc3b083f68595bfcecc7273a82fd91561a60081007"
+  },
+  {
+    "id": "game-keys-grand-piano-C6-sustain",
+    "name": "Grand piano / C6",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_grand-piano_C6_sustain.wav",
+    "rootNote": 84,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_grand-piano_C6_sustain.wav · Original pitch C6.",
+    "tags": [
+      "game-samples-cc0",
+      "grand-piano",
+      "sustain",
+      "grand piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_C6_vl3_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Grand piano"
+    ],
+    "sha256": "f7bc7a1af2e34f0168150a47836cb64618077678f92d055e568455a9e4c305aa"
+  },
+  {
+    "id": "game-keys-grand-piano-F#2-sustain",
+    "name": "Grand piano / F#2",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_grand-piano_Fsharp2_sustain.wav",
+    "rootNote": 42,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_grand-piano_F#2_sustain.wav · Original pitch F#2.",
+    "tags": [
+      "game-samples-cc0",
+      "grand-piano",
+      "sustain",
+      "grand piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#2_vl3_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Grand piano"
+    ],
+    "sha256": "c435a80c893217f91218cefbe121f24b435ccc6a35906da9bc413b807db869e9"
+  },
+  {
+    "id": "game-keys-grand-piano-F#3-sustain",
+    "name": "Grand piano / F#3",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_grand-piano_Fsharp3_sustain.wav",
+    "rootNote": 54,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_grand-piano_F#3_sustain.wav · Original pitch F#3.",
+    "tags": [
+      "game-samples-cc0",
+      "grand-piano",
+      "sustain",
+      "grand piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#3_vl3_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Grand piano"
+    ],
+    "sha256": "2e1bf77eff48ba2552e16e002090fab03b1d96a86e4b13cec0d7574c3cd1f044"
+  },
+  {
+    "id": "game-keys-grand-piano-F#4-sustain",
+    "name": "Grand piano / F#4",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_grand-piano_Fsharp4_sustain.wav",
+    "rootNote": 66,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_grand-piano_F#4_sustain.wav · Original pitch F#4.",
+    "tags": [
+      "game-samples-cc0",
+      "grand-piano",
+      "sustain",
+      "grand piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#4_vl3_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Grand piano"
+    ],
+    "sha256": "8f0ecfc8ee6e573ac13c2951b47130859b627a6c6059f0e2bada445b76a92d96"
+  },
+  {
+    "id": "game-keys-grand-piano-F#5-sustain",
+    "name": "Grand piano / F#5",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_grand-piano_Fsharp5_sustain.wav",
+    "rootNote": 78,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_grand-piano_F#5_sustain.wav · Original pitch F#5.",
+    "tags": [
+      "game-samples-cc0",
+      "grand-piano",
+      "sustain",
+      "grand piano"
+    ],
+    "source": "Versilian Studios — VCSL — vcsl/Chordophones/Zithers/Grand Piano, Steinway B/Sus/JHPiano_Sus_Close_F#5_vl3_rr1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Grand piano"
+    ],
+    "sha256": "543ea393310c40855767f415466d34cbc8153d99debb5bb645b0893f92f79264"
+  },
+  {
+    "id": "game-keys-upright-piano-C2-note",
+    "name": "Upright piano / C2",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_upright-piano_C2_note.wav",
+    "rootNote": 36,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_upright-piano_C2_note.wav · Original pitch C2.",
+    "tags": [
+      "game-samples-cc0",
+      "upright-piano",
+      "note",
+      "upright piano"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Keys/Upright Nr1/UR1_C2_mf_RR1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright piano"
+    ],
+    "sha256": "91463daff71fee80470c2985ec669578c5a8ff38bf0928398fd8028cab3720e7"
+  },
+  {
+    "id": "game-keys-upright-piano-C3-note",
+    "name": "Upright piano / C3",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_upright-piano_C3_note.wav",
+    "rootNote": 48,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_upright-piano_C3_note.wav · Original pitch C3.",
+    "tags": [
+      "game-samples-cc0",
+      "upright-piano",
+      "note",
+      "upright piano"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Keys/Upright Nr1/UR1_C3_mf_RR1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright piano"
+    ],
+    "sha256": "62d70d84ae3aa2ded8797de5651c8fbeaa4e1ef84f6be70ce377348f79af2611"
+  },
+  {
+    "id": "game-keys-upright-piano-C4-note",
+    "name": "Upright piano / C4",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_upright-piano_C4_note.wav",
+    "rootNote": 60,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_upright-piano_C4_note.wav · Original pitch C4.",
+    "tags": [
+      "game-samples-cc0",
+      "upright-piano",
+      "note",
+      "upright piano"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Keys/Upright Nr1/UR1_C4_mf_RR1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright piano"
+    ],
+    "sha256": "99224b6d8b65376d91d1b3899d9234b7546d60d43193daf4e492f239d89422ba"
+  },
+  {
+    "id": "game-keys-upright-piano-C5-note",
+    "name": "Upright piano / C5",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_upright-piano_C5_note.wav",
+    "rootNote": 72,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_upright-piano_C5_note.wav · Original pitch C5.",
+    "tags": [
+      "game-samples-cc0",
+      "upright-piano",
+      "note",
+      "upright piano"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Keys/Upright Nr1/UR1_C5_mf_RR1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright piano"
+    ],
+    "sha256": "db08b63182ae8d19b62b32095a9b385604e6ae6b2e22e19df4510d10fd7cf79a"
+  },
+  {
+    "id": "game-keys-upright-piano-C6-note",
+    "name": "Upright piano / C6",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_upright-piano_C6_note.wav",
+    "rootNote": 84,
+    "gain": 0.5,
+    "duration": 5.746734693877551,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_upright-piano_C6_note.wav · Original pitch C6.",
+    "tags": [
+      "game-samples-cc0",
+      "upright-piano",
+      "note",
+      "upright piano"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Keys/Upright Nr1/UR1_C6_mf_RR1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright piano"
+    ],
+    "sha256": "50e90f1ee2ff6052ec1739457f35253fb04ec5c14ba60e0ce7a4a511750edd1c"
+  },
+  {
+    "id": "game-keys-upright-piano-G2-note",
+    "name": "Upright piano / G2",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_upright-piano_G2_note.wav",
+    "rootNote": 43,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_upright-piano_G2_note.wav · Original pitch G2.",
+    "tags": [
+      "game-samples-cc0",
+      "upright-piano",
+      "note",
+      "upright piano"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Keys/Upright Nr1/UR1_G2_mf_RR1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright piano"
+    ],
+    "sha256": "d150c74909596f1f9a7464e866c417487f3144caa58a1425047c3458a00874bc"
+  },
+  {
+    "id": "game-keys-upright-piano-G3-note",
+    "name": "Upright piano / G3",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_upright-piano_G3_note.wav",
+    "rootNote": 55,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_upright-piano_G3_note.wav · Original pitch G3.",
+    "tags": [
+      "game-samples-cc0",
+      "upright-piano",
+      "note",
+      "upright piano"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Keys/Upright Nr1/UR1_G3_mf_RR1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright piano"
+    ],
+    "sha256": "cf690147d6f4fc405e1654eadc7e8c745135b38509d132b297ed0174e419fa8a"
+  },
+  {
+    "id": "game-keys-upright-piano-G4-note",
+    "name": "Upright piano / G4",
+    "category": "Keys",
+    "url": "/samples/game-samples-cc0/07_Keys/keys_upright-piano_G4_note.wav",
+    "rootNote": 67,
+    "gain": 0.5,
+    "duration": 6.0,
+    "attack": 0.003,
+    "release": 0.03,
+    "description": "Game Samples CC0 · 07_Keys/keys_upright-piano_G4_note.wav · Original pitch G4.",
+    "tags": [
+      "game-samples-cc0",
+      "upright-piano",
+      "note",
+      "upright piano"
+    ],
+    "source": "Versilian Studios — VSCO 2 Community Edition — vsco2-ce/Keys/Upright Nr1/UR1_G4_mf_RR1.wav",
+    "license": "CC0-1.0",
+    "folders": [
+      "Upright piano"
+    ],
+    "sha256": "9fe39635b1a802794675fe64789e6c1f37e6dbce664a3d05b39e33eb0fc7445b"
+  }
+]

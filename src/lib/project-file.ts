@@ -15,7 +15,7 @@ export function validateProject(input: unknown): Project {
   assert(Array.isArray(p.customSamples) && p.customSamples.length <= 200, 'Invalid sample library.');
   for (const sample of p.customSamples) {
     assert(name(sample.id) && name(sample.name) && number(sample.rootNote, 0, 119) && number(sample.gain, 0, 2), 'Invalid sample.');
-    assert(['Drums','Bass','Synthwave','Chiptune','Cyberpunk','Glitch','Strings','Atmosphere','Keys','Acoustic','FX','Custom'].includes(sample.category) && typeof sample.source === 'string' && typeof sample.license === 'string', 'Invalid sample metadata.');
+    assert(['Drums','Bass','Synthwave','Chiptune','Cyberpunk','Glitch','Strings','Atmosphere','Keys','Guitar','Acoustic','FX','Custom'].includes(sample.category) && typeof sample.source === 'string' && typeof sample.license === 'string', 'Invalid sample metadata.');
     assert(typeof sample.url === 'string' && sample.url.length <= 35_000_000 && /^data:audio\/wav;base64,[A-Za-z0-9+/=]+$/.test(sample.url), 'The project contains invalid audio data.');
     if (sample.loop) assert(number(sample.loop.start, 0, 60) && number(sample.loop.end, sample.loop.start + .001, 60), 'Invalid sample loop.');
     if (sample.attack !== undefined) assert(number(sample.attack, .001, 5), 'Invalid sample attack.');

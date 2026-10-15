@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createProject } from '../src/data/templates.ts';
-import { VSCO_LIBRARY } from '../src/data/instruments.ts';
+import { GAME_LIBRARY } from '../src/data/instruments.ts';
 import { godotSequence } from '../src/lib/godot-sequence.ts';
 import { zip } from '../src/lib/zip.ts';
 import { exportGodot } from '../src/audio/godot-export.ts';
@@ -131,12 +131,12 @@ test('Godot ZIP contains portable PCM WAVs and credits; emits fixtures for real 
   writeFileSync('output/godot/fixture/samples/tiny.wav', new Uint8Array(encodeWav([Float32Array.from({ length: 176 }, (_, i) => .2 * Math.sin(i * Math.PI / 10))], 44100)));
 });
 
-test('Godot exporter embeds cloud samples instead of leaving network dependencies', async t => {
-  const urls = audio(t), project = fixture(), id = VSCO_LIBRARY[0].id;
+test('Godot exporter embeds the new local game samples in the music pack', async t => {
+  const urls = audio(t), project = fixture(), id = GAME_LIBRARY[0].id;
   project.patterns[0].rows.forEach(row => row.fill(null));
   project.patterns[0].rows[0][0] = { note: 60, instrument: id, volume: 50 };
   const files = unzipStored(await (await exportGodot(project, ['a'], false)).arrayBuffer());
-  assert.deepEqual(urls, [VSCO_LIBRARY[0].url]);
+  assert.deepEqual(urls, [GAME_LIBRARY[0].url]);
   const sequence = JSON.parse(new TextDecoder().decode(files.get('sequence.json')));
   assert.equal(sequence.samples[0].id, id); assert.equal(sequence.samples[0].file, 'samples/0000.wav');
   assert.equal(sequence.samples[0].url, undefined);

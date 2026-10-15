@@ -5,7 +5,7 @@ import { restoreProject, saveProject } from './storage';
 import { validateProject } from './project-file';
 
 export function useStudio() {
-  const [project, setProject] = useState(() => createProject('synthwave'));
+  const [project, setProject] = useState(() => createProject('blank'));
   const [editor, setEditor] = useState(() => defaultEditor(project));
   const [ready, setReady] = useState(false);
   const [welcome, setWelcome] = useState(false);

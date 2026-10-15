@@ -11,12 +11,12 @@ Open the URL printed by Vite. `npm run build` creates a static `dist/` folder; `
 
 ## Make a soundtrack
 
-1. Choose one of six starting projects, including Synthwave and Chiptune, or start empty.
-2. Press **Space** to listen. Choose a track and sound; **Enter** toggles preview / note writing. Use **Z–M** and **Q–U** as a piano.
+1. Click **Start new project** to begin with an empty pattern, or **Open a .trackr file** to continue a saved project.
+2. Choose a track and sound; **Enter** toggles preview / note writing. Use **Z–M** and **Q–U** as a piano, then press **Space** to listen.
 3. Duplicate patterns and add them to the arrangement to build a full song.
 4. Export a pattern or full song to WAV or MP3. Use **WAV + Make it a loop** for a game-engine loop.
 
-For interactive Godot music, choose **GODOT** in Export. The ZIP contains a row-based JSON sequence and only its used samples, including cloud/custom sounds. The standalone [TrackrPlayer addon and demo](godot/README.md) play it at a chosen BPM or advance exactly one row per external tick. Optional idle-delay fading silences running samples when ticks stop, then smoothly restores volume when ticks return.
+For interactive Godot music, choose **GODOT** in Export. The ZIP contains a row-based JSON sequence and only its used samples, including imported sounds. The standalone [TrackrPlayer addon and demo](godot/README.md) play it at a chosen BPM or advance exactly one row per external tick. Optional idle-delay fading silences running samples when ticks stop, then smoothly restores volume when ticks return.
 
 Open the **Help (?)** icon in the header, or **Learn more** in the Godot export explanation, for the complete setup guide, GDScript examples, game export settings, and a **Download addon (.zip)** button. The addon download includes `addons/trackr/`, the offline README, and the sequence format reference. It is generated from the current source files; download your music separately using **Export → GODOT**.
 
@@ -42,7 +42,9 @@ Browser storage belongs to this browser and origin. Download a project file for 
 
 ## Audio and samples
 
-131 built-in CC0 instruments: 103 original synthesized drums, basses, synthwave / chiptune / cyberpunk sounds and atmospheric textures, plus eight edited VCSL recordings, eight natural string recordings from VSCO 2 Community Edition, and twelve Korg Minilogue recordings by Spring Spring. These starter samples and fonts are served with the app. An additional 3,168 original VSCO 2 CE WAV recordings are listed in the sound library and downloaded on demand from Google Cloud Storage. Only previewed or used sounds are fetched; cloud sounds need a network connection on first use. The library groups recordings in expandable instrument and articulation folders, for example Acoustic → Oboe → Stacc. Search matches the full source path and articulation; narrow searches automatically open matching branches. Compact single-line rows show the sample name and an inline Sustain badge where applicable. The full source path, original pitch and duration remain in the tooltip.
+298 local CC0 instruments: the existing 131 starter sounds plus 167 curated WAVs from `samples/game-samples-cc0`. The collection adds chiptune waves, strings, bass, atmosphere, guitar, drums and keys. All WAVs and licenses are bundled under `public/samples/`; the app does not connect to a Google sample host. Samples are fetched from the app only when previewed or used.
+
+The library groups the collection by instrument and articulation, for example Strings → Cello section → Pizzicato, or Guitar → Acoustic guitar. **Guitar** has its own type filter. Search matches instrument names, descriptions and source filenames; narrow searches open matching folders. Single-cycle waves have a Sustain badge; full recorded notes and faded pads remain one-shots.
 
 - Original starter samples can be rebuilt using `python3 scripts/generate-samples.py` (Python standard library only). The 44 available stereo mood instruments, along with retired sounds needed by older projects, can be rebuilt using `node scripts/generate-mood-samples.mjs` (Node built-ins only).
 - VCSL and VSCO string recordings and their exact source paths are documented in [public/samples/SOURCES.md](public/samples/SOURCES.md). The edited WAVs are checked in; no download step is needed to run the app.
@@ -54,36 +56,19 @@ Browser storage belongs to this browser and origin. Download a project file for 
 - Export uses the same voice / mixer graph in `OfflineAudioContext`, scheduling short batches so editing stays responsive. A background panel shows progress and Cancel; the export uses a snapshot of the song, so later edits do not change the download. Audio level processing and both encoders run in a worker. WAV is stereo 44.1 kHz / 16-bit PCM; MP3 is 192 kbps using the bundled LAME WASM binary. Exports requiring more than 256 MiB of render buffers are rejected before allocation; export a pattern or shorten the song in that case.
 - Loop export renders two cycles and extracts the second, including notes wrapping from the first repetition. MP3 encoders / game players may introduce padding; WAV is recommended for seamless looping.
 
-## Cloud VSCO library
+## Curated local game samples
 
-The default sample host is `https://storage.googleapis.com/jamtrackr-samples/vsco/v1/`. The small catalog (`src/data/vsco.json`) is checked in; original WAVs in `samples/VSCO-2-CE/` are ignored by Git and are never copied into the build. A fresh checkout can run and build without the source library or Google credentials. To override the public host, copy `.env.example` to `.env.local`, set `VITE_VSCO_BASE_URL`, and restart Vite or rebuild. This URL is public configuration, not a secret.
+The 167 supplied mono/stereo WAVs are copied unchanged into `public/samples/game-samples-cc0/`, with their source README, CC0 license summary, and individual license texts. The generated catalog is `public/samples/game-samples.json`. Audio is 44.1 kHz / 16-bit PCM; the collection adds about 72.2 MiB to the static build. Source files under `samples/game-samples-cc0/` are ignored by Git; the public copies and catalog are included, so a fresh checkout can run and build without the original source pack or any cloud credentials.
 
-To regenerate the catalog, obtain the original VSCO repository under `samples/VSCO-2-CE/`, then run:
-
-```sh
-python3 scripts/generate-vsco.py
-```
-
-The catalog keeps one recording per sound and stable IDs derived from source paths. Verified root notes from the upstream SFZ mapping and piano mapping chart are preserved in `scripts/vsco-root-notes.json`, so regeneration needs no network or nested Git history. Remaining named notes come from filenames. Recordings without pitch information play unchanged at C4 and are marked **Original pitch unverified**; search `pitch-unverified` to find them. Original WAVs are one-shots, with no automatically generated sustain loops.
-
-Upload with the Google Cloud CLI installed and `gcloud auth login` completed:
+To rebuild from the supplied source directory:
 
 ```sh
-# Preview transfers without changing files, permissions, or CORS
-python3 scripts/upload-vsco.py --dry-run
-
-# Once per dedicated public sample bucket: allow reads and browser requests
-python3 scripts/upload-vsco.py --configure-bucket
-
-# Upload about 3 GB; run the same command again after interruption
-python3 scripts/upload-vsco.py
+python3 scripts/prepare-game-samples.py
 ```
 
-The script defaults to bucket `jamtrackr-samples`, prefix `vsco/v1`. It preserves source paths, uploads only WAVs plus `LICENSE`, sets audio content types and a one-year cache, and never deletes or overwrites existing objects. `--configure-bucket` adds an `allUsers` object-viewer binding while preserving other IAM bindings, and sets CORS for anonymous GET/HEAD from any origin. If organization policy blocks public access, the script reports the gcloud error; the policy must be resolved by the project's administrator.
+The script reads source provenance from the supplied README, derives duration from each WAV, and preserves SHA-256 checksums. Public filenames replace `#` with `sharp` for compatibility with static hosts; audio bytes and original source metadata stay intact. Single-cycle waveforms loop their complete 600-frame period, with a D2 root note and short attack/release. Recordings use their named pitch; the VSCO string recordings use the verified MIDI mapping in `scripts/vsco-root-notes.json`, and Minilogue notes retain their known original pitches. Full recordings already have faded tails and are not automatically looped.
 
-For changed recordings, publish a new prefix, for example `--prefix vsco/v2`, and update `VITE_VSCO_BASE_URL`. `--bucket` and `--source` can override the other defaults. Metadata-only catalog changes require a new app build. See [Google's rsync documentation](https://docs.cloud.google.com/sdk/gcloud/reference/storage/rsync).
-
-**Save file** fetches and embeds used cloud WAVs, so the downloaded project remains portable. The existing 200-sound and 64 MB project limits still apply; oversized portable exports report an error before downloading the project file. IndexedDB autosaves keep cloud references rather than embedding the whole library.
+The old full VSCO / AKWF cloud catalogs are no longer imported or offered by the app. Portable `.trackr` projects that already embed their sounds continue to work without a remote sample host. **Save file** embeds all used local sounds too; the existing 200-sound and 64 MB portable project limits still apply.
 
 ## Verification
 

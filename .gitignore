@@ -5,6 +5,8 @@ dist/
 output/
 .playwright-cli/
 /samples/VSCO-2-CE/
+/samples/AKWF-Model-Samples/
+/samples/game-samples-cc0/
 __pycache__/
 .env.local
 godot/.godot/

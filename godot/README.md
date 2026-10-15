@@ -29,7 +29,7 @@ if music.load_sequence("res://music/soundtrack.zip") == OK:
     music.play() # Inspector/default BPM and mode; export's loop setting.
 ```
 
-The export bundles only samples referenced by notes in the selected patterns and audible tracks. Track count, mute and solo are baked into the sequence. Samples are exported once as mono/stereo 44.1 kHz, 16-bit PCM WAVs, with no mix gain or normalization applied to the files. Per-note gain, tuning, attack/release, pan, sample loops, and the song's repeated pattern order remain in the manifest. Cloud and custom samples are included, so playback needs no network connection. Export cancellation, progress and a 256 MiB sample-pack limit are supported.
+The export bundles only samples referenced by notes in the selected patterns and audible tracks. Track count, mute and solo are baked into the sequence. Samples are exported once as mono/stereo 44.1 kHz, 16-bit PCM WAVs, with no mix gain or normalization applied to the files. Per-note gain, tuning, attack/release, pan, sample loops, and the song's repeated pattern order remain in the manifest. Built-in and custom samples are included, so playback needs no network connection. Export cancellation, progress and a 256 MiB sample-pack limit are supported.
 
 ## Internal BPM
 

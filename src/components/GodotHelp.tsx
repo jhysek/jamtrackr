@@ -40,7 +40,7 @@ export function GodotHelp({ onClose, fromExport = false }: { onClose: () => void
         <pre><code>{`func _ready() -> void:
     $TrackrPlayer.play()`}</code></pre>
         <p>Sequence File loads automatically when the node becomes ready; it does not start playback. The player defaults to <b>120 BPM</b> and keeps its Inspector tempo when loading a song. Set BPM to your trackr project’s tempo to match its speed.</p>
-        <div className="godot-callout"><CircleHelp size={17}/><p>The addon ZIP installs the player. Each music ZIP contains <code>sequence.json</code>, its used WAV samples, and credits. Download both to get started. Cloud and imported sounds are included in the music ZIP, so your game can play offline.</p></div>
+        <div className="godot-callout"><CircleHelp size={17}/><p>The addon ZIP installs the player. Each music ZIP contains <code>sequence.json</code>, its used WAV samples, and credits. Download both to get started. Built-in and imported sounds are included in the music ZIP, so your game can play offline.</p></div>
       </section>
 
       <section id="godot-playback">

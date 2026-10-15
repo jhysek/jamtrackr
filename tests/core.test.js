@@ -3,8 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { createProject, MOODS } from '../src/data/templates.ts';
-import { BUNDLED_LIBRARY, LIBRARY, VSCO_LIBRARY, instrumentFor, instrumentsFor } from '../src/data/instruments.ts';
-import { cloudInstruments } from '../src/lib/sample-library.ts';
+import { BUNDLED_LIBRARY, GAME_LIBRARY, LIBRARY, instrumentFor, instrumentsFor } from '../src/data/instruments.ts';
 import { Samples } from '../src/audio/samples.ts';
 import { buildLibraryTree, folderKeys, instrumentFolders, librarySampleName } from '../src/lib/library-tree.ts';
 import { inScale, quantizeRow, rowSeconds, timeline } from '../src/lib/music.ts';
@@ -199,68 +198,70 @@ test('retired Glitch sounds remain playable in saved projects and absent from th
   project.patterns[0].rows[0][0].instrument='missing-sample';
   assert.throws(()=>validateProject(project),/Invalid note/);
 });
-test('VSCO metadata is complete without downloading or storing the source audio in the app', () => {
-  assert.equal(VSCO_LIBRARY.length,3168);
-  assert.equal(LIBRARY.length,BUNDLED_LIBRARY.length+3168);
-  for(const sample of VSCO_LIBRARY){
+test('the library is entirely local and retains all original bundled sounds', () => {
+  assert.equal(LIBRARY.length,298);
+  assert.equal(GAME_LIBRARY.length,167);
+  assert.deepEqual(LIBRARY.slice(0,BUNDLED_LIBRARY.length),BUNDLED_LIBRARY);
+  assert.ok(LIBRARY.every(sample=>sample.url.startsWith('/samples/')));
+  assert.ok(LIBRARY.every(sample=>!sample.id.startsWith('vsco-')&&!sample.id.startsWith('akwf-')));
+  const project=createProject('blank');
+  assert.equal(instrumentFor(project,'vsco-1927e4a2e2979ce4091dfa84'),undefined);
+  assert.deepEqual(instrumentsFor(project),LIBRARY);
+});
+test('curated game samples preserve the supplied WAVs, pitches, categories and single-cycle loops', () => {
+  const catalog=JSON.parse(readFileSync('public/samples/game-samples.json','utf8'));
+  const counts={};
+  for(const sample of GAME_LIBRARY){
+    counts[sample.category]=(counts[sample.category]??0)+1;
     assert.equal(sample.license,'CC0-1.0');
-    assert.ok(sample.id.startsWith('vsco-'));
-    const url=new URL(sample.url);
-    assert.equal(url.hash,'');
-    assert.ok(url.pathname.endsWith('.wav'));
+    const relative=decodeURIComponent(sample.url.slice('/samples/game-samples-cc0/'.length));
+    const bytes=readFileSync('public'+decodeURIComponent(sample.url));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'),catalog.find(i=>i.id===sample.id).sha256,sample.id);
+    const view=new DataView(bytes.buffer,bytes.byteOffset,bytes.byteLength);
+    assert.equal(bytes.subarray(0,4).toString(),'RIFF');
+    assert.equal(view.getUint16(20,true),1);
+    assert.equal(view.getUint16(34,true),16);
+    assert.equal(view.getUint32(24,true),44100);
     assert.ok(Number.isInteger(sample.rootNote)&&sample.rootNote>=0&&sample.rootNote<=119);
-    assert.ok(sample.duration>0&&sample.duration<=60);
-    assert.ok(sample.tags.includes('vsco'));
-    assert.equal(sample.loop,undefined,'Original recordings are one-shots');
+    assert.ok(sample.duration>0&&sample.duration<=10);
+    assert.ok(sample.source.length>10&&sample.tags.includes('game-samples-cc0'));
+    assert.ok(sample.name.length<=120&&sample.description.length<=300);
+    if(relative.endsWith('_wave.wav')){
+      assert.equal(sample.rootNote,38);
+      assert.equal(sample.duration,600/44100);
+      assert.deepEqual(sample.loop,{start:0,end:sample.duration});
+    }else assert.equal(sample.loop,undefined,'Faded recordings must not be looped blindly');
   }
-  assert.equal(VSCO_LIBRARY.find(i=>i.url.endsWith('/Keys/Organ/Loud/Rode_Man3Open_25.wav')).rootNote,60);
-  assert.equal(VSCO_LIBRARY.find(i=>i.url.endsWith('/Brass/F%20Horn/sus/MOHorn_sus_C3_v1_1.wav')).rootNote,60,'SFZ octave convention overrides the filename');
-  assert.ok(VSCO_LIBRARY.find(i=>i.url.endsWith('/Rode_Blower.wav')).description.includes('unverified'));
-  for(const item of JSON.parse(readFileSync('src/data/vsco.json','utf8'))){
-    assert.equal(item.id,'vsco-'+createHash('sha256').update(item.path).digest('hex').slice(0,24));
-  }
-});
-test('cloud URLs preserve sharps and spaces with a configurable base URL and stable IDs', () => {
-  const item={...BUNDLED_LIBRARY[0],path:'Brass/F Horn/Note_C#3.wav',pitchSource:'sfz'};
-  delete item.url;
-  for(const base of ['https://example.com/vsco/v2','https://example.com/vsco/v2/']){
-    const [sound]=cloudInstruments([item],base);
-    assert.equal(sound.url,'https://example.com/vsco/v2/Brass/F%20Horn/Note_C%233.wav');
-    assert.equal(sound.id,item.id);
-    assert.equal(sound.path,undefined);
-    assert.equal(sound.pitchSource,undefined);
+  assert.deepEqual(counts,{Chiptune:34,Strings:34,Bass:20,Atmosphere:14,Guitar:12,Drums:22,Keys:31});
+  assert.equal(GAME_LIBRARY.find(s=>s.id==='game-strings-cello-C1-sustain').rootNote,36,'Use the verified VSCO pitch mapping');
+  assert.equal(GAME_LIBRARY.find(s=>s.id==='game-chip-minilogue-square-note-lead').rootNote,48);
+  const sharp=GAME_LIBRARY.find(s=>s.id==='game-keys-grand-piano-F#3-sustain');
+  assert.equal(sharp.rootNote,54);
+  assert.ok(sharp.url.includes('Fsharp3'));
+  for(const name of ['LICENSES.md','licenses/AKWF_LICENSE.md','licenses/Karoryfer-shinyguitar_LICENSE.txt']){
+    assert.ok(readFileSync('public/samples/game-samples-cc0/'+name).length>100);
   }
 });
-test('sample folders expose Oboe articulations directly within Acoustic and retain every sound', () => {
-  const acoustic=LIBRARY.filter(i=>i.category==='Acoustic');
-  const tree=buildLibraryTree(acoustic,'Acoustic');
-  assert.equal(tree.count,acoustic.length);
-  const oboe=tree.folders.find(i=>i.name==='Oboe');
-  assert.ok(oboe);
-  assert.deepEqual(oboe.folders.map(i=>i.name),['Stacc','Sus','Vib']);
-  assert.ok(oboe.folders.every(i=>i.count===i.instruments.length&&i.count>0));
-  assert.equal(tree.folders.some(i=>i.name==='Woodwinds'),false,'Skip the redundant family directory');
+test('sample folders group the curated library by instrument without losing or duplicating sounds', () => {
   const all=buildLibraryTree(LIBRARY,'All');
   const collect=folder=>[...folder.instruments,...folder.folders.flatMap(collect)];
   assert.deepEqual(new Set(collect(all).map(i=>i.id)),new Set(LIBRARY.map(i=>i.id)));
-  assert.equal(collect(all).length,LIBRARY.length,'Every sound appears exactly once');
-  assert.equal(all.folders.find(i=>i.name==='Acoustic').count,acoustic.length);
-});
-test('filtered sample trees preserve paths, prune empty branches and distinguish recording variants', () => {
-  const sounds=VSCO_LIBRARY.filter(i=>i.name.includes('Oboe_Stacc_F3_'));
-  assert.ok(sounds.length>1);
-  const tree=buildLibraryTree(sounds,'Acoustic');
-  assert.equal(tree.folders.length,1);
-  assert.deepEqual(tree.folders[0].folders.map(i=>i.name),['Stacc']);
-  assert.deepEqual(instrumentFolders(sounds[0],'Acoustic'),['Oboe','Stacc']);
-  assert.deepEqual(folderKeys(instrumentFolders(sounds[0],'All')),['["Acoustic"]','["Acoustic","Oboe"]','["Acoustic","Oboe","Stacc"]']);
-  assert.ok(librarySampleName(sounds[0]).startsWith('F3 '));
-  assert.notEqual(librarySampleName(sounds[0]),librarySampleName(sounds[1]));
+  assert.equal(collect(all).length,LIBRARY.length);
+  const guitars=buildLibraryTree(LIBRARY.filter(i=>i.category==='Guitar'),'Guitar');
+  assert.deepEqual(guitars.folders.map(i=>i.name),['Acoustic guitar','Electric guitar','Guitar waves']);
+  const strings=GAME_LIBRARY.filter(i=>i.id.startsWith('game-strings-cello-'));
+  const tree=buildLibraryTree(strings,'Strings');
+  assert.deepEqual(tree.folders.map(i=>i.name),['Cello section']);
+  assert.deepEqual(tree.folders[0].folders.map(i=>i.name),['Pizzicato','Sustain']);
+  const sample=strings.find(s=>s.id==='game-strings-cello-C1-sustain');
+  assert.deepEqual(instrumentFolders(sample,'All'),['Strings','Cello section','Sustain']);
+  assert.deepEqual(folderKeys(instrumentFolders(sample,'Strings')),['["Cello section"]','["Cello section","Sustain"]']);
+  assert.equal(librarySampleName(sample),'C2');
   assert.equal(librarySampleName(BUNDLED_LIBRARY[0]),BUNDLED_LIBRARY[0].name);
   assert.equal(buildLibraryTree([],'All').count,0);
 });
-test('remote samples deduplicate requests, cache successful decoding and retry failed downloads', async t => {
-  const library=new Samples(), instrument=VSCO_LIBRARY[0], buffer={length:10};
+test('sample loading deduplicates requests, caches successful decoding and retries failures', async t => {
+  const library=new Samples(), instrument=GAME_LIBRARY[0], buffer={length:10};
   let requests=0,decodes=0;
   t.mock.method(globalThis,'fetch',async url=>{
     assert.equal(url,instrument.url);requests++;
@@ -274,7 +275,7 @@ test('remote samples deduplicate requests, cache successful decoding and retry f
   assert.equal(await library.load(context,instrument),buffer);
   assert.equal(requests,2);assert.equal(decodes,1);
 });
-test('portable projects embed remote WAVs and remain playable after the cloud is unavailable', async t => {
+test('portable projects embed local game WAVs and remain playable without the app', async t => {
   const originalReader=globalThis.FileReader;
   globalThis.FileReader=class {
     readAsDataURL(blob){blob.arrayBuffer().then(bytes=>{this.result=`data:audio/wav;base64,${Buffer.from(bytes).toString('base64')}`;this.onload();});}
@@ -282,10 +283,10 @@ test('portable projects embed remote WAVs and remain playable after the cloud is
   try{
     const bytes=readFileSync('public'+BUNDLED_LIBRARY[0].url);
     let requests=0;
-    t.mock.method(globalThis,'fetch',async url=>{requests++;assert.equal(url,VSCO_LIBRARY[0].url);return {ok:true,blob:async()=>new Blob([bytes])};});
+    t.mock.method(globalThis,'fetch',async url=>{requests++;assert.equal(url,GAME_LIBRARY[0].url);return {ok:true,blob:async()=>new Blob([bytes])};});
     const project=createProject('blank');
-    project.tracks.forEach(track=>{track.instrument=VSCO_LIBRARY[0].id;});
-    project.patterns[0].rows[0][0]={note:60,instrument:VSCO_LIBRARY[0].id,volume:75};
+    project.tracks.forEach(track=>{track.instrument=GAME_LIBRARY[0].id;});
+    project.patterns[0].rows[0][0]={note:60,instrument:GAME_LIBRARY[0].id,volume:75};
     const portable=validateProject(JSON.parse(await portableProject(project)));
     assert.equal(requests,1);
     assert.equal(portable.customSamples.length,1);
@@ -295,10 +296,10 @@ test('portable projects embed remote WAVs and remain playable after the cloud is
     assert.equal(await portableProject(portable),JSON.stringify(portable));
   }finally{if(originalReader===undefined)delete globalThis.FileReader;else globalThis.FileReader=originalReader;}
 });
-test('portable projects reject more than 200 sounds before starting remote downloads', async t => {
+test('portable projects reject more than 200 sounds before loading WAVs', async t => {
   const project=createProject('blank');
   for(let index=0;index<201;index++){
-    project.patterns[0].rows[Math.floor(index/16)][index%16]={note:60,instrument:VSCO_LIBRARY[index].id,volume:75};
+    project.patterns[0].rows[Math.floor(index/16)][index%16]={note:60,instrument:LIBRARY[index].id,volume:75};
   }
   const fetch=t.mock.method(globalThis,'fetch',async()=>{throw new Error('Unexpected download');});
   await assert.rejects(portableProject(project),/at most 200 sounds/);
