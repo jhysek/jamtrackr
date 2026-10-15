@@ -51,12 +51,16 @@ export async function asDataURL(url: string): Promise<string> {
 export async function portableProject(project: Project) {
   const result = structuredClone(project);
   const used = new Set([...project.tracks.map(t => t.instrument), ...project.patterns.flatMap(p => p.rows.flat().filter(Boolean).map(c => c!.instrument))]);
+  assert(used.size <= 200, 'A portable project can contain at most 200 sounds. Export audio or use fewer sounds.');
   const instruments = await Promise.all([...used].map(async id => {
     const instrument = instrumentFor(project, id)!;
     return { ...instrument, url: instrument.url.startsWith('data:') ? instrument.url : await asDataURL(instrument.url) };
   }));
   result.customSamples = instruments;
-  return JSON.stringify(result);
+  validateProject(result);
+  const json = JSON.stringify(result);
+  assert(new Blob([json]).size <= 64_000_000, 'This portable project exceeds 64 MB. Export audio or use fewer sounds.');
+  return json;
 }
 export async function importSample(file: File, rootNote: number): Promise<Instrument> {
   if (file.size > 25_000_000) throw new Error('Choose a WAV smaller than 25 MB.');

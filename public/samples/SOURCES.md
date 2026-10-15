@@ -44,3 +44,9 @@ Twelve recordings by Spring Spring, released CC0 on OpenGameArt: https://opengam
 - `korg-hat.wav`: `korghat.wav`
 - `korg-taiko.wav`: `korgtaiko.wav`
 - `korg-slice.wav`: `slice.wav`
+
+## Full VSCO cloud library
+
+3,168 unmodified WAV recordings from VSCO 2 Community Edition, by Sam Gossner, Simon Dalzell and contributors; sample cutting by Elan Hickler / Soundemote. Source audio commit: `440300901dfe9275fd84e0b7763af1f8443ae62e`, https://github.com/sgossner/VSCO-2-CE. CC0-1.0; original license text is included in [VSCO-LICENSE.txt](VSCO-LICENSE.txt) and alongside the cloud WAVs.
+
+Recordings are hosted at `https://storage.googleapis.com/jamtrackr-samples/vsco/v1/`, preserving original paths. The checked-in `src/data/vsco.json` contains their exact paths, root notes and metadata. It is reproduced by `scripts/generate-vsco.py`. Pitch mappings in `scripts/vsco-root-notes.json` come from the upstream SFZ branch at `6dd651d55dde97fd4028699be9d4481f26917891` and the included upright piano mapping chart. SFZ numeric MIDI root notes take precedence over filename octave conventions; SFZ envelope, velocity layers and loops are not imported. Sounds without a mapped or named pitch are explicitly marked unverified and use C4 for unchanged playback.

@@ -38,7 +38,7 @@ Browser storage belongs to this browser and origin. Download a project file for 
 
 ## Audio and samples
 
-144 built-in CC0 instruments: 116 original synthesized drums, basses, synthwave / chiptune / cyberpunk sounds, glitch effects and atmospheric textures, plus eight edited VCSL recordings, eight natural string recordings from VSCO 2 Community Edition, and twelve Korg Minilogue recordings by Spring Spring. Samples and fonts are served with the app; no external assets are requested during use.
+144 built-in CC0 instruments: 116 original synthesized drums, basses, synthwave / chiptune / cyberpunk sounds, glitch effects and atmospheric textures, plus eight edited VCSL recordings, eight natural string recordings from VSCO 2 Community Edition, and twelve Korg Minilogue recordings by Spring Spring. These starter samples and fonts are served with the app. An additional 3,168 original VSCO 2 CE WAV recordings are listed in the sound library and downloaded on demand from Google Cloud Storage. Only previewed or used sounds are fetched; cloud sounds need a network connection on first use. The library groups recordings in expandable instrument and articulation folders, for example Acoustic → Oboe → Stacc. Search matches the full source path and articulation; narrow searches automatically open matching branches. Compact single-line rows show the sample name and an inline Sustain badge where applicable. The full source path, original pitch and duration remain in the tooltip.
 
 - Original starter samples can be rebuilt using `python3 scripts/generate-samples.py` (Python standard library only). The 56 additional stereo mood instruments can be rebuilt using `node scripts/generate-mood-samples.mjs` (Node built-ins only).
 - VCSL and VSCO string recordings and their exact source paths are documented in [public/samples/SOURCES.md](public/samples/SOURCES.md). The edited WAVs are checked in; no download step is needed to run the app.
@@ -49,10 +49,42 @@ Browser storage belongs to this browser and origin. Download a project file for 
 - Export uses the same voice / mixer graph in `OfflineAudioContext`, scheduling short batches so editing stays responsive. A background panel shows progress and Cancel; the export uses a snapshot of the song, so later edits do not change the download. Audio level processing and both encoders run in a worker. WAV is stereo 44.1 kHz / 16-bit PCM; MP3 is 192 kbps using the bundled LAME WASM binary. Exports requiring more than 256 MiB of render buffers are rejected before allocation; export a pattern or shorten the song in that case.
 - Loop export renders two cycles and extracts the second, including notes wrapping from the first repetition. MP3 encoders / game players may introduce padding; WAV is recommended for seamless looping.
 
+## Cloud VSCO library
+
+The default sample host is `https://storage.googleapis.com/jamtrackr-samples/vsco/v1/`. The small catalog (`src/data/vsco.json`) is checked in; original WAVs in `samples/VSCO-2-CE/` are ignored by Git and are never copied into the build. A fresh checkout can run and build without the source library or Google credentials. To override the public host, copy `.env.example` to `.env.local`, set `VITE_VSCO_BASE_URL`, and restart Vite or rebuild. This URL is public configuration, not a secret.
+
+To regenerate the catalog, obtain the original VSCO repository under `samples/VSCO-2-CE/`, then run:
+
+```sh
+python3 scripts/generate-vsco.py
+```
+
+The catalog keeps one recording per sound and stable IDs derived from source paths. Verified root notes from the upstream SFZ mapping and piano mapping chart are preserved in `scripts/vsco-root-notes.json`, so regeneration needs no network or nested Git history. Remaining named notes come from filenames. Recordings without pitch information play unchanged at C4 and are marked **Original pitch unverified**; search `pitch-unverified` to find them. Original WAVs are one-shots, with no automatically generated sustain loops.
+
+Upload with the Google Cloud CLI installed and `gcloud auth login` completed:
+
+```sh
+# Preview transfers without changing files, permissions, or CORS
+python3 scripts/upload-vsco.py --dry-run
+
+# Once per dedicated public sample bucket: allow reads and browser requests
+python3 scripts/upload-vsco.py --configure-bucket
+
+# Upload about 3 GB; run the same command again after interruption
+python3 scripts/upload-vsco.py
+```
+
+The script defaults to bucket `jamtrackr-samples`, prefix `vsco/v1`. It preserves source paths, uploads only WAVs plus `LICENSE`, sets audio content types and a one-year cache, and never deletes or overwrites existing objects. `--configure-bucket` adds an `allUsers` object-viewer binding while preserving other IAM bindings, and sets CORS for anonymous GET/HEAD from any origin. If organization policy blocks public access, the script reports the gcloud error; the policy must be resolved by the project's administrator.
+
+For changed recordings, publish a new prefix, for example `--prefix vsco/v2`, and update `VITE_VSCO_BASE_URL`. `--bucket` and `--source` can override the other defaults. Metadata-only catalog changes require a new app build. See [Google's rsync documentation](https://docs.cloud.google.com/sdk/gcloud/reference/storage/rsync).
+
+**Save file** fetches and embeds used cloud WAVs, so the downloaded project remains portable. The existing 200-sound and 64 MB project limits still apply; oversized portable exports report an error before downloading the project file. IndexedDB autosaves keep cloud references rather than embedding the whole library.
+
 ## Verification
 
 ```sh
 npm test
+python3 -m unittest discover -s tests -p test_vsco.py
 npm run build
 npm audit
 ```

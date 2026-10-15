@@ -3,8 +3,19 @@ import acoustic from '../../public/samples/vcsl.json';
 import mood from '../../public/samples/mood.json';
 import strings from '../../public/samples/strings.json';
 import korg from '../../public/samples/korg.json';
+import vsco from './vsco.json';
+import { cloudInstruments, DEFAULT_VSCO_BASE_URL } from '../lib/sample-library';
 import type { Instrument, Project } from '../types';
 
-export const LIBRARY = [...generated, ...acoustic, ...mood, ...strings, ...korg] as Instrument[];
+export const BUNDLED_LIBRARY = [...generated, ...acoustic, ...mood, ...strings, ...korg] as Instrument[];
+export const VSCO_LIBRARY = cloudInstruments(vsco as Parameters<typeof cloudInstruments>[0], import.meta.env.VITE_VSCO_BASE_URL?.trim() || DEFAULT_VSCO_BASE_URL);
+export const LIBRARY = [...BUNDLED_LIBRARY, ...VSCO_LIBRARY];
+const byId = new Map(LIBRARY.map(instrument => [instrument.id, instrument]));
+const foldersById = new Map(vsco.map(instrument => {
+  const directories = instrument.path.split('/').slice(0, -1);
+  const [family, ...folders] = directories;
+  return [instrument.id, family === 'VSCO 1 Percussion' ? ['Legacy percussion', ...folders] : folders.length ? folders : [family]] as const;
+}));
+export const sampleFoldersFor = (id: string): string[] => foldersById.get(id) ?? [];
 export const instrumentsFor = (project: Project) => [...LIBRARY.filter(i => !project.customSamples.some(c => c.id === i.id)), ...project.customSamples];
-export const instrumentFor = (project: Project, id: string) => project.customSamples.find(i => i.id === id) ?? LIBRARY.find(i => i.id === id);
+export const instrumentFor = (project: Project, id: string) => project.customSamples.find(i => i.id === id) ?? byId.get(id);
