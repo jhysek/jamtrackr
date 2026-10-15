@@ -7,3 +7,4 @@ output/
 /samples/VSCO-2-CE/
 __pycache__/
 .env.local
+godot/.godot/

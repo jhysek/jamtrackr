@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { createProject, MOODS } from '../src/data/templates.ts';
-import { BUNDLED_LIBRARY, LIBRARY, VSCO_LIBRARY } from '../src/data/instruments.ts';
+import { BUNDLED_LIBRARY, LIBRARY, VSCO_LIBRARY, instrumentFor, instrumentsFor } from '../src/data/instruments.ts';
 import { cloudInstruments } from '../src/lib/sample-library.ts';
 import { Samples } from '../src/audio/samples.ts';
 import { buildLibraryTree, folderKeys, instrumentFolders, librarySampleName } from '../src/lib/library-tree.ts';
@@ -14,6 +14,7 @@ import { fillPatternColumn, repeatPatternCell, setPatternInstrument, shiftPatter
 import { encodeWav } from '../src/audio/export.ts';
 import './metronome.test.js';
 import './export.test.js';
+import './godot-export.test.js';
 
 test('every template is playable, in key, and has valid 64 × 16 patterns', () => {
   for (const mood of [...MOODS.map(m => m.id), 'blank']) {
@@ -171,14 +172,32 @@ test('invalid project imports are rejected before changing the current project',
   const bad=structuredClone(p);bad.customSamples=[{...LIBRARY[0],url:'https://example.com/untrusted.wav'}];assert.throws(()=>validateProject(bad));
   const portable=structuredClone(p);portable.customSamples=[{...LIBRARY.find(i=>i.category==='Chiptune'),url:'data:audio/wav;base64,UklGRg=='}];assert.equal(validateProject(portable),portable);
 });
-test('144 bundled CC0 samples include electronic, atmospheric and natural instruments', () => {
-  assert.equal(BUNDLED_LIBRARY.length,144);
+test('131 bundled CC0 samples include electronic, atmospheric and natural instruments', () => {
+  assert.equal(BUNDLED_LIBRARY.length,131);
   assert.equal(new Set(LIBRARY.map(i=>i.id)).size,LIBRARY.length);
-  for(const category of ['Synthwave','Chiptune','Cyberpunk','Glitch','Strings','Atmosphere','Drums','Bass','Keys','Acoustic','FX'])assert.ok(LIBRARY.some(i=>i.category===category));
+  for(const category of ['Synthwave','Chiptune','Cyberpunk','Strings','Atmosphere','Drums','Bass','Keys','Acoustic','FX'])assert.ok(LIBRARY.some(i=>i.category===category));
   for(const sample of BUNDLED_LIBRARY){
     assert.equal(sample.license,'CC0-1.0');
     const wav=readFileSync('public'+sample.url);assert.equal(wav.subarray(0,4).toString(),'RIFF');assert.equal(wav.subarray(8,12).toString(),'WAVE');
   }
+});
+test('retired Glitch sounds remain playable in saved projects and absent from the sound picker', () => {
+  const project=createProject('blank');
+  const ids=['fx-glitch',...JSON.parse(readFileSync('public/samples/mood.json','utf8')).filter(s=>s.category==='Glitch').map(s=>s.id)];
+  assert.equal(ids.length,13);
+  for(const id of ids){
+    assert.ok(!LIBRARY.some(s=>s.id===id));
+    const sound=instrumentFor(project,id);assert.ok(sound);
+    assert.equal(readFileSync('public'+sound.url).subarray(0,4).toString(),'RIFF');
+    project.tracks[0].instrument=id;
+    project.patterns[0].rows[0][0]={note:60,instrument:id,volume:75};
+    assert.equal(validateProject(project),project);
+    project.customSamples=[{...sound,url:'data:audio/wav;base64,UklGRg=='}];
+    assert.equal(validateProject(project),project);
+    assert.ok(instrumentsFor(project).every(s=>s.category!=='Glitch'&&!ids.includes(s.id)));
+  }
+  project.patterns[0].rows[0][0].instrument='missing-sample';
+  assert.throws(()=>validateProject(project),/Invalid note/);
 });
 test('VSCO metadata is complete without downloading or storing the source audio in the app', () => {
   assert.equal(VSCO_LIBRARY.length,3168);
@@ -287,9 +306,9 @@ test('portable projects reject more than 200 sounds before starting remote downl
 });
 test('new mood samples have playable sustain loops, safe levels and smooth seams', () => {
   const sounds=BUNDLED_LIBRARY.filter(i=>i.duration!==undefined);
-  assert.equal(sounds.length,76);
+  assert.equal(sounds.length,64);
   assert.equal(sounds.filter(i=>i.loop).length,52);
-  assert.equal(new Set(sounds.map(s=>createHash('sha256').update(readFileSync('public'+s.url)).digest('hex'))).size,76,'every new sound should be distinct');
+  assert.equal(new Set(sounds.map(s=>createHash('sha256').update(readFileSync('public'+s.url)).digest('hex'))).size,64,'every new sound should be distinct');
   for(const sound of sounds){
     const data=readFileSync('public'+sound.url),view=new DataView(data.buffer,data.byteOffset,data.byteLength);
     const channels=view.getUint16(22,true),rate=view.getUint32(24,true),frames=view.getUint32(40,true)/channels/2;
@@ -315,7 +334,7 @@ test('new mood samples have playable sustain loops, safe levels and smooth seams
   }
 });
 test('portable mood samples retain categories and validated playback envelopes', () => {
-  for(const category of ['Cyberpunk','Glitch','Strings','Atmosphere','Bass']){
+  for(const category of ['Cyberpunk','Strings','Atmosphere','Bass']){
     const project=createProject('blank');
     const sound=LIBRARY.find(s=>s.category===category&&s.duration!==undefined);
     project.customSamples=[{...sound,url:'data:audio/wav;base64,UklGRg=='}];

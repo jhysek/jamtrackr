@@ -1,5 +1,6 @@
 export const ROWS = 64;
 export const MAX_TRACKS = 16;
+// Glitch is retained only for compatibility with older project files.
 export type Category = 'Drums' | 'Bass' | 'Synthwave' | 'Chiptune' | 'Cyberpunk' | 'Glitch' | 'Strings' | 'Atmosphere' | 'Keys' | 'Acoustic' | 'FX' | 'Custom';
 export interface Instrument {
   id: string; name: string; category: Category; url: string; rootNote: number;

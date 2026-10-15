@@ -1,4 +1,4 @@
-import { instrumentFor, LIBRARY } from '../data/instruments';
+import { instrumentFor } from '../data/instruments';
 import { MAX_TRACKS, ROWS, type Instrument, type Project } from '../types';
 
 function assert(value: unknown, message: string): asserts value {
@@ -25,15 +25,15 @@ export function validateProject(input: unknown): Project {
     if (sample.tags !== undefined) assert(Array.isArray(sample.tags) && sample.tags.length <= 20 && sample.tags.every(tag => typeof tag === 'string' && tag.length <= 40), 'Invalid sample tags.');
   }
   assert(new Set(p.customSamples.map(s => s.id)).size === p.customSamples.length, 'Duplicate samples in project.');
-  const ids = new Set([...LIBRARY, ...p.customSamples].map(s => s.id));
-  p.tracks.forEach(t => assert(name(t.name) && ids.has(t.instrument) && number(t.volume, 0, 1) && number(t.pan, -1, 1) && typeof t.mute === 'boolean' && typeof t.solo === 'boolean', 'Invalid track.'));
+  const knownInstrument = (id: unknown) => typeof id === 'string' && !!instrumentFor(p, id);
+  p.tracks.forEach(t => assert(name(t.name) && knownInstrument(t.instrument) && number(t.volume, 0, 1) && number(t.pan, -1, 1) && typeof t.mute === 'boolean' && typeof t.solo === 'boolean', 'Invalid track.'));
   assert(Array.isArray(p.patterns) && p.patterns.length > 0 && p.patterns.length <= 128, 'A project can contain 1–128 patterns.');
   assert(new Set(p.patterns.map(pattern => pattern.id)).size === p.patterns.length, 'Duplicate patterns.');
   p.patterns.forEach(pattern => {
     assert(name(pattern.id) && name(pattern.name) && Array.isArray(pattern.rows) && pattern.rows.length === ROWS, 'Invalid pattern.');
     pattern.rows.forEach(row => {
       assert(Array.isArray(row) && row.length === MAX_TRACKS, 'Invalid row.');
-      row.forEach(cell => { if (cell) assert(Number.isInteger(cell.note) && number(cell.note, -1, 119) && ids.has(cell.instrument) && number(cell.volume, 0, 100), 'Invalid note.'); });
+      row.forEach(cell => { if (cell) assert(Number.isInteger(cell.note) && number(cell.note, -1, 119) && knownInstrument(cell.instrument) && number(cell.volume, 0, 100), 'Invalid note.'); });
     });
   });
   assert(Array.isArray(p.order) && p.order.length > 0 && p.order.length <= 256 && p.order.every(id => p.patterns.some(pattern => pattern.id === id)), 'Invalid song order.');
