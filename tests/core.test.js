@@ -10,6 +10,7 @@ import { CHORD_PROGRESSIONS, COLUMN_FILLS, columnFillRows } from '../src/data/co
 import { fillPatternColumn, repeatPatternCell, setPatternInstrument, shiftPatternColumn } from '../src/lib/edit-pattern.ts';
 import { encodeWav } from '../src/audio/export.ts';
 import './metronome.test.js';
+import './export.test.js';
 
 test('every template is playable, in key, and has valid 64 × 16 patterns', () => {
   for (const mood of [...MOODS.map(m => m.id), 'blank']) {

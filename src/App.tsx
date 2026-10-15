@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { AudioLines, ArrowDownToLine, ArrowLeft, ArrowRight, Check, CheckCheck, ChevronDown, ChevronUp, Circle, Copy, Download, FilePlus2, FolderOpen, Headphones, Keyboard, Layers2, ListMusic, Loader2, Maximize2, Minus, Music2, PanelLeftClose, PanelLeftOpen, Play, Plus, Redo2, Repeat2, Save, Search, Settings2, ShieldCheck, SlidersHorizontal, Sparkles, Square, Timer, Trash2, Undo2, Upload, X } from 'lucide-react';
 import { engine, type PlayPosition } from './audio/engine';
-import { download, encodeMp3, encodeWav, renderAudio } from './audio/export';
+import { download, encodeAudio, renderAudio } from './audio/export';
 import type { Voice } from './audio/samples';
 import { Modal } from './components/Modal';
 import { PatternGrid, bounds, TRACK_COLORS } from './components/PatternGrid';
@@ -47,6 +47,8 @@ export default function App() {
   const [exportLoop, setExportLoop] = useState(true);
   const [exporting, setExporting] = useState(false);
   const [exportStatus, setExportStatus] = useState('');
+  const [exportProgress, setExportProgress] = useState(0);
+  const [exportName, setExportName] = useState('');
   const [sampleRoot, setSampleRoot] = useState(60);
   const [sampleFile, setSampleFile] = useState<File>();
   const [tempoDraft, setTempoDraft] = useState<string | null>(null);
@@ -95,7 +97,7 @@ export default function App() {
     releaseAll(); engine.stop(); setPlaying(false); setRecording(false); setLoadingAudio(false); setCount(0);
     playingRef.current = false; recordRef.current = false; setPosition(undefined);
   }, [releaseAll]);
-  useEffect(() => () => { engine.stop(); }, []);
+  useEffect(() => () => { engine.stop(); abortExport.current?.abort(); }, []);
   useEffect(() => {
     window.addEventListener('blur', releaseAll);
     const visibility = () => { if (document.visibilityState === 'hidden') { stop(); } };
@@ -372,20 +374,35 @@ export default function App() {
     }catch(error){inform(String(error));}
   };
   const runExport = async () => {
-    setExporting(true); setExportStatus('Rendering your soundtrack…');
-    const controller=new AbortController(); abortExport.current=controller;
+    if (abortExport.current) return;
+    const controller = new AbortController(); abortExport.current = controller;
+    const name = `${filename(projectRef.current.title)}${exportLoop ? '-loop' : ''}.${exportFormat}`;
+    setExporting(true); setExportProgress(0); setExportStatus('Preparing export…'); setExportName(name); setNotice('');
+    setDialog(null);
+    let lastProgressAt = 0, lastStatus = '';
+    const progress = (update: { progress: number; status: string }) => {
+      const now = performance.now();
+      if (!controller.signal.aborted && (update.status !== lastStatus || update.progress === 1 || now - lastProgressAt >= 100)) {
+        lastProgressAt = now; lastStatus = update.status;
+        setExportProgress(update.progress); setExportStatus(update.status);
+      }
+    };
     try {
-      const snapshot=structuredClone(projectRef.current);
-      const audio=await renderAudio(snapshot,exportTarget==='pattern'?[editorRef.current.patternId]:snapshot.order,exportLoop);
-      if(controller.signal.aborted)return;
-      setExportStatus(exportFormat==='mp3'?'Encoding MP3…':'Preparing WAV…');
-      const bytes=exportFormat==='wav'?encodeWav(audio.channels,audio.sampleRate):await encodeMp3(audio.channels,audio.sampleRate,p=>setExportStatus(`Encoding MP3… ${Math.round(p*100)}%`),controller.signal);
-      if(controller.signal.aborted)return;
-      download(bytes,`${filename(snapshot.title)}${exportLoop?'-loop':''}.${exportFormat}`,exportFormat==='wav'?'audio/wav':'audio/mpeg');
-      setDialog(null); inform('Soundtrack exported. Time to bring your game to life.');
-    }catch(error){if(!controller.signal.aborted)inform(String(error));}finally{setExporting(false);setExportStatus('');}
+      const snapshot = structuredClone(projectRef.current);
+      const audio = await renderAudio(snapshot, exportTarget === 'pattern' ? [editorRef.current.patternId] : snapshot.order,
+        exportLoop, progress, controller.signal);
+      const bytes = await encodeAudio(audio, exportFormat, progress, controller.signal);
+      if (controller.signal.aborted) return;
+      download(bytes, name, exportFormat === 'wav' ? 'audio/wav' : 'audio/mpeg');
+      inform(`Export ready: ${name}`);
+    } catch (error) { if (!controller.signal.aborted) inform(String(error)); }
+    finally {
+      if (abortExport.current === controller) {
+        abortExport.current = undefined; setExporting(false); setExportStatus('');
+      }
+    }
   };
-  const closeDialog = () => { if(exporting){abortExport.current?.abort();} setDialog(null); };
+  const closeDialog = () => setDialog(null);
   const columnNotes = pattern.rows.flatMap(row => { const cell = row[track]; return cell && cell.note >= 0 ? [cell.note] : []; });
   const canLowerColumn = columnNotes.length > 0 && columnNotes.every(note => note >= 12);
   const canRaiseColumn = columnNotes.length > 0 && columnNotes.every(note => note <= 107);
@@ -397,7 +414,7 @@ export default function App() {
   return <div className="studio-shell" onFocusCapture={event=>{ if(!(event.target as HTMLElement).closest('.pattern-grid'))gridFocus.current=false; }}>
     <header className="app-header"><div className="header-identity"><a className="brand" href="#" aria-label="jam.trackr" onClick={e=>e.preventDefault()}><img className="brand-wordmark" src="/jam-trackr.svg" alt="jam.trackr" width="183" height="33"/></a></div>
       <nav className="project-actions" aria-label="Project actions"><button className="text-button" onClick={()=>{releaseAll();setDialog('new');}}><FilePlus2 size={15}/>New project</button><button className="text-button" onClick={()=>void openProjects()}><FolderOpen size={15}/>My projects</button><button className="text-button" onClick={()=>void saveFile()}><Download size={15}/>Save file</button></nav>
-      <div className="header-actions"><button className={`save-status ${studio.saveState}`} onClick={()=>void studio.flush()} title={studio.saveError || 'Your project is saved in this browser'}>{studio.saveState==='saving'?<Loader2 size={13} className="spin"/>:studio.saveState==='error'?<Save size={13}/>:<CheckCheck size={14}/>}<span>{studio.saveState==='saving'?'Saving…':studio.saveState==='error'?'Save failed · retry':'All changes saved'}</span></button><span className="header-rule"/><button className="icon-button" aria-label="Keyboard shortcuts" onClick={()=>setDialog('help')}><Keyboard size={19}/></button><button className="button export-button" onClick={()=>{releaseAll();setDialog('export');}}><ArrowDownToLine size={16}/>Export audio</button></div>
+      <div className="header-actions"><button className={`save-status ${studio.saveState}`} onClick={()=>void studio.flush()} title={studio.saveError || 'Your project is saved in this browser'}>{studio.saveState==='saving'?<Loader2 size={13} className="spin"/>:studio.saveState==='error'?<Save size={13}/>:<CheckCheck size={14}/>}<span>{studio.saveState==='saving'?'Saving…':studio.saveState==='error'?'Save failed · retry':'All changes saved'}</span></button><span className="header-rule"/><button className="icon-button" aria-label="Keyboard shortcuts" onClick={()=>setDialog('help')}><Keyboard size={19}/></button><button className="button export-button" disabled={exporting} onClick={()=>{releaseAll();setDialog('export');}}>{exporting ? <Loader2 size={16} className="spin"/> : <ArrowDownToLine size={16}/>}Export audio</button></div>
     </header>
 
     <section className="transport" aria-label="Playback controls"><div className="transport-buttons"><button className={`play-button ${playing?'is-playing':''}`} onClick={()=>void play()} aria-label={playing?'Stop playback':'Play'} disabled={loadingAudio}>{loadingAudio?<Loader2 size={21} className="spin"/>:playing?<Square size={18} fill="currentColor"/>:<Play size={20} fill="currentColor"/>}</button><button className={`record-button ${recording?'recording':''}`} aria-label="Record into selected track" title="Record into selected track · Shift+Enter" onClick={()=>void play(true)} disabled={loadingAudio}><Circle size={16} fill="currentColor"/></button><button className={`metronome-button ${editor.metronome?'active':''}`} aria-label="Metronome" aria-pressed={editor.metronome} title="Click on every beat while recording. Toggle before or during recording; the four-beat count-in stays on." onClick={()=>setEditor(e=>({...e,metronome:!e.metronome}))} onKeyDown={event=>{if(event.code==='Space'||event.code==='Enter')event.stopPropagation();}}><Timer size={17}/><span>Metronome</span></button></div>
@@ -437,6 +454,13 @@ export default function App() {
     <Piano octave={editor.octave} pressed={pressed} project={project} scaleLock={editor.scaleLock&&selectedInstrument.category!=='Drums'} instrumentName={selectedInstrument.name} onOctave={octave=>setEditor(e=>({...e,octave}))} onPlay={note=>void noteDown(note)} onRelease={noteUp}/>
     <footer className="app-footer"><div className="sample-credits"><span><ShieldCheck size={12}/>Built-in sounds are CC0</span><button onClick={()=>setDialog('licenses')}>Credits</button></div><div><span><kbd>Space</kbd>Play / stop</span><span><kbd>Enter</kbd>Write notes</span><span><kbd>?</kbd>All shortcuts</span></div><span className="local-badge"><ShieldCheck size={12}/>Local-first. Always yours.</span></footer>
     {studio.saveState==='error'&&<div className="save-error" role="alert">Autosave couldn't finish. Your last saved version is safe.<button onClick={()=>void studio.flush()}>Retry</button><button onClick={()=>void saveFile()}>Download project</button></div>}
+    {exporting&&<aside className="export-progress" aria-label="Audio export">
+      <div className="export-progress-heading"><span><Loader2 size={16} className="spin"/><strong>Exporting audio</strong></span><button className="text-button" onClick={()=>{setExportStatus('Cancelling…');abortExport.current?.abort();}}>Cancel export</button></div>
+      <span className="export-filename" title={exportName}>{exportName}</span>
+      <div className="export-progress-status"><span role="status">{exportStatus}</span><span>{Math.round(exportProgress*100)}%</span></div>
+      <progress aria-label="Audio export progress" max={1} value={exportProgress}/>
+      <small>You can keep editing while your audio exports.</small>
+    </aside>}
     {notice&&<div className="toast" role="status"><span className="toast-icon"><Check size={15}/></span>{notice}<button className="icon-button" aria-label="Dismiss notification" onClick={()=>setNotice('')}><X size={14}/></button></div>}
 
     {(studio.welcome||dialog==='new')&&<Modal title={studio.welcome?'Your next world starts with a sound.':'Start something new.'} subtitle="Pick a starting point. Make it your own. No music theory required." wide onClose={()=>{studio.setWelcome(false);setDialog(null);}}><div className="welcome-label"><Sparkles size={14}/>A head start, not a blank page</div><div className="template-grid">{MOODS.map(m=><button className={`template-card mood-${m.id}`} key={m.id} onClick={()=>void startNew(m.id)} style={{'--mood-color':m.color} as React.CSSProperties}><div className="template-art"><span className="template-orbit"/><span className="template-symbol">{m.symbol}</span><span className="template-play"><Play size={16} fill="currentColor"/></span></div><div className="template-card-body"><span className="eyebrow">{m.label} <span>·</span> {m.bpm} BPM</span><strong>{m.name}</strong><p>{m.description}</p></div></button>)}</div><div className="welcome-bottom"><button className="button secondary" onClick={()=>void startNew('blank')}><Plus size={15}/>Start from scratch</button><button className="text-button" onClick={()=>fileInput.current?.click()}><Upload size={14}/>Open a .trackr file</button><span><ShieldCheck size={13}/>Autosaved in your browser</span></div></Modal>}

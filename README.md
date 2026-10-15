@@ -46,8 +46,8 @@ Browser storage belongs to this browser and origin. Download a project file for 
 - **Sustain** sounds keep playing until a new note or OFF. To end a sustained note, select a later row in the same track and click **Insert OFF** in the editor toolbar, or press the backtick key (`). Hold a keyboard key to preview them; the library preview button plays three seconds before releasing. New long pads use gradual attack and release envelopes, and the source loops are periodic or crossfaded to avoid seam clicks.
 - Audio is resampled for pitch, so transposition changes duration as in a traditional tracker. Acoustic samples are single-zone starter instruments.
 - Playback uses a Web Audio clock with a 100 ms scheduling horizon and an independent visual playhead. A small master compressor provides mix headroom.
-- Export uses the same voice / mixer graph in `OfflineAudioContext`. WAV is stereo 44.1 kHz / 16-bit PCM; MP3 is 192 kbps, encoded in a worker using the bundled LAME WASM binary.
-- Loop export renders three cycles and extracts the middle cycle, including notes wrapping into the next repetition. MP3 encoders / game players may introduce padding; WAV is recommended for seamless looping.
+- Export uses the same voice / mixer graph in `OfflineAudioContext`, scheduling short batches so editing stays responsive. A background panel shows progress and Cancel; the export uses a snapshot of the song, so later edits do not change the download. Audio level processing and both encoders run in a worker. WAV is stereo 44.1 kHz / 16-bit PCM; MP3 is 192 kbps using the bundled LAME WASM binary. Exports requiring more than 256 MiB of render buffers are rejected before allocation; export a pattern or shorten the song in that case.
+- Loop export renders two cycles and extracts the second, including notes wrapping from the first repetition. MP3 encoders / game players may introduce padding; WAV is recommended for seamless looping.
 
 ## Verification
 
@@ -57,6 +57,6 @@ npm run build
 npm audit
 ```
 
-The tests cover all templates, sample integrity and licenses, timing and quantization, note-off and pattern boundaries, mute/solo, import validation and WAV encoding. Browser verification covers actual WAV/MP3 downloads, keyboard entry, undo/redo and autosave restoration. Safari and Firefox should be checked on their target devices before public release.
+The tests cover all templates, sample integrity and licenses, timing and quantization, note-off and pattern boundaries, mute/solo, import validation, WAV encoding, background export scheduling, cancellation, worker cleanup and audio level processing. Browser verification covers actual WAV/MP3 downloads, keyboard entry, undo/redo and autosave restoration. Safari and Firefox should be checked on their target devices before public release.
 
 Third-party notices are included in [public/THIRD-PARTY-NOTICES.txt](public/THIRD-PARTY-NOTICES.txt). This first version does not include MIDI, plugin hosting or MOD/XM compatibility.
