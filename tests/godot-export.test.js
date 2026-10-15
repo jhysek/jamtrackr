@@ -1,11 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createProject } from '../src/data/templates.ts';
 import { VSCO_LIBRARY } from '../src/data/instruments.ts';
 import { godotSequence } from '../src/lib/godot-sequence.ts';
 import { zip } from '../src/lib/zip.ts';
 import { exportGodot } from '../src/audio/godot-export.ts';
+import { godotAddon } from '../src/lib/godot-addon.ts';
 import { encodeWav } from '../src/audio/pcm.ts';
 
 function fixture() {
@@ -53,6 +54,21 @@ function unzipStored(buffer) {
   assert.equal(view.getUint32(buffer.byteLength - 22, true), 0x06054b50);
   return entries;
 }
+
+test('downloadable Godot addon contains the current player, scene, UIDs and offline documentation', async () => {
+  const blob = await godotAddon();
+  assert.equal(blob.type, 'application/zip');
+  const files = unzipStored(await blob.arrayBuffer());
+  const expected = [
+    'addons/trackr/sequence_loader.gd', 'addons/trackr/sequence_loader.gd.uid',
+    'addons/trackr/trackr_player.gd', 'addons/trackr/trackr_player.gd.uid',
+    'addons/trackr/trackr_player.tscn', 'README.md', 'FORMAT.md',
+  ];
+  assert.deepEqual([...files.keys()].sort(), expected.sort());
+  for (const name of expected) {
+    assert.deepEqual(files.get(name), new Uint8Array(readFileSync(`godot/${name}`)), name);
+  }
+});
 
 test('Godot sequence preserves rows, OFFs, per-cell sounds and repeated order without seconds or unused samples', () => {
   const project = fixture(), original = structuredClone(project);
