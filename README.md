@@ -32,6 +32,8 @@ Toggle **Metronome** beside Record to hear every beat while recording, with a hi
 
 To fill a drum rhythm quickly, select a note and open the **repeat icon on that row**, beside the SOUND field. Choose **Every 2 rows**, **Every 4 rows** or **Every 8 rows**. Repeat first clears notes below with the same pitch, sample and volume, then copies the selected note down the same track at the new interval, replacing cells at those positions. Switching from every 2 to every 4 rows removes the old off-grid copies. Other rows, earlier notes, tracks and patterns stay intact. One Undo restores the entire edit.
 
+For darker column fills, open the **library icon in a track header** and choose **Dark ritual**, **Suspense**, **Drone**, **Phrygian tension** or **Tritone tension** in the progression selector under Bass, Melody or Atmosphere. Dark ritual and Suspense use the relative minor in Major mode and the tonic minor in Minor mode. Drone holds the same root across all four bars. Phrygian tension alternates the root with a semitone above it; Tritone tension adds a tritone leap. These two are marked **chromatic** and deliberately include notes outside the selected scale, even with In-key only enabled (that switch filters keyboard playing). Try Minor with Atmosphere → Half-bar pulses for a darker starting sound. Changing the scale or progression affects the next fill; insert the fill again to update existing notes.
+
 ## Saving and files
 
 Projects and editor position autosave to IndexedDB one second after the last change. The last project is restored on reload. Switching projects flushes the previous save first. Failed saves are shown with Retry and Download project actions. Your last successful database transaction is preserved.

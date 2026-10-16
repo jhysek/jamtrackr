@@ -2,7 +2,7 @@ import { ROWS, type Cell } from '../types';
 
 export type FillGroup = 'Drums' | 'Bass' | 'Melody' | 'Atmosphere';
 export interface ColumnFill { id: string; group: FillGroup; name: string; instrument: string }
-export interface ChordProgression { id: string; name: string; major: number[]; minor: number[] }
+export interface ChordProgression { id: string; name: string; major: number[]; minor: number[]; chromatic?: boolean }
 type Scale = { root: number; mode: 'major' | 'minor' };
 
 export const CHORD_PROGRESSIONS: ChordProgression[] = [
@@ -13,13 +13,18 @@ export const CHORD_PROGRESSIONS: ChordProgression[] = [
   { id: 'descending', name: 'Descending', major: [5, 4, 2, 0], minor: [0, 10, 8, 7] },
   { id: 'canon', name: 'Canon', major: [0, 7, 9, 4], minor: [0, 7, 8, 3] },
   { id: 'turnaround', name: 'Turnaround', major: [2, 7, 0, 9], minor: [8, 7, 0, 5] },
+  { id: 'dark-ritual', name: 'Dark ritual', major: [9, 5, 9, 4], minor: [0, 8, 0, 7] },
+  { id: 'suspense', name: 'Suspense', major: [9, 4, 5, 4], minor: [0, 7, 8, 7] },
+  { id: 'drone', name: 'Drone', major: [0, 0, 0, 0], minor: [0, 0, 0, 0] },
+  { id: 'phrygian', name: 'Phrygian tension', major: [0, 1, 0, 1], minor: [0, 1, 0, 1], chromatic: true },
+  { id: 'tritone', name: 'Tritone tension', major: [0, 6, 1, 0], minor: [0, 6, 1, 0], chromatic: true },
 ];
-const MAJOR_NUMERAL: Record<number, string> = { 0: 'I', 2: 'ii', 4: 'iii', 5: 'IV', 7: 'V', 9: 'vi' };
-const MINOR_NUMERAL: Record<number, string> = { 0: 'i', 3: 'III', 5: 'iv', 7: 'v', 8: 'VI', 10: 'VII' };
+const MAJOR_NUMERAL: Record<number, string> = { 0: 'I', 1: '♭II', 2: 'ii', 4: 'iii', 5: 'IV', 6: '♭V', 7: 'V', 9: 'vi' };
+const MINOR_NUMERAL: Record<number, string> = { 0: 'i', 1: '♭II', 3: 'III', 5: 'iv', 6: '♭V', 7: 'v', 8: 'VI', 10: 'VII' };
 export function progressionLabel(progression: ChordProgression, mode: 'major' | 'minor') {
   const degrees = mode === 'major' ? progression.major : progression.minor;
   const names = mode === 'major' ? MAJOR_NUMERAL : MINOR_NUMERAL;
-  return `${progression.name} · ${degrees.map(degree => names[degree]).join('–')}`;
+  return `${progression.name}${progression.chromatic ? ' (chromatic)' : ''} · ${degrees.map(degree => names[degree]).join('–')}`;
 }
 function chordDegrees(scale: Scale, progression: string) {
   const match = CHORD_PROGRESSIONS.find(item => item.id === progression) ?? CHORD_PROGRESSIONS[0];

@@ -8,7 +8,7 @@ import { Samples } from '../src/audio/samples.ts';
 import { buildLibraryTree, folderKeys, instrumentFolders, librarySampleName } from '../src/lib/library-tree.ts';
 import { inScale, quantizeRow, rowSeconds, timeline } from '../src/lib/music.ts';
 import { portableProject, validateProject } from '../src/lib/project-file.ts';
-import { CHORD_PROGRESSIONS, COLUMN_FILLS, columnFillRows } from '../src/data/column-fills.ts';
+import { CHORD_PROGRESSIONS, COLUMN_FILLS, columnFillRows, progressionLabel } from '../src/data/column-fills.ts';
 import { fillPatternColumn, repeatPatternCell, setPatternInstrument, shiftPatternColumn } from '../src/lib/edit-pattern.ts';
 import { encodeWav } from '../src/audio/export.ts';
 import './metronome.test.js';
@@ -345,10 +345,17 @@ test('portable mood samples retain categories and validated playback envelopes',
     }
   }
 });
-test('column fills replace one track in the current pattern and stay in key', () => {
+test('column fills replace one track and keep non-chromatic progressions in key', () => {
   const scales=[{root:2,mode:'minor'},{root:11,mode:'major'}];
   assert.ok(COLUMN_FILLS.filter(fill=>fill.group==='Drums').length>=4);
   assert.ok(CHORD_PROGRESSIONS.length>=6);
+  for(const progression of CHORD_PROGRESSIONS){
+    for(const mode of ['major','minor']){
+      const label=progressionLabel(progression,mode);
+      assert.match(label,/ · [iIvV♭]+(?:–[iIvV♭]+){3}$/);
+      assert.equal(label.includes('(chromatic)'),!!progression.chromatic);
+    }
+  }
   const popRoots=columnFillRows('bass-roots',{root:0,mode:'major'}).map(cell=>cell?.note);
   for(const progression of CHORD_PROGRESSIONS){
     if(progression.id==='pop')continue;
@@ -360,14 +367,19 @@ test('column fills replace one track in the current pattern and stay in key', ()
     for(const scale of scales){
       for(const progression of progressions){
       const rows=columnFillRows(fill.id,scale,progression);
+      const chromatic=!!CHORD_PROGRESSIONS.find(item=>item.id===progression).chromatic;
       assert.equal(rows.length,64);
       assert.ok(rows.some(cell=>cell&&cell.note>=0),fill.id);
       rows.forEach(cell=>{
         if(!cell||cell.note<0)return;
         if(fill.group==='Drums')assert.equal(cell.note,60);
-        else assert.ok(inScale(cell.note,scale.root,scale.mode),`${fill.id} ${progression} ${cell.note}`);
+        else if(!chromatic)assert.ok(inScale(cell.note,scale.root,scale.mode),`${fill.id} ${progression} ${cell.note}`);
+        assert.ok(Number.isInteger(cell.note)&&cell.note<=119,`${fill.id} ${progression} ${cell.note}`);
         assert.ok(LIBRARY.some(sound=>sound.id===cell.instrument));
       });
+      if(fill.group!=='Drums'&&chromatic){
+        assert.ok(rows.some(cell=>cell&&cell.note>=0&&!inScale(cell.note,scale.root,scale.mode)),`${fill.id} ${progression} should include chromatic tension`);
+      }
       rows[0]&&(rows[0].volume=1);
       const again=columnFillRows(fill.id,scale,progression);
       if(again[0])assert.notEqual(again[0].volume,1);
