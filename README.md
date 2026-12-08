@@ -1,6 +1,9 @@
 # jam.trackr
 
+https://jamtrackr.net
+
 A small, local-first music tracker for making game-jam soundtracks. React, TypeScript, Vite and Web Audio. No account, backend, or sample-service API keys.
+I wrote it just for my purposes but I think it's quite nice so I made it public, maybe you'll like it too.
 
 ```sh
 npm install
